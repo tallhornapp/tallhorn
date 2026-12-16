@@ -125,13 +125,11 @@ public final class AppEnvironment {
 
     static let sampleUnreachableHost = "unreachable.invalid:27017"
 
-    /// The shipping app keeps secrets in the data-protection keychain (its accessibility class is enforced) and moves
-    /// items saved by earlier builds out of the login keychain as they're read. Ad-hoc signed Debug builds can't use
-    /// the data-protection keychain, so they stay on the login keychain.
-    static func liveKeychain(debug: Bool) -> any KeychainClient {
-        guard !debug else { return LiveKeychainClient() }
-        return MigratingKeychainClient(
-            primary: LiveKeychainClient(usesDataProtectionKeychain: true), legacy: LiveKeychainClient())
+    /// The shipping app keeps secrets in the data-protection keychain only, where no other program can put one: an agent
+    /// token or a password found in the login keychain isn't the app's. Ad-hoc signed Debug builds can't use the
+    /// data-protection keychain, so they stay on the login keychain.
+    static func liveKeychain(debug: Bool) -> LiveKeychainClient {
+        LiveKeychainClient(usesDataProtectionKeychain: !debug)
     }
 
     /// One connection per agent level (and a production one capped at Read) on the test server, with stable ids,
@@ -157,7 +155,7 @@ public final class AppEnvironment {
     /// Picks the connector, the connection store and the initial connections for a launch configuration.
     ///
     /// - Demo mode (sample catalog): in-memory everything, nothing written.
-    /// - Otherwise: connections saved in `<dataDirectory>/Bison.sqlite`; passwords in the real Keychain,
+    /// - Otherwise: connections saved in `<dataDirectory>/Tallhorn.sqlite`; passwords in the real Keychain,
     ///   or an in-memory keychain in test/QA modes. If the store can't open, fall back to memory and say so.
     static func compose(for configuration: LaunchConfiguration) -> Composition {
         if configuration.usesSampleCatalog {
@@ -189,7 +187,7 @@ public final class AppEnvironment {
         do {
             // One database file; each store brings its migrations (new lists are always appended at the end).
             let database = try AppDatabase(
-                url: configuration.dataDirectory.appendingPathComponent("Bison.sqlite"),
+                url: configuration.dataDirectory.appendingPathComponent("Tallhorn.sqlite"),
                 migrations: StoredConnectionRepository.migrations + StoredQueryHistory.migrations
                     + AuditStore.migrations)
             let repository = StoredConnectionRepository(database: database, keychain: keychain)

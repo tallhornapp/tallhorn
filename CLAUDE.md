@@ -1,6 +1,6 @@
 # Tallhorn (the code says Bison)
 
-**The product is called Tallhorn** (renamed from Bison, ADR 0019): every name a person or agent reads says Tallhorn, the website is tallhorn.app, the icon is an ibex. The code, modules, targets, scheme, bundle ID (`app.usebison`), `com.bison.*` identifiers, data paths and file formats keep "Bison" on purpose. Write new user-facing text as "Tallhorn"; "Bison" below means the codebase.
+**The product is called Tallhorn** (renamed from Bison, ADR 0019): every name a person or agent reads says Tallhorn, the website is tallhorn.app, the icon is an ibex. Everything it registers or saves on a Mac says Tallhorn too, since 1.4.0 (ADR 0023): the bundle ID `app.tallhorn`, `app.tallhorn.*` Keychain services and log subsystems, `Application Support/Tallhorn`, `tallhorn.dashboard`. Those are permanent: changing one needs a migration. Only code names (modules, types, targets, the scheme, `BISON_*` hooks) keep "Bison" on purpose; `test_app_names.py` checks. Write new user-facing text as "Tallhorn"; "Bison" below means the codebase.
 
 A native macOS MongoDB client (Swift 6, SwiftUI + AppKit, macOS 15+). It includes a built-in MCP server so AI agents can query databases and drive the app under per-connection permissions. Code that knows nothing about MongoDB lives in **SuiteKit** and must stay app-agnostic.
 
@@ -298,7 +298,7 @@ The project skills live in `.claude/skills/`. Load the matching skill **before**
 - Every `@unchecked Sendable` has a comment explaining why it's safe.
 - Comments explain *why*, not *what*. Public SuiteKit APIs get doc comments.
 - Localize every user-facing string with a dotted key and an English default: `String(localized: "area.name", defaultValue: "English \(value)")`, and add the English to `app/Localizations/en.json` (SuiteKit: `suite.area.name` in `Packages/SuiteKit/Localizations/en.json`). No English keys, no bare literals in `Text("…")`/`Button("…")`, no `bundle:` (one catalog in the app's main bundle serves every package). Then `make strings`. `make strings-check` fails on any drift. MCP text for agents, raw error `details` and logs stay English. Details: the `localize` skill.
-- Log with `Logger(subsystem: "com.bison.<module>", category:)`. Never use `print`.
+- Log with `Logger(subsystem: "app.tallhorn.<module>", category:)`. Never use `print`.
 
 ## Known gotchas (from research — see ARCHITECTURE for details)
 
@@ -350,7 +350,7 @@ The project skills live in `.claude/skills/`. Load the matching skill **before**
 **MCP socket and helper** (Deferred, ADR 0016. The app must not embed an unsandboxed `bison-mcp`)
 - Use BSD `socket(AF_UNIX)` + `DispatchSource`, not `NWListener` (no peer credentials, and path overflow silently falls back to TCP).
 - Set `SO_NOSIGPIPE`.
-- `sun_path` is ≤ 104 bytes. The group ID is `<TEAMID>.bison`.
+- `sun_path` is ≤ 104 bytes. The group ID is `<TEAMID>.tallhorn`.
 - Verify peers with `LOCAL_PEERTOKEN` → `SecCodeCopyGuestWithAttributes(kSecGuestAttributeAudit)` → `SecCodeCheckValidity(kSecCSStrictValidate)` against the Team-ID requirement. `SecCodeCreateWithAuditToken` is not public. Link `libbsm`.
 - The helper must never use `com.apple.security.inherit`.
 
@@ -360,7 +360,7 @@ The project skills live in `.claude/skills/`. Load the matching skill **before**
 - Redaction patterns match data, not Bison's own result members: `Redactor.redact(_:schema:)` skips the keys the output schema declares (a user's `*connection*` pattern once blanked `list_connections`).
 
 **Activation**
-- Activation is cooperative on macOS 14+, so bringing Bison forward from an MCP request is best effort. Always post a notification and include a `bison://` link as well.
+- Activation is cooperative on macOS 14+, so bringing Bison forward from an MCP request is best effort. Always post a notification and include a `tallhorn://` link as well.
 - The approval panel is a non-activating `NSPanel`. Never use `NSAlert.runModal`.
 
 **Field names and files**
@@ -369,7 +369,7 @@ The project skills live in `.claude/skills/`. Load the matching skill **before**
 
 **Keychain**
 - `keychain-access-groups` needs an embedded Developer ID provisioning profile, which the disk image embeds. Without one, macOS kills the app at launch.
-- Always set `kSecUseDataProtectionKeychain`, to `true` or `false`: a query without it reaches both the login and the data-protection keychain, so a release build's login-keychain cleanup deleted every password it had just saved.
+- Always set `kSecUseDataProtectionKeychain`, to `true` or `false`: a query without it reaches both the login and the data-protection keychain (a cleanup of the one once deleted every password just saved in the other). A release build never reads the login keychain: any program can put an item there, an agent token included.
 
 **Build and tests**
 - Don't pass `SWIFT_VERSION=` to xcodebuild; it leaks into package targets.

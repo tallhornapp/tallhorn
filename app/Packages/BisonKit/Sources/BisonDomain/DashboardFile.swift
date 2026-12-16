@@ -24,7 +24,7 @@ public struct DashboardFileError: Error, Hashable, Sendable {
 /// text (query text stays a string), so no BSON value goes through `Codable`. Files are shared, so reading is strict:
 /// sizes are clamped, ids made unique, and anything unknown is refused with a message rather than guessed.
 public enum DashboardFile {
-    public static let format = "bison.dashboard"
+    public static let format = "tallhorn.dashboard"
     public static let version = 1
     public static let fileExtension = "dashboard.json"
     /// Larger files aren't dashboards anyone wrote by hand or in Bison.

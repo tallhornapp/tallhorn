@@ -29,34 +29,14 @@ func savingSplitsPassword() throws {
     #expect(try repository.resolvedURI(for: loaded[0]) == profile.uri)
 }
 
-/// The App Store build keeps secrets in the data-protection keychain and cleans the login keychain on every save; that
-/// cleanup once reached the data-protection keychain too, so a saved password was gone when the connection reopened.
-@Test(
-    "saved secrets survive a login-keychain cleanup that reaches the data-protection keychain",
-    .spec("CONN-06"))
-func savedSecretsSurviveTheKeychainMove() throws {
-    let modern = InMemoryKeychainClient()
-    let keychain = MigratingKeychainClient(primary: modern, legacy: UnscopedLoginKeychain(modern: modern))
-    let repository = try StoredConnectionRepository.inMemory(keychain: keychain)
-    let profile = ConnectionProfile(
-        name: "Review", uri: "mongodb://reviewer@db.example.com/?authSource=admin", ssh: tunnel)
-    try repository.save(profile, password: .set(canary), ssh: SSHSecretChanges(password: .set("ssh-\(canary)")))
-
-    let saved = try #require(try repository.loadAll().first)
-    #expect(try repository.password(for: saved.id) == canary)  // what the editor shows again
-    #expect(try repository.resolvedURI(for: saved) == "mongodb://reviewer:\(canary)@db.example.com/?authSource=admin")
-    #expect(try repository.sshSecrets(for: saved.id) == SSHSecrets(password: "ssh-\(canary)"))
-}
-
 @Test("a password removal the Keychain refuses partway puts the saved password back", .spec("CONN-06"))
 func partlyRefusedRemovalIsUndone() throws {
-    let modern = InMemoryKeychainClient()
-    let keychain = MigratingKeychainClient(primary: modern, legacy: DeleteRefusingKeychain())
+    let keychain = HalfDeletingKeychain()
     let repository = try StoredConnectionRepository.inMemory(keychain: keychain)
     let profile = ConnectionProfile(name: "x", uri: "mongodb://u@db.example.com")
     try repository.save(profile, password: .set(canary))
 
-    // The data-protection copy goes, then the login keychain refuses: the save fails as a whole.
+    // The password goes, then the keychain reports an error: the save fails as a whole.
     #expect(throws: FakeError.self) { try repository.save(profile, password: .remove) }
     #expect(try repository.password(for: profile.id) == canary)
 }
@@ -332,7 +312,7 @@ func fileBookmarksPersist() throws {
 func bookmarkMigrationUpgradesExistingDatabase() throws {
     let dir = FileManager.default.temporaryDirectory.appendingPathComponent("bison-bookmarks-\(UUID().uuidString)")
     defer { try? FileManager.default.removeItem(at: dir) }
-    let url = dir.appendingPathComponent("Bison.sqlite")
+    let url = dir.appendingPathComponent("Tallhorn.sqlite")
     let before = StoredConnectionRepository.migrations.filter { $0.id != "v4-connection-file-bookmarks" }
     do {
         let old = try AppDatabase(url: url, migrations: before + StoredQueryHistory.migrations)
@@ -546,7 +526,7 @@ func sshSecretsReadFailure() throws {
 func sshMigrationUpgradesExistingDatabase() throws {
     let dir = FileManager.default.temporaryDirectory.appendingPathComponent("bison-ssh-\(UUID().uuidString)")
     defer { try? FileManager.default.removeItem(at: dir) }
-    let url = dir.appendingPathComponent("Bison.sqlite")
+    let url = dir.appendingPathComponent("Tallhorn.sqlite")
     let before = StoredConnectionRepository.migrations.filter { $0.id != "v5-connection-ssh" }
     do {
         let old = try AppDatabase(url: url, migrations: before + StoredQueryHistory.migrations)
@@ -570,9 +550,15 @@ func sshMigrationUpgradesExistingDatabase() throws {
     #expect(try repository.loadAll().first?.ssh == tunnel)
 }
 
-/// A login keychain with nothing in it that refuses every delete (an access prompt answered Deny).
-private struct DeleteRefusingKeychain: KeychainClient {
-    func set(_ secret: String, service: String, account: String) throws {}
-    func get(service: String, account: String) throws -> String? { nil }
-    func delete(service: String, account: String) throws { throw FakeError("keychain delete") }
+/// Deletes an item, then reports that it couldn't.
+private struct HalfDeletingKeychain: KeychainClient {
+    let items = InMemoryKeychainClient()
+    func set(_ secret: String, service: String, account: String) throws {
+        try items.set(secret, service: service, account: account)
+    }
+    func get(service: String, account: String) throws -> String? { try items.get(service: service, account: account) }
+    func delete(service: String, account: String) throws {
+        try items.delete(service: service, account: account)
+        throw FakeError("keychain delete")
+    }
 }

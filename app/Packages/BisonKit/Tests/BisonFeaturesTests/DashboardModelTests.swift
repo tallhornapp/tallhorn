@@ -1277,7 +1277,7 @@ func dashboardRunsOutOfRangeBuilds() async throws {
         ),
     ]
     let json =
-        #"{ "format": "bison.dashboard", "version": 1, "title": "Shared", "widgets": ["#
+        #"{ "format": "tallhorn.dashboard", "version": 1, "title": "Shared", "widgets": ["#
         + widgets.joined(separator: ",") + "] }"
     let shared = try DashboardFile.decode(Data(json.utf8))
     let (model, _, _) = try await makeModel(shared.widgets)

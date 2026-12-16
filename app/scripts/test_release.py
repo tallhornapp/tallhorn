@@ -188,11 +188,11 @@ unexpected() {{ echo {name} "$@" >> {shlex.quote(str(self.records / "unexpected"
             self.records / "granted.plist", self.records / "images", self.records / "uploads"))
         # What the project asks for, and what signing makes of it: it fills in the team, and adds two names.
         asks = {"com.apple.security.app-sandbox": True, "com.apple.security.network.client": True,
-                "keychain-access-groups": ["$(AppIdentifierPrefix)app.usebison"]}
+                "keychain-access-groups": ["$(AppIdentifierPrefix)app.tallhorn"]}
         (self.records / "asked.plist").write_bytes(plistlib.dumps(asks))
         (self.records / "granted.plist").write_bytes(plistlib.dumps({
-            **asks, "keychain-access-groups": [f"{TEAM}.app.usebison"],
-            "com.apple.application-identifier": f"{TEAM}.app.usebison", "com.apple.developer.team-identifier": TEAM,
+            **asks, "keychain-access-groups": [f"{TEAM}.app.tallhorn"],
+            "com.apple.application-identifier": f"{TEAM}.app.tallhorn", "com.apple.developer.team-identifier": TEAM,
             **(signed_with or {})}))
         # The real plutil, but for the project's list of entitlements: in here that's the made-up one, whatever file the
         # script takes for it. Which one it takes is in the calls.
@@ -311,7 +311,8 @@ class Release(unittest.TestCase):
         apple_distribution = f'  1) {"A" * 40} "Apple Distribution: Someone ({TEAM})"\n     1 valid identities found'
         result = self.run_release("dmg", identities=apple_distribution)
         self.assertEqual(result.returncode, 1)
-        self.assertIn('No "Developer ID Application" certificate for team ' + TEAM, result.stderr)
+        self.assertIn('No "Developer ID Application" certificate for your team', result.stderr)
+        self.assertNotIn(TEAM, result.stderr)
         self.assertIn("Manage Certificates", result.stderr)
         self.assertNotIn("REACHED-BUILD", result.stderr)
 
@@ -327,7 +328,8 @@ class Release(unittest.TestCase):
         result = self.run_release("dmg", identities=developer_id, notary_ok=False)
         self.assertEqual(result.returncode, 1)
         self.assertIn('No working notarytool credentials named "test-profile"', result.stderr)
-        self.assertIn(f"xcrun notarytool store-credentials test-profile --apple-id <your Apple ID> --team-id {TEAM}",
+        self.assertNotIn(TEAM, result.stderr)
+        self.assertIn("xcrun notarytool store-credentials test-profile --apple-id <your Apple ID> --team-id <your team ID>",
                       result.stderr)
         self.assertNotIn("REACHED-BUILD", result.stderr)
 
@@ -343,7 +345,7 @@ class Release(unittest.TestCase):
         direct = plistlib.loads((APP / "Apps/Bison/Bison-Direct.entitlements").read_bytes())
         groups = direct.pop("keychain-access-groups")
         self.assertEqual(direct, release)
-        self.assertEqual(groups, ["$(AppIdentifierPrefix)app.usebison"])
+        self.assertEqual(groups, ["$(AppIdentifierPrefix)app.tallhorn"])
 
     def test_the_developer_id_export_signs_automatically_for_developer_id(self):
         options = plistlib.loads((APP / "config/ExportOptions-DeveloperID.plist").read_bytes())
@@ -395,14 +397,16 @@ class StandIns(unittest.TestCase):
 TEAM_SETTING = re.compile(
     # project.yml, an .xcconfig file, the command line, an Xcode project; a condition ([sdk=macosx*]) may stand between.
     r"DEVELOPMENT_?TEAM(?:\[[^\]\n]*\])?[\"']?[ \t]*[:=][ \t]*[\"']?([A-Z0-9]{10})(?![A-Z0-9_])"
-    # The options of an export.
-    r"|<key>\s*teamID\s*</key>\s*<string>\s*([A-Z0-9]{10})\s*</string>", re.IGNORECASE)
+    # The options of an export, and an app's entitlements.
+    r"|<key>\s*(?:teamID|com\.apple\.developer\.team-identifier)\s*</key>\s*<string>\s*([A-Z0-9]{10})\s*</string>", re.IGNORECASE)
 TEAM_ELSEWHERE = re.compile(
     # --team-id X, APPLE_TEAM_ID: X, TEAM = "X"
     r"(?i:team)[\w-]*[\"']?[ \t]*[:= ][ \t]*[\"']?([A-Z0-9]{10})(?![A-Za-z0-9_])"
     # A certificate's name, and an app's identifier with the team in front.
     r"|(?:Developer ID \w+|Apple \w+|Mac Developer \w+): [^\n(]{0,80}\(([A-Z0-9]{10})\)"
-    r"|(?<![A-Za-z0-9])([A-Z0-9]{10})\.(?:app\.usebison|com\.bison|bison\b)")
+    r"|(?<![A-Za-z0-9])([A-Z0-9]{10})\.(?:(?:app|com)\.[a-z]|(?:bison|tallhorn)\b)"
+    # What a signature must satisfy.
+    r"|subject\.OU\][ \t]*=[ \t]*[\"']?([A-Z0-9]{10})(?![A-Za-z0-9_])")
 
 
 def teams_named(text: str) -> set:
@@ -433,7 +437,9 @@ class SigningTeam(unittest.TestCase):
             "<key>teamID</key>\n\t<string>{team}</string>", "<key>teamID</key><string> {team} </string>",
             "store-credentials x --team-id {team}", "APPLE_TEAM_ID: {team}", 'TEAM = "{team}"',
             '"Developer ID Application: Some One ({team})"', "Apple Distribution: Some One ({team})",
-            "<string>{team}.app.usebison</string>",
+            "<string>{team}.app.tallhorn</string>", "group.{team}.tallhorn", "{team}.bison",
+            'certificate leaf[subject.OU] = "{team}"', "certificate leaf[subject.OU] = {team}",
+            "<key>com.apple.developer.team-identifier</key>\n\t<string>{team}</string>",
         ):
             with self.subTest(shape=shape):
                 self.assertEqual(teams_named(shape.replace("{team}", looks_real)), {looks_real})
@@ -790,6 +796,22 @@ class WholeBuild(unittest.TestCase):
                 self.assertEqual([call[2] for call in result.of("xcrun")], ["history"])
                 self.assertEqual(result.of("hdiutil"), [])
 
+    def test_it_stops_at_an_app_signed_under_another_name(self):
+        for key, value in (
+            ("com.apple.application-identifier", f"{TEAM}.app.tallhorn2"),
+            ("com.apple.application-identifier", f"{TEAM}.*"),
+            ("keychain-access-groups", [f"{TEAM}.app.other"]),
+            ("keychain-access-groups", [f"{TEAM}.app.tallhorn", f"{TEAM}.*"]),
+        ):
+            with self.subTest(key=key, value=value):
+                _, result, out = self.build(signed_with={key: value})
+                self.assert_unfinished(result, out)
+                self.assertIn("isn't app.tallhorn's: check the profile", result.stderr)
+                self.assertNotIn(TEAM, result.stderr)
+                # Before Apple gets it, or anything is packaged.
+                self.assertEqual([call[2] for call in result.of("xcrun")], ["history"])
+                self.assertEqual(result.of("hdiutil"), [])
+
     def test_the_entitlements_it_compares_with_are_those_the_archive_is_signed_with(self):
         """What signing adds by itself, the app's and the team's name, is fine: every other build in here has both."""
         _, result, _ = self.build()
@@ -939,7 +961,7 @@ class OnGitHub(unittest.TestCase):
         options = checkout.exported_options()
         self.assertEqual(options["signingStyle"], "manual")
         self.assertEqual(options["signingCertificate"], "Developer ID Application")
-        self.assertEqual(options["provisioningProfiles"], {"app.usebison": PROFILE})
+        self.assertEqual(options["provisioningProfiles"], {"app.tallhorn": PROFILE})
         # The rest as ever.
         self.assertEqual((options["method"], options["destination"]), ("developer-id", "export"))
         self.assertEqual((options["teamID"], settings["LATEST_VERSION_URL"]), (TEAM, LATEST))
@@ -993,7 +1015,7 @@ class SigningSettings(unittest.TestCase):
             self.assertEqual(len(re.findall(rf"\b{name}\b", code)), 2, name)
         # The profile of the export is for this bundle.
         base = self.under("targets", "Bison", "settings", "base")
-        self.assertEqual(base["PRODUCT_BUNDLE_IDENTIFIER"], "app.usebison")
+        self.assertEqual(base["PRODUCT_BUNDLE_IDENTIFIER"], "app.tallhorn")
 
     def test_the_apps_archive_doesnt_build_the_helper(self):
         """It would want a development certificate, which GitHub's Mac doesn't have."""

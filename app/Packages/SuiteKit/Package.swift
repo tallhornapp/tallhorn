@@ -83,7 +83,6 @@ let package = Package(
             name: "SuiteTestSupport",
             dependencies: [
                 "SuiteCore",
-                "SuiteKeychain",
                 "SuiteUpdates",
                 .product(name: "SnapshotTesting", package: "swift-snapshot-testing"),
             ],

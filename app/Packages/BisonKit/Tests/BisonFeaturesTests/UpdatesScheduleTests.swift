@@ -906,7 +906,7 @@ func inMemoryDefaultsBehave() throws {
     #expect(preferences.savedKeys == ["date", "no", "yes"])
     // Nothing reached the real preferences, not even for this process.
     #expect(InMemoryDefaults().object(forKey: "yes") == nil)
-    #expect(UserDefaults(suiteName: "bison.tests.in-memory")?.object(forKey: "yes") == nil)
+    #expect(UserDefaults(suiteName: InMemoryDefaults.suiteName)?.object(forKey: "yes") == nil)
 
     preferences.removeObject(forKey: "date")
     preferences.set(nil, forKey: "no")

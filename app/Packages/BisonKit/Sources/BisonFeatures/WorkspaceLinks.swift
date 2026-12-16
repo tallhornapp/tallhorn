@@ -21,7 +21,7 @@ public struct PendingLink: Identifiable, Hashable, Sendable {
     }
 }
 
-/// `bison://` links (MCP-15): `open` and `tab` navigate at once; `query` and `pipeline` prefill after confirmation.
+/// `tallhorn://` links (MCP-15): `open` and `tab` navigate at once; `query` and `pipeline` prefill after confirmation.
 extension WorkspaceModel {
     public func open(_ url: URL) async {
         let link: BisonURL

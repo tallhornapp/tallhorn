@@ -25,7 +25,7 @@ public enum ScriptEngine {
                     session.threadFinished()
                     outcome.withLock { $0.take() }?.resume(returning: result)
                 }
-                thread.name = "com.bison.script"
+                thread.name = "app.tallhorn.script"
                 // Low priority: a loop the user cancelled but JavaScriptCore can't stop mustn't starve the app.
                 thread.qualityOfService = .utility
                 thread.stackSize = 16 << 20  // deep recursion in user scripts shouldn't crash the app
@@ -157,7 +157,7 @@ final class ScriptSession: @unchecked Sendable {
             }
         }
         context.setObject(host, forKeyedSubscript: "__bisonHost" as NSString)
-        context.evaluateScript(ScriptPrelude.source, withSourceURL: URL(string: "bison-prelude.js"))
+        context.evaluateScript(ScriptPrelude.source, withSourceURL: URL(string: "tallhorn-prelude.js"))
         if let exception = context.exception {
             if isCancelled.withLock({ $0 }) { return .failure(Self.cancelled) }
             return .failure(ScriptError(message: "The script runtime didn't start: \(exception)"))

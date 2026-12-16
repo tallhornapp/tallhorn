@@ -18,7 +18,7 @@ Look at the app, not only at the code. Every claim in your report must be backed
 ## Hard rules
 
 - **Only disposable databases.** Use the cluster from `.claude/skills/manual-qa/scripts/qa-env.sh`. Never connect to a user's saved connections, Atlas, or anything reachable via the user's `~/.ssh/config`, unless the user explicitly names one for this QA session.
-- **Isolated app state.** Always launch with `--fresh`. That uses a temporary `BISON_DATA_DIR` and `BISON_QA=1`, which gives an in-memory keychain, no update check and a separate MCP socket. Never modify `~/Library/Application Support/Bison` or real Keychain items.
+- **Isolated app state.** Always launch with `--fresh`. That uses a temporary `BISON_DATA_DIR` and `BISON_QA=1`, which gives an in-memory keychain, no update check and a separate MCP socket. Never modify `~/Library/Application Support/Tallhorn` or real Keychain items.
 - **Restore what you change.** If you switch the system appearance, switch it back. Quit the app and stop the cluster at the end.
 - **Don't fix code during QA** unless asked. Report the problem. If the user asked for "QA and fix", finish the report first, then fix, then re-verify.
 
@@ -71,7 +71,7 @@ The seed data is described in `app/scripts/seed.js`:
 
 ## 3. How to drive and observe
 
-`app/scripts/ui.sh` wraps Accessibility and `screencapture`. The process name comes from `QA_APP`, default `Bison`.
+`app/scripts/ui.sh` wraps Accessibility and `screencapture`. The process name comes from `QA_APP`, default `Tallhorn`.
 
 | Goal | Command |
 |---|---|

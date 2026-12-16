@@ -266,7 +266,7 @@ public final class WorkspaceModel {
     /// Called after a connection is deleted, so other stores (saved queries) can forget it.
     public var connectionDeleted: (@MainActor (UUID) async -> Void)?
     public var pendingDeletion: UUID?
-    /// A `bison://query` or `bison://pipeline` link waiting for the user to confirm the prefill (MCP-15).
+    /// A `tallhorn://query` or `tallhorn://pipeline` link waiting for the user to confirm the prefill (MCP-15).
     public var pendingLink: PendingLink?
     /// A failure to save, delete or load saved connections, shown as an alert.
     public var problem: Problem?
@@ -333,7 +333,7 @@ public final class WorkspaceModel {
         let reachability: Task<Void, Never>?
     }
 
-    private static let logger = Logger(subsystem: "com.bison.features", category: "workspace")
+    private static let logger = Logger(subsystem: "app.tallhorn.features", category: "workspace")
     /// Documents state per tab, so two tabs on the same collection page independently.
     private var documentModels: [UUID: DocumentsModel] = [:]
     private let stateStore: any WorkspaceStateStore

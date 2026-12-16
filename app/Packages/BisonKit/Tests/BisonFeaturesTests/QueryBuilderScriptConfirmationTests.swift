@@ -14,7 +14,7 @@ import Testing
 private func builder() async -> (QueryBuilderModel, WorkspaceModel) {
     let profile = ConnectionProfile(name: "Local", uri: "mongodb://h")
     let workspace = WorkspaceModel(connections: [profile], connector: InMemoryDatabaseConnector())
-    let builder = QueryBuilderModel(workspace: workspace, store: InMemorySavedQueries())
+    let builder = QueryBuilderModel(workspace: workspace, store: InMemorySavedQueries(), abandonedRuns: { 0 })
     builder.target = QueryBuilderModel.Target(connectionID: profile.id, database: "qa_shop")
     await builder.loadTargetLists()
     return (builder, workspace)

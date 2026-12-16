@@ -130,7 +130,7 @@ public struct LiveDatabaseConnector: DatabaseConnector {
     static func caFile(for uri: String, trustBundleURL: URL?) async throws -> String? {
         guard trustBundleURL != nil else { return nil }
         // Off the caller's executor (the main actor for a sidebar connect): reading the URI starts libmongoc first.
-        return try await DedicatedThread.run(name: "com.bison.tls-bundle") {
+        return try await DedicatedThread.run(name: "app.tallhorn.tls-bundle") {
             MongoPool.usesTLS(uri) ? try trustBundlePath(trustBundleURL) : nil
         }
     }
@@ -149,7 +149,7 @@ public struct LiveDatabaseConnector: DatabaseConnector {
         }
     }
 
-    private static let logger = Logger(subsystem: "com.bison.driver", category: "tls")
+    private static let logger = Logger(subsystem: "app.tallhorn.driver", category: "tls")
 }
 
 /// A `DatabaseClient` over one `MongoPool`.

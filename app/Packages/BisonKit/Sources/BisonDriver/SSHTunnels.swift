@@ -370,7 +370,7 @@ final class ManagedSSHTunnel: SSHTunnelSession {
     private let clock: any Clock<Duration>
     private let retryDelays: [Duration]
     private let state: Mutex<State>
-    private static let logger = Logger(subsystem: "com.bison.driver", category: "ssh")
+    private static let logger = Logger(subsystem: "app.tallhorn.driver", category: "ssh")
 
     /// How long a tunnel must stay up for its next drop to start the retry delays over. Until then restarts count
     /// toward them, so a tunnel that keeps dropping right after coming back (a MongoDB host that stops answering

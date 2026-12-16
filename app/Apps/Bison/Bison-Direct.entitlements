@@ -19,7 +19,7 @@
 	     launch an app that claims the group, so builds from source use Bison.entitlements. -->
 	<key>keychain-access-groups</key>
 	<array>
-		<string>$(AppIdentifierPrefix)app.usebison</string>
+		<string>$(AppIdentifierPrefix)app.tallhorn</string>
 	</array>
 </dict>
 </plist>

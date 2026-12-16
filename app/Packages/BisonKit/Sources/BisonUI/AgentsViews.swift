@@ -792,7 +792,7 @@ public struct AuditLogWindow: View {
 
     private func exportCSV() {
         let panel = NSSavePanel()
-        panel.nameFieldStringValue = "bison-agent-activity.csv"
+        panel.nameFieldStringValue = "tallhorn-agent-activity.csv"
         panel.allowedContentTypes = [.commaSeparatedText]
         panel.begin { response in
             if response == .OK, let url = panel.url { Task { await model.exportCSV(to: url) } }

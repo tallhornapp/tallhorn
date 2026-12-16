@@ -231,7 +231,7 @@ func chartFileRoundTrip() throws {
 
     func refused(_ build: String) -> Bool {
         let json = #"""
-            { "format": "bison.dashboard", "version": 1, "title": "x", "widgets": [{ "id": "a", "title": "t",
+            { "format": "tallhorn.dashboard", "version": 1, "title": "x", "widgets": [{ "id": "a", "title": "t",
               "type": "table", "source": { "connection": "c", "database": "d", "query": "[]", "build": \#(build) } }] }
             """#
         return (try? DashboardFile.decode(Data(json.utf8))) == nil

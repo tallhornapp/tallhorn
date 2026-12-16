@@ -31,7 +31,7 @@ func dashboardFileRoundTrip() throws {
     #expect(DashboardFile.encode(try DashboardFile.decode(data)) == data)
     let text = try #require(String(data: data, encoding: .utf8))
     #expect(text.hasSuffix("}\n"))
-    #expect(text.contains(#""format" : "bison.dashboard""#))
+    #expect(text.contains(#""format" : "tallhorn.dashboard""#))
     #expect(text.contains(#""connection" : "orders-prod""#))
     // Nothing local or secret is in a shared file: no timestamps, ids of local connections or URIs.
     #expect(!text.contains("mongodb://") && !text.contains("createdAt") && !text.contains("updatedAt"))
@@ -49,25 +49,27 @@ func dashboardFileRefusals() throws {
     }
     #expect(code("[]") == .notADashboard)
     #expect(code(#"{ "format": "other", "version": 1 }"#) == .notADashboard)
-    #expect(code(#"{ "format": "bison.dashboard", "version": 2, "title": "x", "widgets": [] }"#) == .newerVersion(2))
-    #expect(code(#"{ "format": "bison.dashboard", "version": 1, "widgets": [] }"#) == .invalid)
+    // The format's name before 1.4.0.
+    #expect(code(#"{ "format": "bison.dashboard", "version": 1, "title": "x", "widgets": [] }"#) == .notADashboard)
+    #expect(code(#"{ "format": "tallhorn.dashboard", "version": 2, "title": "x", "widgets": [] }"#) == .newerVersion(2))
+    #expect(code(#"{ "format": "tallhorn.dashboard", "version": 1, "widgets": [] }"#) == .invalid)
     let unknown = #"""
-        { "format": "bison.dashboard", "version": 1, "title": "x",
+        { "format": "tallhorn.dashboard", "version": 1, "title": "x",
           "widgets": [{ "id": "a", "title": "t", "type": "map", "source": { "connection": "c", "database": "d", "query": "{}" } }] }
         """#
     #expect(code(unknown) == .invalid)
     let noSource = #"""
-        { "format": "bison.dashboard", "version": 1, "title": "x", "widgets": [{ "id": "a", "title": "t", "type": "table" }] }
+        { "format": "tallhorn.dashboard", "version": 1, "title": "x", "widgets": [{ "id": "a", "title": "t", "type": "table" }] }
         """#
     #expect(code(noSource) == .invalid)
     let badMark = #"""
-        { "format": "bison.dashboard", "version": 1, "title": "x", "widgets": [{ "id": "a", "title": "t", "type": "chart",
+        { "format": "tallhorn.dashboard", "version": 1, "title": "x", "widgets": [{ "id": "a", "title": "t", "type": "chart",
           "chart": { "mark": "donut", "x": "a" }, "source": { "connection": "c", "database": "d", "query": "{}" } }] }
         """#
     #expect(code(badMark) == .invalid)
     #expect(code(String(repeating: " ", count: DashboardFile.maxBytes + 1)) == .invalid)
     do {
-        _ = try DashboardFile.decode(Data(#"{ "format": "bison.dashboard", "version": 1, "widgets": [] }"#.utf8))
+        _ = try DashboardFile.decode(Data(#"{ "format": "tallhorn.dashboard", "version": 1, "widgets": [] }"#.utf8))
     } catch {
         #expect(error.message.contains("title"))
     }
@@ -76,7 +78,7 @@ func dashboardFileRefusals() throws {
 @Test("sizes are clamped, ids made unique and unknown refresh values turn refresh off", .spec("DSH-01"))
 func dashboardFileNormalizes() throws {
     let json = #"""
-        { "format": "bison.dashboard", "version": 1, "title": "x", "refresh": 7,
+        { "format": "tallhorn.dashboard", "version": 1, "title": "x", "refresh": 7,
           "widgets": [
             { "id": "a", "title": "t", "type": "text", "text": "hi", "width": 9, "height": "huge" },
             { "id": "a", "title": "u", "type": "table", "width": 0,
@@ -216,7 +218,7 @@ func dashboardFileMessages() {
             return error.message
         }
     }
-    let header = #""format": "bison.dashboard", "version": 1, "title": "x""#
+    let header = #""format": "tallhorn.dashboard", "version": 1, "title": "x""#
     #expect(
         message(
             "{ \(header), \"widgets\": [{ \"id\": \"a\", \"title\": \"t\", \"type\": \"text\", \"width\": \"wide\" }] }"
@@ -232,7 +234,7 @@ func dashboardFileMessages() {
 private func file(build: String) -> Data {
     Data(
         #"""
-        { "format": "bison.dashboard", "version": 1, "title": "x", "widgets": [{ "id": "a", "title": "t",
+        { "format": "tallhorn.dashboard", "version": 1, "title": "x", "widgets": [{ "id": "a", "title": "t",
           "type": "table", "source": { "connection": "c", "database": "d", "collection": "o", "query": "",
           "build": \#(build) } }] }
         """#.utf8)

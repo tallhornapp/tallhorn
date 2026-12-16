@@ -23,7 +23,7 @@ Add each one in the `release` environment, under **Environment secrets**, not un
 | `APPLE_TEAM_ID` | developer.apple.com ▸ Account ▸ Membership details ▸ Team ID |
 | `DEVELOPER_ID_P12_BASE64` | Keychain Access ▸ My Certificates ▸ **Developer ID Application** ▸ Export, as a `.p12` with a long random password. Then `base64 -i <file>.p12 \| pbcopy` |
 | `DEVELOPER_ID_P12_PASSWORD` | the password you just gave that file |
-| `DEVELOPER_ID_PROFILE_BASE64` | developer.apple.com ▸ Profiles ▸ **+** ▸ **Developer ID** ▸ the app's identifier (`app.usebison`) ▸ the same certificate. Download it, then `base64 -i <file>.provisionprofile \| pbcopy` |
+| `DEVELOPER_ID_PROFILE_BASE64` | developer.apple.com ▸ Profiles ▸ **+** ▸ **Developer ID** ▸ the app's identifier (`app.tallhorn`) ▸ the same certificate. Download it, then `base64 -i <file>.provisionprofile \| pbcopy` |
 | `ASC_KEY_P8_BASE64` | App Store Connect ▸ Users and Access ▸ Integrations ▸ App Store Connect API ▸ **Team Keys** ▸ **+**, role **Developer**. It downloads once. Then `base64 -i <file>.p8 \| pbcopy` |
 | `ASC_KEY_ID` | the Key ID beside that key |
 | `ASC_ISSUER_ID` | the Issuer ID above the list of keys |

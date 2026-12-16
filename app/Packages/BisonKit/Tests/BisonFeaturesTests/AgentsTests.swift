@@ -731,7 +731,7 @@ func editorAgentLevels() {
     #expect(editor.effectiveAgentLevel == .read)
 }
 
-// MARK: - bison:// links (MCP-15)
+// MARK: - tallhorn:// links (MCP-15)
 
 @Test("tallhorn://open and tallhorn://tab navigate at once; bad links explain themselves", .spec("MCP-15"))
 func linksNavigate() async throws {

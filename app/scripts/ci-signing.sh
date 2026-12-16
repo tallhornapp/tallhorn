@@ -69,8 +69,13 @@ while IFS= read -r line; do others+=("$line"); done < <(security list-keychains 
 security list-keychains -d user -s "$keychain" ${others[@]+"${others[@]}"}
 
 # Xcode finds a profile by its UUID, which is also what the build is told.
-uuid=$(security cms -D -i "$work/direct.provisionprofile" 2>/dev/null | plutil -extract UUID raw -o - - 2>/dev/null) || uuid=""
+in_profile() { security cms -D -i "$work/direct.provisionprofile" 2>/dev/null | plutil -extract "$1" raw -o - - 2>/dev/null; }
+uuid=$(in_profile UUID) || uuid=""
 whole "$uuid" '[0-9A-Fa-f-]{36}' || stop "DEVELOPER_ID_PROFILE_BASE64 isn't a provisioning profile"
+# Xcode would refuse another app's profile too, but only after the libraries are built.
+app_id=$(in_profile 'Entitlements.com\.apple\.application-identifier') || app_id=""
+[[ "$app_id" == "$APPLE_TEAM_ID.app.tallhorn" ]] \
+  || stop "DEVELOPER_ID_PROFILE_BASE64 is a profile for another app or team, not for app.tallhorn"
 echo "$profiles/$uuid.provisionprofile" > "$work/installed-profile"
 mv "$work/direct.provisionprofile" "$profiles/$uuid.provisionprofile"
 

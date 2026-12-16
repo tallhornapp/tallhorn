@@ -76,7 +76,7 @@ func mcpLaunch() {
 
 @Test("defaults point at Application Support and Debug builds honour hooks")
 func defaults() {
-    #expect(LaunchConfiguration.defaultDataDirectory.path.hasSuffix("Application Support/Bison"))
+    #expect(LaunchConfiguration.defaultDataDirectory.path.hasSuffix("Application Support/Tallhorn"))
     #expect(LaunchConfiguration.isDebugBuild)  // tests always build Debug
     #expect(LaunchConfiguration.resolve().dataDirectory.lastPathComponent.isEmpty == false)
 }
@@ -128,13 +128,11 @@ func agentAccessComposition() async throws {
     await environment.agents.apply()
 }
 
-@Test(
-    "release builds use the data-protection keychain, migrating from the login keychain; Debug stays on the login one")
-func keychainChoice() throws {
-    let release = try #require(AppEnvironment.liveKeychain(debug: false) as? MigratingKeychainClient)
-    #expect((release.primary as? LiveKeychainClient)?.usesDataProtectionKeychain == true)
-    #expect((release.legacy as? LiveKeychainClient)?.usesDataProtectionKeychain == false)
-    #expect((AppEnvironment.liveKeychain(debug: true) as? LiveKeychainClient)?.usesDataProtectionKeychain == false)
+/// Any program of the person's can add to the login keychain, so a release build never looks there for a secret.
+@Test("release builds use the data-protection keychain and nothing else; Debug stays on the login keychain")
+func keychainChoice() {
+    #expect(AppEnvironment.liveKeychain(debug: false).usesDataProtectionKeychain)
+    #expect(!AppEnvironment.liveKeychain(debug: true).usesDataProtectionKeychain)
 }
 
 @Test("query defaults come from the launch's preferences, so test runs never read the person's")
@@ -150,8 +148,8 @@ func queryDefaultsFollowLaunchPreferences() {
 
 @Test("QA and UI-test runs without BISON_DATA_DIR use a scratch directory, never the real data")
 func testModesNeverUseRealData() {
-    #expect(resolve(["BISON_QA": "1"]).dataDirectory.lastPathComponent == "Bison-QA")
-    #expect(resolve(["BISON_UI_TEST": "1"]).dataDirectory.lastPathComponent == "Bison-UITest")
+    #expect(resolve(["BISON_QA": "1"]).dataDirectory.lastPathComponent == "Tallhorn-QA")
+    #expect(resolve(["BISON_UI_TEST": "1"]).dataDirectory.lastPathComponent == "Tallhorn-UITest")
     #expect(resolve(["BISON_QA": "1"]).dataDirectory != defaultDir)
     #expect(resolve([:]).dataDirectory == defaultDir)
 }

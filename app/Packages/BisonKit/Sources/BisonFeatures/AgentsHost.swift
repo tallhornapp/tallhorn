@@ -248,8 +248,8 @@ public final class AgentsHost {
     private var feed: Task<Void, Never>?
     /// The latest reconcile; each one waits for the previous, so overlapping changes apply in order.
     private var reconciling: Task<Void, Never>?
-    private static let logger = Logger(subsystem: "com.bison.features", category: "agents")
-    static let keychainService = "com.bison.mcp"
+    private static let logger = Logger(subsystem: "app.tallhorn.features", category: "agents")
+    static let keychainService = "app.tallhorn.mcp"
     static let keychainAccount = "http-token"
 
     public convenience init(

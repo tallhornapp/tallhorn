@@ -120,7 +120,7 @@ identity=$(security find-identity -v -p codesigning \
   | sed -n "s/^ *[0-9]*) \([0-9A-F]\{40\}\) \"Developer ID Application: .* ($team)\"$/\1/p" | head -1)
 if [[ -z "$identity" ]]; then
   cat >&2 <<EOF
-No "Developer ID Application" certificate for team $team in the keychain.
+No "Developer ID Application" certificate for your team in the keychain.
 Create it once: Xcode ▸ Settings ▸ Accounts ▸ (your team) ▸ Manage Certificates… ▸ + ▸ Developer ID Application.
 (Only the team's Account Holder can create one.)
 EOF
@@ -134,7 +134,7 @@ if ! xcrun notarytool history "${notary[@]}" >/dev/null 2>&1; then
   cat >&2 <<EOF
 No working notarytool credentials named "$profile" in the keychain.
 Store them once (it asks for an app-specific password, made at https://account.apple.com ▸ Sign-In and Security):
-  xcrun notarytool store-credentials $profile --apple-id <your Apple ID> --team-id $team
+  xcrun notarytool store-credentials $profile --apple-id <your Apple ID> --team-id <your team ID>
 Or set NOTARY_PROFILE to the name of credentials you already stored.
 EOF
   exit 1
@@ -189,7 +189,7 @@ if [[ -n "$direct_profile" ]]; then
   /usr/libexec/PlistBuddy -c "Set :signingStyle manual" \
     -c "Add :signingCertificate string Developer ID Application" \
     -c "Add :provisioningProfiles dict" \
-    -c "Add :provisioningProfiles:app.usebison string $direct_profile" "$options"
+    -c "Add :provisioningProfiles:app.tallhorn string $direct_profile" "$options"
 fi
 xcodebuild -exportArchive -archivePath "$out/Bison.xcarchive" -exportOptionsPlist "$options" \
   -exportPath "$out/export" ${managed[@]+"${managed[@]}"} | "${pretty[@]}"
@@ -208,6 +208,12 @@ grep "Timestamp=" <<<"$details" >/dev/null || { echo "the signature has no secur
 granted=$(codesign -d --entitlements - --xml "$exported" 2>/dev/null | plutil -convert json -o - -)
 for key in com.apple.security.app-sandbox com.apple.application-identifier keychain-access-groups; do
   grep "\"$key\"" <<<"$granted" >/dev/null || { echo "the signed app lacks $key" >&2; exit 1; }
+done
+# And that they name this app: the group is where its secrets are, for good (ADR 0023).
+for name in "\"com.apple.application-identifier\":\"$team.app.tallhorn\"" \
+  "\"keychain-access-groups\":[\"$team.app.tallhorn\"]"; do
+  grep -F "$name" <<<"$granted" >/dev/null \
+    || { echo "the signed app's identifier or keychain group isn't app.tallhorn's: check the profile" >&2; exit 1; }
 done
 if grep '"com.apple.security.get-task-allow":true' <<<"$granted" >/dev/null; then
   echo "get-task-allow is on: notarization would refuse it" >&2

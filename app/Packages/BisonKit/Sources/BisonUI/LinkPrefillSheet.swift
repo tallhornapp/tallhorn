@@ -3,7 +3,7 @@ import BisonFeatures
 import SuiteDesign
 import SwiftUI
 
-/// Confirms a `bison://query` or `bison://pipeline` link before filling it in (MCP-15). Links never run anything.
+/// Confirms a `tallhorn://query` or `tallhorn://pipeline` link before filling it in (MCP-15). Links never run anything.
 struct LinkPrefillSheet: View {
     let pending: PendingLink
     let confirm: () -> Void

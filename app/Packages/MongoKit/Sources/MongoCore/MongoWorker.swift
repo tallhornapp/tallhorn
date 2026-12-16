@@ -110,7 +110,7 @@ public actor MongoWorker {
         self.name = name
         self.pool = pool
         self.socketTimeoutMS = socketTimeoutMS
-        self.executor = ThreadExecutor(name: "com.bison.mongo.\(name)")
+        self.executor = ThreadExecutor(name: "app.tallhorn.mongo.\(name)")
     }
 
     /// The worker's client, popped from the pool on this thread the first time it's needed.

@@ -33,11 +33,11 @@ func infoPlistDeclarations() throws {
         from: Data(contentsOf: app.appending(path: "Apps/Bison/Info.plist")), format: nil)
     let info = try #require(plist as? [String: Any])
     let urlTypes = try #require(info["CFBundleURLTypes"] as? [[String: Any]])
-    #expect(urlTypes.first?["CFBundleURLName"] as? String == "app.usebison")
-    #expect(urlTypes.first?["CFBundleURLSchemes"] as? [String] == ["tallhorn", "bison"])
+    #expect(urlTypes.first?["CFBundleURLName"] as? String == "app.tallhorn")
+    #expect(urlTypes.first?["CFBundleURLSchemes"] as? [String] == ["tallhorn"])
     #expect((info["NSLocalNetworkUsageDescription"] as? String)?.isEmpty == false)
     #expect(info["LSApplicationCategoryType"] as? String == "public.app-category.developer-tools")
     // The bundle ID itself comes from the project spec.
     let spec = try String(contentsOf: app.appending(path: "project.yml"), encoding: .utf8)
-    #expect(spec.contains("PRODUCT_BUNDLE_IDENTIFIER: app.usebison\n"))
+    #expect(spec.contains("PRODUCT_BUNDLE_IDENTIFIER: app.tallhorn\n"))
 }

@@ -73,7 +73,8 @@ private func builderSetup(
 ) -> (WorkspaceAppController, QueryBuilderModel, UUID) {
     let profile = ConnectionProfile(name: "Local", uri: "mongodb://h", agentLevel: .read)
     let workspace = WorkspaceModel(connections: [profile], connector: connector)
-    let builder = QueryBuilderModel(workspace: workspace, store: InMemorySavedQueries())
+    // Its own count of scripts left looping: the real one is shared by every test running at the same time.
+    let builder = QueryBuilderModel(workspace: workspace, store: InMemorySavedQueries(), abandonedRuns: { 0 })
     let controller = WorkspaceAppController(
         driver: WorkspaceAppDriver(workspace: workspace, queryBuilder: builder, activate: activate))
     return (controller, builder, profile.id)
@@ -137,7 +138,7 @@ func agentsDontStopTheUsersRun() async throws {
 func agentsDontTakeOverARunStartedMeanwhile() async throws {
     let profile = ConnectionProfile(name: "Local", uri: "mongodb://h", agentLevel: .read)
     let workspace = WorkspaceModel(connections: [profile], connector: InMemoryDatabaseConnector())
-    let builder = QueryBuilderModel(workspace: workspace, store: InMemorySavedQueries())
+    let builder = QueryBuilderModel(workspace: workspace, store: InMemorySavedQueries(), abandonedRuns: { 0 })
     let id = profile.id
     let controller = WorkspaceAppController(
         driver: WorkspaceAppDriver(workspace: workspace, queryBuilder: builder) {

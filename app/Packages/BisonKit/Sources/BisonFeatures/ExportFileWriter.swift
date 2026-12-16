@@ -66,7 +66,7 @@ nonisolated struct ExportEncoder: Sendable {
 /// `NSDocument` uses: a sandboxed app may write there, and it's on the same volume, so the final move is an
 /// atomic rename). When that isn't available it falls back to a hidden file next to the destination.
 actor ExportFileWriter {
-    private let executor = ThreadExecutor(name: "com.bison.export-writer")
+    private let executor = ThreadExecutor(name: "app.tallhorn.export-writer")
     nonisolated var unownedExecutor: UnownedSerialExecutor { executor.asUnownedSerialExecutor() }
 
     let destination: URL
@@ -91,7 +91,7 @@ actor ExportFileWriter {
     /// Creates the temporary file and writes the format's prologue (e.g. the CSV header).
     func open() throws(Problem) {
         let fileManager = FileManager.default
-        let name = ".\(destination.lastPathComponent).\(UUID().uuidString).bison-export"
+        let name = ".\(destination.lastPathComponent).\(UUID().uuidString).tallhorn-export"
         let directory: URL
         if let explicitTemporaryDirectory {
             directory = explicitTemporaryDirectory

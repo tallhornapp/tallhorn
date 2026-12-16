@@ -7,12 +7,15 @@ import Foundation
 /// its own keys; it posts no change notification, so it isn't for `@AppStorage`.
 // Safe to share: `values` is only touched while `lock` is held.
 public final class InMemoryDefaults: UserDefaults, @unchecked Sendable {
+    /// The suite this stands in for. Nothing is ever saved there.
+    public static let suiteName = "tallhorn.tests.in-memory"
+
     private let lock = NSLock()
     private nonisolated(unsafe) var values: [String: Any] = [:]
 
     public init() {
         // The suite is never read or written: everything below stays in `values`.
-        super.init(suiteName: "bison.tests.in-memory")!
+        super.init(suiteName: Self.suiteName)!
     }
 
     /// The keys that hold a value, sorted.

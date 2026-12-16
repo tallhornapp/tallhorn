@@ -24,7 +24,14 @@ from test_release import OTHER_TEAM, REPO, SCRIPTS, TEAM, Checkout, Run, stub
 UUID = "0A1B2C3D-0000-1111-2222-333344445555"
 CERTIFICATE = b"an invented certificate and its key \x00\x01\xfe\xff"
 NOTARY_KEY = b"an invented key for the notary service\n"
-PROFILE = plistlib.dumps({"UUID": UUID, "Name": "An invented profile", "TeamIdentifier": [TEAM]})
+
+
+def profile(app_id: str) -> bytes:
+    return plistlib.dumps({"UUID": UUID, "Name": "An invented profile", "TeamIdentifier": [TEAM],
+                           "Entitlements": {"com.apple.application-identifier": app_id}})
+
+
+PROFILE = profile(f"{TEAM}.app.tallhorn")
 
 
 def as_secret(data: bytes) -> str:
@@ -311,6 +318,18 @@ class Import(unittest.TestCase):
                     self.assert_stops(mac, result)
                     self.assertRegex(result.stderr, rf"\A.*\b{name}\b.*\n\Z")
                     self.assertNotIn(value, result.stdout + result.stderr)
+
+    def test_a_profile_for_another_app_or_team_is_refused(self):
+        for value in (profile(f"{TEAM}.app.other"), profile(f"{TEAM}.*"), profile(f"{OTHER_TEAM}.app.tallhorn"),
+                      profile("app.tallhorn"), plistlib.dumps({"UUID": UUID})):
+            with self.subTest(value=value):
+                mac = GitHubMac(self)
+                there = sorted(mac.profiles.iterdir())
+                result = mac.bring_in(DEVELOPER_ID_PROFILE_BASE64=as_secret(value))
+                self.assert_stops(mac, result)
+                self.assertEqual(result.stderr, "DEVELOPER_ID_PROFILE_BASE64 is a profile for another app or team, "
+                                                "not for app.tallhorn\n")
+                self.assertEqual(sorted(mac.profiles.iterdir()), there)
 
     def test_a_value_of_several_lines_is_refused_though_one_line_would_do(self):
         """The others would be lines of their own in the team's file, or in the settings of the steps after this one."""

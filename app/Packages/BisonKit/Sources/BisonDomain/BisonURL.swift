@@ -129,7 +129,7 @@ public struct PipelinePrefill: Hashable, Sendable {
     public var mentionsServerSideJavaScript: Bool { BisonURL.runsServerSideJavaScript(pipeline: pipeline) }
 }
 
-/// A parsed `tallhorn://` deeplink (the 1.x `bison://` still parses) (MCP-15).
+/// A parsed `tallhorn://` deeplink (MCP-15).
 ///
 /// ```
 /// tallhorn://open?connection=<uuid>[&db=<name>[&coll=<name>]]
@@ -149,8 +149,6 @@ public enum BisonURL: Hashable, Sendable {
     case focusTab(UUID)
 
     public static let scheme = "tallhorn"
-    /// Schemes from before the app was renamed (Bison, 1.x). Links agents or people saved then still open.
-    public static let legacySchemes: Set<String> = ["bison"]
     /// Maximum UTF-8 bytes for one text parameter (filter, pipeline, …).
     public static let maxTextBytes = 16 * 1024
     /// Links longer than this are refused before parsing.
@@ -170,8 +168,7 @@ public enum BisonURL: Hashable, Sendable {
     public init(string: String) throws(BisonURLError) {
         guard string.utf8.count <= Self.maxURLLength, Self.isStrictlyEncoded(string) else { throw .malformed }
         guard let components = URLComponents(string: string) else { throw .malformed }
-        guard let scheme = components.scheme?.lowercased(), scheme == Self.scheme || Self.legacySchemes.contains(scheme)
-        else { throw .unsupportedScheme }
+        guard components.scheme?.lowercased() == Self.scheme else { throw .unsupportedScheme }
         guard components.user == nil, components.password == nil, components.port == nil,
             components.fragment == nil, let host = components.host?.lowercased()
         else { throw .malformed }

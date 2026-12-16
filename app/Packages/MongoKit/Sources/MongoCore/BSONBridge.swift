@@ -59,7 +59,7 @@ final class ReplyStorage {
 
 /// Process-wide libmongoc setup: `mongoc_init` once, with driver logs routed to the unified log.
 enum MongoRuntime {
-    static let logger = Logger(subsystem: "com.bison.mongo", category: "driver")
+    static let logger = Logger(subsystem: "app.tallhorn.mongo", category: "driver")
 
     /// Touch before any other libmongoc call. Thread-safe (static initialisation runs once).
     static let initialize: Void = {

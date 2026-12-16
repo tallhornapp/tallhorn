@@ -267,7 +267,7 @@ public enum AXID {
         }
     }
 
-    /// The `bison://` prefill confirmation (MCP-15).
+    /// The `tallhorn://` prefill confirmation (MCP-15).
     public enum Link {
         public static let sheet = "link.sheet"
         public static let text = "link.text"

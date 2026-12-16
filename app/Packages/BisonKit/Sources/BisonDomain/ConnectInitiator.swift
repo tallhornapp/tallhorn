@@ -14,7 +14,7 @@ public enum ConnectInitiator: Hashable, Sendable {
     case background
     /// An AI agent's request: every MCP tool and app-control action.
     case agent
-    /// A `bison://open` link.
+    /// A `tallhorn://open` link.
     case link
 
     /// Whether this connect may ask the user to trust a new SSH host key.

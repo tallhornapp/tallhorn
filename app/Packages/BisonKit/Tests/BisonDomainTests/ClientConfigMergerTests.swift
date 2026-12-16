@@ -208,44 +208,12 @@ func structuralErrors() {
     #expect(ClientConfigMergeError.duplicateKey("k").message.contains("k"))
 }
 
-@Test("an entry under the old name for the same server is renamed where it stands, not added twice", .spec("MCP-14"))
-func legacyNameForTheSameServerIsRenamed() throws {
-    let text = """
-        {
-          "mcpServers": {
-            "aaa": { "command": "a" },
-            "bison": { "url": "http://127.0.0.1:1/mcp", "headers": { "Authorization": "Bearer old" } },
-            "zzz": { "command": "z" }
-          }
-        }
-        """
-    let result = try ClientConfigMerger.merge(text, serverName: "tallhorn", entry: entry(), replacing: ["bison"])
-    #expect(result.previousStatus == .needsUpdate && result.needsWrite)
-    #expect(
-        result.text == """
-            {
-              "mcpServers": {
-                "aaa": { "command": "a" },
-                "tallhorn": {
-                  "url": "http://127.0.0.1:1/mcp",
-                  "headers": {
-                    "Authorization": "Bearer a"
-                  }
-                },
-                "zzz": { "command": "z" }
-              }
-            }
-            """)
-}
-
-@Test("an entry under the old name for another server is kept, and the new entry is added", .spec("MCP-14"))
-func legacyNameForAnotherServerIsKept() throws {
-    let text = #"{"mcpServers": {"bison": {"command": "gnu-bison-mcp"}}}"#
-    let result = try ClientConfigMerger.merge(text, serverName: "tallhorn", entry: entry(), replacing: ["bison"])
-    #expect(result.previousStatus == .notConfigured)
-    #expect(result.text.contains(#""bison": {"command": "gnu-bison-mcp"}"#) && result.text.contains(#""tallhorn""#))
-    // Without legacy names nothing is renamed.
-    let plain = try ClientConfigMerger.merge(
-        #"{"mcpServers": {"bison": {"url": "http://127.0.0.1:1/mcp"}}}"#, serverName: "tallhorn", entry: entry())
-    #expect(plain.previousStatus == .notConfigured && plain.text.contains(#""bison""#))
+@Test("another server's entry stays byte for byte, even one with the same address", .spec("MCP-14"))
+func otherEntriesAreKept() throws {
+    for other in [#""bison": {"command": "gnu-bison-mcp"}"#, #""bison": {"url": "http://127.0.0.1:1/mcp"}"#] {
+        let result = try ClientConfigMerger.merge(
+            #"{"mcpServers": {\#(other)}}"#, serverName: "tallhorn", entry: entry())
+        #expect(result.previousStatus == .notConfigured)
+        #expect(result.text.contains(other) && result.text.contains(#""tallhorn": {"#))
+    }
 }

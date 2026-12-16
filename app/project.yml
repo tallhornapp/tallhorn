@@ -1,7 +1,7 @@
 # XcodeGen spec — generates app/Bison.xcodeproj (gitignored). Run: xcodegen generate --spec app/project.yml
 name: Bison
 options:
-  bundleIdPrefix: app.usebison
+  bundleIdPrefix: app.tallhorn
   deploymentTarget:
     macOS: "15.0"
   createIntermediateGroups: true
@@ -22,7 +22,7 @@ settings:
     # automatic signing: Xcode manages the certificates and profiles. Its team isn't in the source (configFiles below).
     CODE_SIGN_IDENTITY: "-"
     CODE_SIGN_STYLE: Manual
-    MARKETING_VERSION: "1.3.0"
+    MARKETING_VERSION: "1.4.0"
     CURRENT_PROJECT_VERSION: "1"
     SWIFT_STRICT_CONCURRENCY: complete
     # As in the packages: nonisolated async functions run on the caller's actor unless marked @concurrent.
@@ -74,9 +74,9 @@ targets:
     settings:
       base:
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
-        PRODUCT_BUNDLE_IDENTIFIER: app.usebison
-        # The app ships as Tallhorn.app (renamed from Bison in 1.2, ADR 0019); the target, scheme, bundle ID and code
-        # keep their Bison names.
+        PRODUCT_BUNDLE_IDENTIFIER: app.tallhorn
+        # The app ships as Tallhorn.app (renamed from Bison in 1.2, ADR 0019). Only code names, such as this target's
+        # and the scheme's, still say Bison (ADR 0023).
         PRODUCT_NAME: Tallhorn
         SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
         INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.developer-tools
@@ -117,9 +117,8 @@ targets:
         # Decides whether the app offers update checks at all (LaunchConfiguration.latestVersionURL).
         TallhornLatestVersionURL: $(LATEST_VERSION_URL)
         CFBundleURLTypes:
-          - CFBundleURLName: app.usebison
-            # tallhorn:// links, and bison:// links from before the rename (BisonURL.legacySchemes).
-            CFBundleURLSchemes: [tallhorn, bison]
+          - CFBundleURLName: app.tallhorn
+            CFBundleURLSchemes: [tallhorn]
     dependencies:
       - package: BisonKit
         product: BisonUI
@@ -135,7 +134,7 @@ targets:
     settings:
       base:
         PRODUCT_NAME: bison-mcp
-        PRODUCT_BUNDLE_IDENTIFIER: app.usebison.mcp
+        PRODUCT_BUNDLE_IDENTIFIER: app.tallhorn.mcp
         CREATE_INFOPLIST_SECTION_IN_BINARY: YES
         GENERATE_INFOPLIST_FILE: YES
         SKIP_INSTALL: YES
@@ -150,7 +149,7 @@ targets:
       - path: Apps/BisonUITests
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: app.usebison.uitests
+        PRODUCT_BUNDLE_IDENTIFIER: app.tallhorn.uitests
         GENERATE_INFOPLIST_FILE: YES
         TEST_TARGET_NAME: Bison
     dependencies:

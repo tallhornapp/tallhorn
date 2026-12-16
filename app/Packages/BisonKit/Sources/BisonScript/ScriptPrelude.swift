@@ -8,10 +8,10 @@ enum ScriptPrelude {
           "use strict";
           const host = global.__bisonHost;
           delete global.__bisonHost;
-          const SHELL = Symbol("bison.shell");
+          const SHELL = Symbol("tallhorn.shell");
           // What a document read from the database remembers: its key order. Enumerable, so `{ ...doc }` and
           // Object.assign copy it along with the fields.
-          const ORIGIN = Symbol("bison.origin");
+          const ORIGIN = Symbol("tallhorn.origin");
           const INT32_MIN = -2147483648, INT32_MAX = 2147483647;
           const NativeDate = global.Date;
           const NativePromise = global.Promise;

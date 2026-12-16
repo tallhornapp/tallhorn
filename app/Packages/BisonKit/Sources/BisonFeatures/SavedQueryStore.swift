@@ -44,9 +44,9 @@ nonisolated public final class FileSavedQueries: SavedQueryStore {
             move: { try FileManager.default.moveItem(at: $0, to: $1) })
     }
 
-    static let format = "bison.savedQueries"
+    static let format = "tallhorn.savedQueries"
     static let version = 1
-    private static let logger = Logger(subsystem: "com.bison.features", category: "saved-queries")
+    private static let logger = Logger(subsystem: "app.tallhorn.features", category: "saved-queries")
 
     private let url: URL
     private let files: Files
@@ -121,7 +121,11 @@ nonisolated public final class FileSavedQueries: SavedQueryStore {
             throw StoreError.newerFormat(header.version)
         }
         do {
-            return try Self.decoder.decode(File.self, from: data).queries.compactMap(\.query)
+            let file = try Self.decoder.decode(File.self, from: data)
+            guard file.format == Self.format else {
+                throw DecodingError.dataCorrupted(.init(codingPath: [], debugDescription: "another format"))
+            }
+            return file.queries.compactMap(\.query)
         } catch {
             try moveAside(because: error)
             return []

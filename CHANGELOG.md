@@ -2,6 +2,13 @@
 
 The newest version is first. The notes of each [release on GitHub](https://github.com/tallhornapp/tallhorn/releases) say more.
 
+## 1.4.0
+
+Names only; every feature works as before.
+
+- The app's identifier is now `app.tallhorn`, and its data folder, Keychain items, log subsystems and file formats say Tallhorn too. They used an older internal name.
+- To macOS this is a different app from 1.3.0, so it starts fresh: add your connections, saved queries and dashboards again.
+
 ## 1.3.0
 
 The first version to download, and the first with its source.

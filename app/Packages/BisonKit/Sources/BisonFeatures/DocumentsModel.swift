@@ -41,7 +41,7 @@ public final class DocumentsModel {
     /// The query bar's text. Edits don't run anything until `run()`.
     public var draft: QueryDraft {
         didSet {
-            // Filled in before anything loaded (a `bison://` link, an agent's show_query): whoever did it didn't run
+            // Filled in before anything loaded (a `tallhorn://` link, an agent's show_query): whoever did it didn't run
             // it, so the view appearing mustn't either (MCP-15).
             if case .idle = page { isAwaitingRun = true }
             // An error is about the text it was found in (QA F-M6-1: an emptied field still said "Unterminated

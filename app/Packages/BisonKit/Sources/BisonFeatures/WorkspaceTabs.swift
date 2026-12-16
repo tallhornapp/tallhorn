@@ -108,8 +108,8 @@ nonisolated public final class InMemoryWorkspaceStateStore: WorkspaceStateStore,
 /// A JSON file in the data directory. Writes happen off the main thread, in order; reads happen once at launch.
 nonisolated public final class FileWorkspaceStateStore: WorkspaceStateStore {
     private let url: URL
-    private let queue = DispatchQueue(label: "com.bison.workspace-state", qos: .utility)
-    private static let logger = Logger(subsystem: "com.bison.features", category: "workspace-state")
+    private let queue = DispatchQueue(label: "app.tallhorn.workspace-state", qos: .utility)
+    private static let logger = Logger(subsystem: "app.tallhorn.features", category: "workspace-state")
 
     public init(url: URL) { self.url = url }
 

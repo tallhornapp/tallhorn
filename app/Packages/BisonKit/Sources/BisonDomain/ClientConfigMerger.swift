@@ -80,13 +80,8 @@ public enum ClientConfigMerger {
     }
 
     /// Returns `text` with `entry` at `containerKey.serverName`, adding the container if needed.
-    ///
-    /// When `serverName` is missing but an entry under one of `legacyNames` is this same server (it names every
-    /// URL `entry` names), that entry is renamed and updated where it stands, so a client set up before the app was
-    /// renamed doesn't end up with the server twice. An entry under a legacy name for another server is left alone.
     public static func merge(
-        _ text: String, serverName: String, entry: MCPConfigValue, containerKey: String = "mcpServers",
-        replacing legacyNames: [String] = []
+        _ text: String, serverName: String, entry: MCPConfigValue, containerKey: String = "mcpServers"
     ) throws(ClientConfigMergeError) -> ClientConfigMerge {
         let bytes = Array(text.utf8)
         guard let root = try parseRoot(bytes) else {
@@ -102,14 +97,6 @@ public enum ClientConfigMerger {
         }
         let servers = try object(containerMember, key: containerKey, bytes: bytes)
         guard let existing = try member(serverName, in: servers, bytes: bytes) else {
-            if let legacy = try sameServer(legacyNames, as: entry, in: servers, bytes: bytes) {
-                let rendered =
-                    TextEscaping.jsonString(serverName) + ": "
-                    + entry.prettyJSON(indent: lineIndent(at: legacy.keyStart, bytes: bytes), unit: unit)
-                var out = bytes
-                out.replaceSubrange(legacy.keyStart..<legacy.valueEnd, with: Array(rendered.utf8))
-                return ClientConfigMerge(previousStatus: .needsUpdate, text: String(decoding: out, as: UTF8.self))
-            }
             return ClientConfigMerge(
                 previousStatus: .notConfigured,
                 text: inserting(key: serverName, value: entry, into: servers, bytes: bytes, unit: unit))
@@ -121,22 +108,6 @@ public enum ClientConfigMerger {
         var out = bytes
         out.replaceSubrange(existing.valueStart..<existing.valueEnd, with: Array(rendered.utf8))
         return ClientConfigMerge(previousStatus: .needsUpdate, text: String(decoding: out, as: UTF8.self))
-    }
-
-    /// The entry under one of `names` that is the server `entry` describes: it names every URL `entry` names.
-    private static func sameServer(
-        _ names: [String], as entry: MCPConfigValue, in servers: ObjectSpan, bytes: [UInt8]
-    ) throws(ClientConfigMergeError) -> Member? {
-        let urls = entry.strings.filter { $0.hasPrefix("http://") || $0.hasPrefix("https://") }
-        guard !urls.isEmpty else { return nil }
-        for name in names {
-            guard let candidate = try member(name, in: servers, bytes: bytes),
-                let value = decode(bytes[candidate.valueStart..<candidate.valueEnd])
-            else { continue }
-            let strings = Set(value.strings)
-            if urls.allSatisfy(strings.contains) { return candidate }
-        }
-        return nil
     }
 
     // MARK: - Editing
@@ -315,17 +286,5 @@ public enum ClientConfigMerger {
             let key = (try? JSONSerialization.jsonObject(with: Data(literal), options: .fragmentsAllowed)) as? String
         else { throw Malformed() }
         return key
-    }
-}
-
-extension MCPConfigValue {
-    /// Every string in the value, depth first.
-    fileprivate var strings: [String] {
-        switch self {
-        case .string(let text): [text]
-        case .integer: []
-        case .array(let items): items.flatMap(\.strings)
-        case .object(let members): members.flatMap(\.value.strings)
-        }
     }
 }

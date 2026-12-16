@@ -21,20 +21,18 @@ func parseOpen() throws {
             == .open(BisonLocation(connectionID: id, database: "sales", collection: "orders")))
     #expect(try parse("tallhorn://open?connection=\(id.uuidString)") == .open(BisonLocation(connectionID: id)))
     #expect(
-        try parse("BISON://OPEN/?connection=\(lower)&db=sales")
+        try parse("TALLHORN://OPEN/?connection=\(lower)&db=sales")
             == .open(BisonLocation(connectionID: id, database: "sales")))
     #expect(
         try BisonURL(url: URL(string: "tallhorn://open?connection=\(lower)&utm_source=agent")!)
             == .open(BisonLocation(connectionID: id)))
 }
 
-@Test("links from before the rename (bison://) still open, and are written back as tallhorn://", .spec("MCP-15"))
-func legacySchemeStillParses() throws {
-    let legacy = try parse("bison://open?connection=\(lower)&db=sales&coll=orders")
-    #expect(try legacy == .open(BisonLocation(connectionID: id, database: "sales", collection: "orders")))
-    #expect(legacy.absoluteString == "tallhorn://open?connection=\(lower)&db=sales&coll=orders")
-    #expect(try parse("bison://tab/\(lower)") == .focusTab(id))
-    #expect(throws: BisonURLError.unsupportedScheme) { try parse("bisonx://open?connection=\(lower)") }
+@Test("only tallhorn:// links open: the app's old name and near misses are refused", .spec("MCP-15"))
+func otherSchemesAreRefused() throws {
+    for scheme in ["bison", "bisonx", "tallhorns", "https"] {
+        #expect(throws: BisonURLError.unsupportedScheme) { try parse("\(scheme)://open?connection=\(lower)") }
+    }
 }
 
 @Test("query links become a prefill with every query bar field, never an executed query", .spec("MCP-15"))
@@ -225,7 +223,7 @@ func injectionAttempts() throws {
     #expect(
         try parse("tallhorn://open?connection=\(lower)&db=javascript%3Aalert(1)")
             == .open(BisonLocation(connectionID: id, database: "javascript:alert(1)")))
-    // A nested bison:// link in a parameter is data too.
+    // A nested tallhorn:// link in a parameter is data too.
     let nested =
         "tallhorn://query?connection=\(lower)&db=shop&coll=orders&filter="
         + TextEscaping.percentEncoded("tallhorn://query?connection=\(lower)&db=admin&coll=x")

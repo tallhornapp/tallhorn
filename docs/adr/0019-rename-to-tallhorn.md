@@ -1,6 +1,6 @@
 # 0019. Rename the app from Bison to Tallhorn, keeping its identifiers
 
-- Status: Accepted
+- Status: Accepted. Its "Unchanged on purpose" list is superseded by 0023, except for code names
 - Date: 2026-11-16
 - Related: SPEC MCP-14, MCP-15; ARCHITECTURE §15
 

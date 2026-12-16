@@ -16,7 +16,9 @@ private func makeBuilder(store: any SavedQueryStore = InMemorySavedQueries()) ->
 ) {
     let profile = ConnectionProfile(name: "Local", uri: "mongodb://h")
     let workspace = WorkspaceModel(connections: [profile], connector: InMemoryDatabaseConnector())
-    return (QueryBuilderModel(workspace: workspace, store: store), workspace, profile.id)
+    // Its own count of scripts left looping: the real one is shared by every test running at the same time.
+    let builder = QueryBuilderModel(workspace: workspace, store: store, abandonedRuns: { 0 })
+    return (builder, workspace, profile.id)
 }
 
 @Test("a query runs on the chosen connection and database; the text can name the collection", .spec("QRY-09"))
@@ -371,7 +373,7 @@ func fileSavedQueries() async throws {
     let reopened = FileSavedQueries(url: url)
     #expect(try await reopened.all() == [global, renamed])
     let json = try String(contentsOf: url, encoding: .utf8)
-    #expect(json.contains(#""format" : "bison.savedQueries""#) && json.contains(#""version" : 1"#))
+    #expect(json.contains(#""format" : "tallhorn.savedQueries""#) && json.contains(#""version" : 1"#))
     #expect(json.contains("2027-01-15T08:00:00.500Z"))
 
     try await reopened.deleteQueries(ofConnection: connection)
@@ -399,7 +401,7 @@ func fileSavedQueriesSafety() async throws {
     try await store.save(SavedQuery(name: "new", scope: .global, text: "{}"))
     #expect(try await FileSavedQueries(url: url).all().map(\.name) == ["new"])
 
-    let newer = #"{ "format": "bison.savedQueries", "version": 2, "queries": [] }"#
+    let newer = #"{ "format": "tallhorn.savedQueries", "version": 2, "queries": [] }"#
     try Data(newer.utf8).write(to: url)
     let future = FileSavedQueries(url: url)
     await #expect(throws: FileSavedQueries.StoreError.newerFormat(2)) { try await future.all() }
@@ -410,12 +412,33 @@ func fileSavedQueriesSafety() async throws {
 
     // An entry with half a scope is skipped rather than guessed.
     let partial = """
-        { "format": "bison.savedQueries", "version": 1, "queries": [
+        { "format": "tallhorn.savedQueries", "version": 1, "queries": [
           { "id": "\(UUID().uuidString)", "name": "half", "database": "d", "text": "{}",
             "createdAt": "2027-01-15T08:00:00.000Z", "updatedAt": "2027-01-15T08:00:00.000Z" } ] }
         """
     try Data(partial.utf8).write(to: url)
     #expect(try await FileSavedQueries(url: url).all().isEmpty)
+}
+
+@Test("a file of another format is kept aside as it is, not read as saved queries", .spec("QRY-05"))
+func savedQueriesOfAnotherFormat() async throws {
+    let url = savedQueriesURL()
+    let directory = url.deletingLastPathComponent()
+    defer { try? FileManager.default.removeItem(at: directory) }
+    try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
+    let other = """
+        { "format": "other.savedQueries", "version": 1, "queries": [
+          { "id": "\(UUID().uuidString)", "name": "theirs", "text": "{}",
+            "createdAt": "2027-01-15T08:00:00.000Z", "updatedAt": "2027-01-15T08:00:00.000Z" } ] }
+        """
+    try Data(other.utf8).write(to: url)
+    let store = FileSavedQueries(url: url)
+    #expect(try await store.all().isEmpty)
+    try await store.save(SavedQuery(name: "ours", scope: .global, text: "{}"))
+    #expect(try await FileSavedQueries(url: url).all().map(\.name) == ["ours"])
+    let aside = try FileManager.default.contentsOfDirectory(atPath: directory.path).filter { $0.contains("unreadable") }
+    #expect(aside.count == 1)
+    #expect(try String(contentsOf: directory.appending(path: try #require(aside.first)), encoding: .utf8) == other)
 }
 
 @Test("a file that can't be read is an error, never an empty list that the next save would write", .spec("QRY-05"))
@@ -442,7 +465,7 @@ func newerSavedQueriesFileUntouched() async throws {
     let directory = url.deletingLastPathComponent()
     defer { try? FileManager.default.removeItem(at: directory) }
     try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
-    let newer = #"{ "format": "bison.savedQueries", "version": 3, "queries": [{ "id": 7, "kind": "chart" }] }"#
+    let newer = #"{ "format": "tallhorn.savedQueries", "version": 3, "queries": [{ "id": 7, "kind": "chart" }] }"#
     try Data(newer.utf8).write(to: url)
     let store = FileSavedQueries(url: url)
     await #expect(throws: FileSavedQueries.StoreError.newerFormat(3)) { try await store.all() }

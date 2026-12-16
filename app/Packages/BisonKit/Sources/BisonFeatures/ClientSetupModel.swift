@@ -111,8 +111,7 @@ public final class ClientSetupModel: Identifiable {
         guard let setup, let key = client.configContainerKey else { return nil }
         do {
             let merge = try ClientConfigMerger.merge(
-                text, serverName: setup.serverName, entry: setup.serverEntry(for: client), containerKey: key,
-                replacing: MCPClientSetup.legacyServerNames)
+                text, serverName: setup.serverName, entry: setup.serverEntry(for: client), containerKey: key)
             fileResult = .success(merge.previousStatus)
             return merge
         } catch {

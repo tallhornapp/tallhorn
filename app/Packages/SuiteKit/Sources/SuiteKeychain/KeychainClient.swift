@@ -64,8 +64,8 @@ public struct LiveKeychainClient: KeychainClient {
     }
 
     /// The item's query. It always names its keychain: without `kSecUseDataProtectionKeychain`, macOS sends lookups,
-    /// updates and deletes to the login keychain *and* (for an app with an application identifier, such as the App
-    /// Store build) the data-protection keychain, so the login-keychain client deleted secrets just saved in the other.
+    /// updates and deletes to the login keychain *and*, for an app with an application identifier, the data-protection
+    /// keychain. A release build would then read a secret that another program left in the login keychain.
     package func baseQuery(service: String, account: String) -> [CFString: Any] {
         var query: [CFString: Any] = [
             kSecClass: kSecClassGenericPassword,
@@ -76,51 +76,6 @@ public struct LiveKeychainClient: KeychainClient {
         ]
         if let accessGroup { query[kSecAttrAccessGroup] = accessGroup }
         return query
-    }
-}
-
-/// Moves secrets from an old keychain to a new one as they're read: `primary` first; an item found only in `legacy`
-/// is copied to `primary` and removed from `legacy`. Used when switching to the data-protection keychain, so saved
-/// secrets aren't lost (a secret that seemed missing would make callers ask again, or mint a new token).
-public struct MigratingKeychainClient: KeychainClient {
-    public let primary: any KeychainClient
-    public let legacy: any KeychainClient
-
-    public init(primary: any KeychainClient, legacy: any KeychainClient) {
-        self.primary = primary
-        self.legacy = legacy
-    }
-
-    public func set(_ secret: String, service: String, account: String) throws {
-        try primary.set(secret, service: service, account: account)
-        // A stale copy left behind would come back if the primary item were ever deleted.
-        try? legacy.delete(service: service, account: account)
-        try rewriteIfLost(secret, service: service, account: account)
-    }
-
-    /// A legacy read that fails throws rather than reading as "none": callers must not replace a secret they
-    /// merely couldn't read.
-    public func get(service: String, account: String) throws -> String? {
-        if let secret = try primary.get(service: service, account: account) { return secret }
-        guard let secret = try legacy.get(service: service, account: account) else { return nil }
-        try primary.set(secret, service: service, account: account)
-        try? legacy.delete(service: service, account: account)
-        try rewriteIfLost(secret, service: service, account: account)
-        return secret
-    }
-
-    public func delete(service: String, account: String) throws {
-        try primary.delete(service: service, account: account)
-        try legacy.delete(service: service, account: account)
-    }
-
-    /// The legacy copy goes only once the primary one is written, so a primary that refuses a secret leaves the old
-    /// copy where it was. If deleting it reached the primary keychain too (a query that doesn't name its keychain
-    /// does), the secret is still in hand to write again.
-    private func rewriteIfLost(_ secret: String, service: String, account: String) throws {
-        if (try? primary.get(service: service, account: account)) != secret {
-            try primary.set(secret, service: service, account: account)
-        }
     }
 }
 

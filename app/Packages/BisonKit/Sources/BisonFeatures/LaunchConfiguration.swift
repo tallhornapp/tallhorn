@@ -88,7 +88,7 @@ public struct LaunchConfiguration: Sendable, Equatable {
         // Deterministic (hashValue changes every launch), so relaunches in a test keep their preferences.
         let name = dataDirectory.path.unicodeScalars.map { CharacterSet.alphanumerics.contains($0) ? String($0) : "_" }
             .joined()
-        return Self.suite(named: "com.bison.test.\(name.suffix(120))")
+        return Self.suite(named: "app.tallhorn.test.\(name.suffix(120))")
     }
 
     /// One instance per suite, so the main window and Settings observe the same object: each `@AppStorage` watches
@@ -158,7 +158,7 @@ public struct LaunchConfiguration: Sendable, Equatable {
             mode == .normal
             ? defaultDataDirectory
             : FileManager.default.temporaryDirectory.appendingPathComponent(
-                mode == .qa ? "Bison-QA" : "Bison-UITest", isDirectory: true)
+                mode == .qa ? "Tallhorn-QA" : "Tallhorn-UITest", isDirectory: true)
         return LaunchConfiguration(
             mode: mode,
             dataDirectory: dataDirectory ?? fallback,
@@ -173,10 +173,10 @@ public struct LaunchConfiguration: Sendable, Equatable {
         )
     }
 
-    /// `~/Library/Application Support/Bison`, inside the app's own container in the sandboxed Release build. There's no
+    /// `~/Library/Application Support/Tallhorn`, inside the app's own container in the sandboxed Release build. There's no
     /// app-group container: the app has no helper to share data with (ADR 0016).
     public static var defaultDataDirectory: URL {
-        URL.applicationSupportDirectory.appendingPathComponent("Bison", isDirectory: true)
+        URL.applicationSupportDirectory.appendingPathComponent("Tallhorn", isDirectory: true)
     }
 
     public static var isDebugBuild: Bool {

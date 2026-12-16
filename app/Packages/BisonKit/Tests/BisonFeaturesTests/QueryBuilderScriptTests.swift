@@ -8,12 +8,13 @@ import SuiteCore
 import SuiteTestSupport
 import Testing
 
-private func scriptBuilder(environment: ConnectionEnvironment = .none, readOnly: Bool = false) async -> (
-    QueryBuilderModel, WorkspaceModel
-) {
+private func scriptBuilder(
+    environment: ConnectionEnvironment = .none, readOnly: Bool = false, leftLooping: Int = 0
+) async -> (QueryBuilderModel, WorkspaceModel) {
     let profile = ConnectionProfile(name: "Local", uri: "mongodb://h", environment: environment, isReadOnly: readOnly)
     let workspace = WorkspaceModel(connections: [profile], connector: InMemoryDatabaseConnector())
-    let builder = QueryBuilderModel(workspace: workspace, store: InMemorySavedQueries())
+    // Its own count of scripts left looping: the real one is shared by every test running at the same time.
+    let builder = QueryBuilderModel(workspace: workspace, store: InMemorySavedQueries(), abandonedRuns: { leftLooping })
     builder.target = QueryBuilderModel.Target(connectionID: profile.id, database: "qa_shop")
     await builder.loadTargetLists()
     return (builder, workspace)
@@ -44,6 +45,38 @@ func scriptConsoleAndResults() async {
     #expect(builder.console.isEmpty)
 }
 
+@Test("a script runs while up to two cancelled ones still loop, and the console says so", .spec("QRY-10"))
+func scriptBesideLoopingOnes() async {
+    for left in 0...2 {
+        let (builder, _) = await scriptBuilder(leftLooping: left)
+        builder.text = "print('ran');\nprint('through')"
+        await builder.runAndWait()
+        #expect(builder.error == nil)
+        #expect(builder.console.filter { $0.kind == .output }.map(\.text) == ["ran", "through"])
+        let warnings = builder.console.filter { $0.kind == .warning }.map(\.text)
+        #expect(
+            warnings
+                == (left == 0
+                    ? []
+                    : [
+                        "A cancelled script is still running a JavaScript loop in the background; it stops when the loop ends."
+                    ]))
+    }
+}
+
+@Test("a fourth script doesn't start while three cancelled ones still loop, and says what to do", .spec("QRY-10"))
+func scriptRefusedBesideThreeLoopingOnes() async {
+    let (builder, _) = await scriptBuilder(leftLooping: 3)
+    builder.text = "print('ran');\ndb.orders.insertOne({ a: 1 })"
+    await builder.runAndWait()
+    #expect(
+        builder.error?.message
+            == "3 cancelled scripts are still running JavaScript loops. Quit and reopen Tallhorn to stop them before running another script."
+    )
+    #expect(builder.console.isEmpty && builder.result == .idle)
+    #expect(builder.scriptGate == nil && !builder.isRunning)
+}
+
 @Test("a script's value shows as results: documents, a count, or plain values", .spec("QRY-10"))
 func scriptValues() async {
     let (builder, _) = await scriptBuilder()
@@ -67,8 +100,7 @@ func scriptErrors() async {
     await builder.runAndWait()
     #expect(builder.error?.message.hasPrefix("Line 2: ReferenceError") == true)
     #expect((builder.error?.offset ?? 0) >= 17)
-    // (A parallel test's cancelled script may add a transient warning first.)
-    #expect(builder.console.map(\.kind).filter { $0 != .warning } == [.output, .error])
+    #expect(builder.console.map(\.kind) == [.output, .error])
     #expect(builder.outputTab == .console && builder.result == .idle)
 }
 

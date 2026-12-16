@@ -45,7 +45,7 @@ enum ResultShaper {
             // note; its text is still in the wrapped copy.
             shaped.json.append(
                 (try? JSONValue.parse(text)) ?? [
-                    "_bison_omitted": "This document nests too deeply to show as structured JSON; see the text copy."
+                    "_tallhorn_omitted": "This document nests too deeply to show as structured JSON; see the text copy."
                 ])
             shaped.consumed += 1
         }
@@ -58,7 +58,7 @@ enum ResultShaper {
         if let id = document["_id"] { elements.append(("_id", id)) }
         elements.append(
             (
-                "_bison_omitted",
+                "_tallhorn_omitted",
                 .string(
                     "This document is \(characters) characters, more than the \(caps.maxCharacters)-character result "
                         + "budget. Use a projection to fetch fewer fields.")

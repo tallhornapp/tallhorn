@@ -233,7 +233,7 @@ public final class AggregationModel {
     /// Replaces the pipeline with saved text (a history entry). When it doesn't parse, raw mode opens on it with
     /// the error, so nothing is lost. Returns true when it parsed.
     ///
-    /// - Parameter runsPreviews: false for text from outside Bison (a `bison://` link): previews run the pipeline
+    /// - Parameter runsPreviews: false for text from outside Bison (a `tallhorn://` link): previews run the pipeline
     ///   on the server, so nothing runs until the user edits a stage or runs it.
     @discardableResult
     public func open(pipelineText text: String, runsPreviews: Bool = true) -> Bool {

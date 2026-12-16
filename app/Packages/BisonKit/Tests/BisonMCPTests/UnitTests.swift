@@ -179,11 +179,11 @@ func scrubbing() {
 @Test("error text never names the Mac's user in a file path", .spec("MCP-36"))
 func homeFoldersScrubbed() {
     let text =
-        "Couldn't export /Users/alice.smith/Library/Containers/com.bison/Data/trust.pem "
+        "Couldn't export /Users/alice.smith/Library/Containers/app.tallhorn/Data/trust.pem "
         + "(file:///Users/alice.smith/certs/ca.pem) or “/Users/alice.smith”"
     let scrubbed = ErrorScrubber.scrub(text, hosts: [], redactor: .none)
     #expect(!scrubbed.contains("alice"), "\(scrubbed)")
-    #expect(scrubbed.contains("~/Library/Containers/com.bison/Data/trust.pem"))
+    #expect(scrubbed.contains("~/Library/Containers/app.tallhorn/Data/trust.pem"))
     #expect(scrubbed.contains("(~/certs/ca.pem)"))
 }
 

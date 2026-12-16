@@ -281,7 +281,7 @@ private actor SettingsFile {
         var isAccessing = false
     }
 
-    nonisolated private static let logger = Logger(subsystem: "com.bison.features", category: "dashboards")
+    nonisolated private static let logger = Logger(subsystem: "app.tallhorn.features", category: "dashboards")
     let url: URL
     /// The newest write so far: an older one arriving later is skipped.
     private var written = 0

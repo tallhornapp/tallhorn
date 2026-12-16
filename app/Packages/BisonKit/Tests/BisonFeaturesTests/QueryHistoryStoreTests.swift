@@ -238,7 +238,7 @@ func combinedMigrationsOnFreshDatabase() async throws {
 func migratesExistingDatabase() async throws {
     let dir = FileManager.default.temporaryDirectory.appendingPathComponent("bison-history-\(UUID().uuidString)")
     defer { try? FileManager.default.removeItem(at: dir) }
-    let url = dir.appendingPathComponent("Bison.sqlite")
+    let url = dir.appendingPathComponent("Tallhorn.sqlite")
 
     do {
         let repository = try StoredConnectionRepository(url: url, keychain: InMemoryKeychainClient())

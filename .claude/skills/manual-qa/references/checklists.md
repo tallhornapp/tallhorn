@@ -4,7 +4,7 @@ The IDs in brackets refer to `docs/SPEC.md`. Record each item as ✅ / ❌ / ⚠
 
 ## A. Smoke test (10 minutes, run every time)
 
-1. The app launches with a fresh data directory, shows the main window with the connections sidebar, and there are no console errors (`log stream --predicate 'subsystem BEGINSWITH "com.bison"' --level error`).
+1. The app launches with a fresh data directory, shows the main window with the connections sidebar, and there are no console errors (`log stream --predicate 'subsystem BEGINSWITH "app.tallhorn"' --level error`).
 2. Create a connection from the QA URI, then Test connection. Every step is green [CONN-01, CONN-05].
 3. Open it. The sidebar shows `qa_shop`, `qa_types`, `qa_edge` and `qa_empty` [UI-02].
 4. Open `qa_shop.orders`. The first page appears within the budget [NFR-02].
@@ -125,7 +125,7 @@ Setup: Settings → Agents → enable. Get the connection id from `mcp.sh call l
 - Bison not running: `mcp.sh tools` launches it hidden (no Dock icon until a window is needed), and tools answer within 10 s [MCP-10].
 - Rogue peer: a copy of `bison-mcp` re-signed ad hoc (`codesign -f -s - copy`) is **refused** by the app [MCP-11].
 - Audit log: every call above is present with the correct decision, with no document bodies and no secrets [MCP-40/41].
-- `bison://query?...` link: it prefills and never executes, and asks for confirmation [MCP-15].
+- `tallhorn://query?...` link: it prefills and never executes, and asks for confirmation [MCP-15].
 - Protocols: `mcp.sh tools` (legacy) and `mcp.sh modern tools/list` both work. The tool list is identical and deterministic [MCP-12].
 
 ## J. Free, and updates

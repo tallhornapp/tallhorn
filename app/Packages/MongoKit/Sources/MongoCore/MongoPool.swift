@@ -120,7 +120,7 @@ public final class MongoPool: Sendable {
     /// Validates `uri` and prepares the pool on a dedicated thread. Servers aren't contacted until the first
     /// operation, but libmongoc resolves `mongodb+srv` hosts synchronously here.
     public static func open(uri: String, configuration: Configuration = Configuration()) async throws -> MongoPool {
-        try await DedicatedThread.run(name: "com.bison.mongo.open") {
+        try await DedicatedThread.run(name: "app.tallhorn.mongo.open") {
             try MongoPool(uri: uri, configuration: configuration)
         }
     }

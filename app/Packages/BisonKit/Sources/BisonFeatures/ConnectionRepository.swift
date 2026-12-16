@@ -83,7 +83,7 @@ extension ConnectionRepository {
 }
 
 public final class StoredConnectionRepository: ConnectionRepository {
-    public static let keychainService = "com.bison.connection"
+    public static let keychainService = "app.tallhorn.connection"
 
     private let database: AppDatabase
     private let keychain: any KeychainClient
@@ -279,8 +279,8 @@ public final class StoredConnectionRepository: ConnectionRepository {
         let previous = try keychain.get(service: service, account: account)
         guard previous != secret else { return }
         let keychain = keychain
-        // Remembered before the change, so one that fails partway (a delete that removed one copy of two) is put
-        // back too; setting the old value again is harmless when nothing changed.
+        // Remembered before the change, so one that reports an error after it was made is put back too; setting the old
+        // value again is harmless when nothing changed.
         undo.append {
             if let previous {
                 try? keychain.set(previous, service: service, account: account)

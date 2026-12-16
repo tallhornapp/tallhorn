@@ -298,7 +298,7 @@ struct DNSAnswers {
 /// Owns one dnssd query; resumes its continuation exactly once (results, error, timeout or cancel).
 private final class QueryCollector: @unchecked Sendable {
     // All mutable state is confined to `queue` (dnssd callbacks are delivered there too).
-    private let queue = DispatchQueue(label: "com.bison.dns")
+    private let queue = DispatchQueue(label: "app.tallhorn.dns")
     private var ref: DNSServiceRef?
     private var answers = DNSAnswers(type: 0)
     private var continuation: CheckedContinuation<[[UInt8]], any Error>?

@@ -127,7 +127,7 @@ Reviewed 2026-09-30 in the Debug build against Sample Data and QA Shop.
 - [ ] After relaunch the key and config files still open, also after moving the key file within its folder.
 - [ ] An agent (`find`, `open_collection`, `open_connection`, `run_saved_query`, `open_query_in_builder`) on an SSH connection whose key isn't trusted: no question appears; the agent reads "Bison hasn't checked the SSH server key…"; the sidebar says "SSH server key not checked yet" and Retry asks.
 - [ ] An agent on a failing SSH connection (wrong host, refused sign-in, missing key file, changed key) reads only "The SSH tunnel for “X” couldn't open…", with no host, user or path; Bison shows the full problem.
-- [ ] `open 'bison://open?connection=<uuid>'` on an untrusted SSH connection: no question; the connection says to connect from the sidebar.
+- [ ] `open 'tallhorn://open?connection=<uuid>'` on an untrusted SSH connection: no question; the connection says to connect from the sidebar.
 - [ ] A dashboard widget on an untrusted SSH connection: no question on interval refresh or after a git pull; Refresh by hand asks.
 - [ ] The widget builder asks over its own sheet; closing the builder withdraws the question.
 - [ ] With the editor open, a question from the sidebar waits for the editor to close; Test Connection's own question shows over the editor.
@@ -137,7 +137,7 @@ Reviewed 2026-09-30 in the Debug build against Sample Data and QA Shop.
 - [ ] After changing the SSH server or port, the question names the server whose key was trusted before.
 - [ ] An agent opens a dashboard whose widget is on an untrusted SSH connection; break the file (conflict markers), Reload Dashboards, fix it, Try Again: the widget says "SSH server key not checked yet" and no question appears. Refresh by hand asks.
 - [ ] Start adding a widget on an untrusted SSH connection (the builder asks); an agent's `open_dashboard` of another dashboard withdraws the question, and of this one brings back neither the builder nor the question. Reopening it yourself brings the builder back, and choosing a database or collection asks in its sheet.
-- [ ] Open `bison://query?…` (or `pipeline`) on an untrusted SSH connection and confirm the prefill: no question; the connection says to connect from the sidebar.
+- [ ] Open `tallhorn://query?…` (or `pipeline`) on an untrusted SSH connection and confirm the prefill: no question; the connection says to connect from the sidebar.
 - [ ] A large import on one tunnelled connection while another runs queries: both finish, and a network pause never leaves Bison hung at 100% CPU.
 - [ ] With a connection open through a tunnel, `nc 127.0.0.1 <port>` (port from `lsof -nP -iTCP -sTCP:LISTEN -c Bison`) is disconnected at once, and Bison keeps working.
 - [ ] After a host key change, Test Connection shows SSH Server passed, SSH Host Key failed, and no spinner.
@@ -211,7 +211,7 @@ Reviewed 2026-09-30 in the Debug build against Sample Data and QA Shop.
 - [ ] Pinned, hidden and reordered columns and their widths survive a relaunch; Show All Columns restores them.
 - [ ] Clicking a `{…}` or `[…]` chip opens it in the tree view.
 - [ ] Click a cell: ⌘C copies that cell, Esc returns ⌘C to rows, "Copy Value as…" works, TSV defuses formulas.
-- [ ] A `bison://query` link into a closed collection fills in and runs nothing ("Not Run Yet").
+- [ ] A `tallhorn://query` link into a closed collection fills in and runs nothing ("Not Run Yet").
 - [ ] An empty collection keeps the query bar and status bar, and a draft filled in on it can be run.
 - [ ] A failed query keeps the previous results with a banner; a cancelled one keeps its page, Count and Export.
 - [ ] Editing a cell, then Next Page or ⌘↩, never writes into another document.
@@ -423,7 +423,7 @@ Reviewed 2026-09-30 in the Debug build against Sample Data and QA Shop.
 - [x] `activate: false` leaves Bison in the background; by default it comes forward.
 - [x] Agents can open and run single queries in the Query Builder, but never scripts or pipelines that write.
 - [x] Saved-query and dashboard tools respect levels; widgets refuse `$where`/`$out`; deleting a dashboard asks first.
-- [x] A `bison://query` link asks first, warns about server-side JavaScript, and fills in without running.
+- [x] A `tallhorn://query` link asks first, warns about server-side JavaScript, and fills in without running.
 
 **Audit and activity**
 - [x] Every call is recorded with its decision; documents are omitted; the token and redacted values never appear.

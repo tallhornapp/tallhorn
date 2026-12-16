@@ -124,9 +124,6 @@ public struct MCPClientSetup: Hashable, Sendable {
     /// Codex's default tool timeout is 60 s; long queries need longer (MCP-22).
     public static let codexToolTimeoutSeconds = 180
 
-    /// Names the server had in clients' configs before the app was renamed (Bison, 1.x); re-adding it replaces them.
-    public static let legacyServerNames = ["bison"]
-
     public init(serverURL: URL, token: String, serverName: String = "tallhorn") throws(MCPClientSetupError) {
         guard let scheme = serverURL.scheme?.lowercased(), scheme == "http" || scheme == "https",
             let host = serverURL.host(), !host.isEmpty, serverURL.user() == nil, serverURL.password() == nil,

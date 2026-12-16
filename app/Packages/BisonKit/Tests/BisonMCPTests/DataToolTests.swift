@@ -175,7 +175,7 @@ func characterBudget() async throws {
     ])
     let note = await huge.call("find", orders)
     #expect(note["returned"] == 1)
-    #expect(note["documents"]?.arrayValue?.first?["_bison_omitted"]?.stringValue?.contains("projection") == true)
+    #expect(note["documents"]?.arrayValue?.first?["_tallhorn_omitted"]?.stringValue?.contains("projection") == true)
 }
 
 @Test("limits above the cap are refused by the schema; limits within it are honoured", .spec("MCP-32"))
