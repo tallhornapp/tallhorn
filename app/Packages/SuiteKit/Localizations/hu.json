@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Engedélyezés erre a munkamenetre",
+      "allowOnce": "Engedélyezés egyszer",
+      "allowThisClientFor": "A kliens engedélyezése 1 percre",
+      "allowThisClientForMinutes": "A kliens engedélyezése %lld percre",
+      "approvalRequest": "Jóváhagyási kérelem",
+      "deniesAutomaticallyIn": "Automatikus elutasítás %@ múlva",
+      "deny": "Elutasítás",
+      "estimatedEffect": "Várható hatás",
+      "letsTheClientRun": "A kliens egyszer futtathatja ezt a műveletet.",
+      "letsTheClientRunSimilar": "A kliens újabb kérdés nélkül futtathat hasonló műveleteket.",
+      "location": "Hely",
+      "moreWaiting": "Még %lld kérés vár",
+      "operation": "Művelet",
+      "refusesTheRequest": "Elutasítja a kérelmet.",
+      "requestedBy": "Kérelmező: %@",
+      "target": "Cél",
+      "theClientReportedThis": "Ezt a nevet a kliens maga adta meg. Nem ellenőrizhető.",
+      "unverified": "Nem ellenőrzött"
+    },
+    "codeField": {
+      "suggestions": "Javaslatok"
+    },
+    "codeText": {
+      "code": "Kód",
+      "largeDocument": "Nagy dokumentum",
+      "showAll": "Összes megjelenítése (%@)",
+      "thisDocumentIsIts": "A dokumentum mérete %@. A gyors működés érdekében össze van csukva."
+    },
+    "dataGrid": {
+      "hideColumn": "Oszlop elrejtése",
+      "missing": "hiányzik",
+      "pinColumn": "Oszlop rögzítése",
+      "pinnedColumns": "Rögzített oszlopok",
+      "results": "Eredmények",
+      "showAllColumns": "Összes oszlop megjelenítése",
+      "showContents": "Tartalom megjelenítése",
+      "unpinColumn": "Oszlop rögzítésének feloldása"
+    },
+    "environmentBadge": {
+      "development": "Fejlesztői",
+      "environment": "Környezet: %@",
+      "production": "Éles",
+      "staging": "Előéles"
+    },
+    "notificationChannel": {
+      "allowOnce": "Engedélyezés egyszer",
+      "deny": "Elutasítás"
+    },
+    "outlineTree": {
+      "documentTree": "Dokumentumfa",
+      "key": "Kulcs",
+      "showMore": "További %lld megjelenítése",
+      "showingOf": "%1$@ / %2$@ megjelenítve",
+      "type": "Típus",
+      "value": "Érték"
+    },
+    "problem": {
+      "somethingWentWrong": "Hiba történt",
+      "theOperationCouldntBe": "A műveletet nem sikerült végrehajtani."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "Váratlan SSH-hiba történt.",
+      "anotherAppMayBe": "Lehet, hogy egy másik app használja.",
+      "cantFindSshHost": "A(z) %@ SSH-gazdagép nem található",
+      "cantOpenLocalPort": "Az SSH-alagúthoz nem nyitható meg a(z) %@ helyi port",
+      "cantReachSshHost": "A(z) %@ SSH-gazdagép nem érhető el",
+      "cantReadTheSsh": "Az SSH-magánkulcs nem olvasható",
+      "checkThatThePort": "Ellenőrizze, hogy a port egy SSH-szerverhez tartozik-e.",
+      "checkTheHostAnd": "Ellenőrizze a gazdagépet és a portot, valamint hogy nem blokkolja-e tűzfal vagy IP-engedélyezési lista.",
+      "checkTheHostName": "Ellenőrizze a gazdagép nevét, a hálózatot és a szükséges VPN-t.",
+      "checkTheKeyFile": "Ellenőrizze a kulcsfájlt és a jelmondatát.",
+      "checkTheSshPort": "Ellenőrizze az SSH-portot, és hogy fut-e az SSH-szerver.",
+      "checkTheUserName": "Ellenőrizze a felhasználónevet, és hogy a kulcs szerepel-e a szerver authorized_keys fájljában.",
+      "checkYourNetworkConnection": "Ellenőrizze a hálózati kapcsolatot, a VPN-t és a tűzfalat.",
+      "checkYourNetworkThen": "Ellenőrizze a hálózatot, majd csatlakozzon újra.",
+      "chooseASignIn": "Válasszon a szerver által támogatott bejelentkezési módot.",
+      "chooseAnotherLocalPort": "Válasszon másik helyi portot, vagy hagyja, hogy a rendszer automatikusan kiválasszon egy szabadot.",
+      "nothingIsAcceptingSsh": "A(z) %@ porton semmi sem fogad SSH-kapcsolatokat.",
+      "onlyTrustTheNew": "Csak akkor fogadja el az új kulcsot, ha a szerver rendszergazdája megerősíti, hogy lecserélték.",
+      "sshConnectionCancelled": "Az SSH-kapcsolat megszakítva",
+      "sshConnectionLost": "Az SSH-kapcsolat megszakadt",
+      "sshConnectionToRefused": "A(z) %@ elutasította az SSH-kapcsolatot",
+      "sshConnectionToTimed": "Az SSH-kapcsolat időtúllépés miatt megszakadt: %@",
+      "sshHandshakeFailed": "Sikertelen SSH-kézfogás",
+      "sshHostKeyHas": "Az SSH-gazdagépkulcs megváltozott",
+      "sshHostKeyNot": "Az SSH-gazdagépkulcs nem megbízható",
+      "sshServerDoesntAccept": "Az SSH-szerver nem fogadja el ezt a bejelentkezési módot",
+      "sshSignInAs": "Sikertelen SSH-bejelentkezés ezzel a felhasználóval: %@",
+      "sshTunnelFailed": "Az SSH-alagút létrehozása nem sikerült",
+      "theConnectionWasStopped": "A kapcsolat leállt, mert a szerver kulcsa nem megbízható.",
+      "theKeyFileCouldnt": "A kulcsfájlt nem sikerült megnyitni, vagy a jelmondat helytelen.",
+      "theNameCouldntBe": "A nevet nem sikerült címmé feloldani.",
+      "theServerAccepts": "A szerver által elfogadott módok: %@.",
+      "theServerDidntRespond": "A szerver nem válaszolt időben.",
+      "theServerIdentifiedItself": "A szerver más kulccsal azonosította magát, mint korábban. Lehet, hogy valaki lehallgatja a kapcsolatot.",
+      "theServerIsntAn": "A szerver nem SSH-szerver, vagy nincs olyan titkosítási beállítása, amelyet ez az alkalmazás is támogat.",
+      "theServerRejectedThe": "A szerver elutasította a jelszót vagy a kulcsot.",
+      "theTunnelToThe": "Az SSH-szerverhez vezető alagút leállt.",
+      "theTunnelWasClosed": "Az alagút bezárult, mielőtt elkészült volna.",
+      "thereIsNoNetwork": "Nincs hálózati útvonal a gazdagéphez."
+    }
+  }
+}

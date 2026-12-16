@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Dopusti za ovu sesiju",
+      "allowOnce": "Dopusti jednom",
+      "allowThisClientFor": "Dopusti ovom klijentu 1 minutu",
+      "allowThisClientForMinutes": "Dopusti ovom klijentu (minuta: %lld)",
+      "approvalRequest": "Zahtjev za odobrenje",
+      "deniesAutomaticallyIn": "Automatsko odbijanje za %@",
+      "deny": "Odbij",
+      "estimatedEffect": "Procijenjeni učinak",
+      "letsTheClientRun": "Dopušta klijentu da ovu radnju izvede jednom.",
+      "letsTheClientRunSimilar": "Dopušta klijentu da izvodi slične radnje bez ponovnog pitanja.",
+      "location": "Lokacija",
+      "moreWaiting": "Još zahtjeva na čekanju: %lld",
+      "operation": "Radnja",
+      "refusesTheRequest": "Odbija zahtjev.",
+      "requestedBy": "Zatražio: %@",
+      "target": "Cilj",
+      "theClientReportedThis": "Klijent je sam prijavio ovaj naziv. Ne može se provjeriti.",
+      "unverified": "Neprovjereno"
+    },
+    "codeField": {
+      "suggestions": "Prijedlozi"
+    },
+    "codeText": {
+      "code": "Kod",
+      "largeDocument": "Velik dokument",
+      "showAll": "Prikaži sve (%@)",
+      "thisDocumentIsIts": "Ovaj dokument ima %@. Sažet je kako bi prikaz ostao brz."
+    },
+    "dataGrid": {
+      "hideColumn": "Sakrij stupac",
+      "missing": "nedostaje",
+      "pinColumn": "Prikvači stupac",
+      "pinnedColumns": "Prikvačeni stupci",
+      "results": "Rezultati",
+      "showAllColumns": "Prikaži sve stupce",
+      "showContents": "Prikaži sadržaj",
+      "unpinColumn": "Otkvači stupac"
+    },
+    "environmentBadge": {
+      "development": "Razvoj",
+      "environment": "Okruženje: %@",
+      "production": "Produkcija",
+      "staging": "Predprodukcija"
+    },
+    "notificationChannel": {
+      "allowOnce": "Dopusti jednom",
+      "deny": "Odbij"
+    },
+    "outlineTree": {
+      "documentTree": "Stablo dokumenta",
+      "key": "Ključ",
+      "showMore": "Prikaži još %lld",
+      "showingOf": "Prikazano %@ od %@",
+      "type": "Vrsta",
+      "value": "Vrijednost"
+    },
+    "problem": {
+      "somethingWentWrong": "Nešto nije u redu",
+      "theOperationCouldntBe": "Radnju nije moguće dovršiti."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "Došlo je do neočekivane SSH greške.",
+      "anotherAppMayBe": "Možda ga koristi druga aplikacija.",
+      "cantFindSshHost": "Nije moguće pronaći SSH host %@",
+      "cantOpenLocalPort": "Nije moguće otvoriti lokalni port %@ za SSH tunel",
+      "cantReachSshHost": "Nije moguće dosegnuti SSH host %@",
+      "cantReadTheSsh": "Nije moguće pročitati privatni SSH ključ",
+      "checkThatThePort": "Provjerite pripada li port SSH poslužitelju.",
+      "checkTheHostAnd": "Provjerite host i port te blokira li vas vatrozid ili popis dopuštenih IP adresa.",
+      "checkTheHostName": "Provjerite naziv hosta, svoju mrežu i VPN koji vam je potreban.",
+      "checkTheKeyFile": "Provjerite datoteku ključa i njezinu lozinku.",
+      "checkTheSshPort": "Provjerite SSH port i radi li SSH poslužitelj.",
+      "checkTheUserName": "Provjerite korisničko ime i nalazi li se ključ u datoteci authorized_keys na poslužitelju.",
+      "checkYourNetworkConnection": "Provjerite mrežnu vezu, VPN i vatrozid.",
+      "checkYourNetworkThen": "Provjerite mrežu, zatim se ponovno povežite.",
+      "chooseASignIn": "Odaberite način prijave koji poslužitelj podržava.",
+      "chooseAnotherLocalPort": "Odaberite drugi lokalni port ili neka se slobodni port odabere automatski.",
+      "nothingIsAcceptingSsh": "Na portu %@ ništa ne prihvaća SSH veze.",
+      "onlyTrustTheNew": "Novom ključu vjerujte samo ako administrator poslužitelja potvrdi da je zamijenjen.",
+      "sshConnectionCancelled": "SSH veza je otkazana",
+      "sshConnectionLost": "SSH veza je izgubljena",
+      "sshConnectionToRefused": "SSH veza s %@ je odbijena",
+      "sshConnectionToTimed": "Isteklo je vrijeme SSH veze s %@",
+      "sshHandshakeFailed": "SSH rukovanje nije uspjelo",
+      "sshHostKeyHas": "Ključ SSH hosta je promijenjen",
+      "sshHostKeyNot": "Ključ SSH hosta nije pouzdan",
+      "sshServerDoesntAccept": "SSH poslužitelj ne prihvaća ovaj način prijave",
+      "sshSignInAs": "SSH prijava kao %@ nije uspjela",
+      "sshTunnelFailed": "SSH tunel nije uspio",
+      "theConnectionWasStopped": "Veza je zaustavljena jer ključ poslužitelja nije bio pouzdan.",
+      "theKeyFileCouldnt": "Datoteku ključa nije moguće otvoriti ili je lozinka pogrešna.",
+      "theNameCouldntBe": "Naziv nije moguće razriješiti u adresu.",
+      "theServerAccepts": "Poslužitelj prihvaća: %@.",
+      "theServerDidntRespond": "Poslužitelj nije odgovorio na vrijeme.",
+      "theServerIdentifiedItself": "Poslužitelj se identificirao drugim ključem nego prije. Netko bi mogao presretati vezu.",
+      "theServerIsntAn": "Poslužitelj nije SSH poslužitelj ili nema zajedničkih postavki šifriranja s ovom aplikacijom.",
+      "theServerRejectedThe": "Poslužitelj je odbio lozinku ili ključ.",
+      "theTunnelToThe": "Tunel do SSH poslužitelja prestao je raditi.",
+      "theTunnelWasClosed": "Tunel je zatvoren prije nego što je bio spreman.",
+      "thereIsNoNetwork": "Nema mrežne rute do hosta."
+    }
+  }
+}

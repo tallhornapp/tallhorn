@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "इस सत्र के लिए अनुमति दें",
+      "allowOnce": "एक बार अनुमति दें",
+      "allowThisClientFor": "इस क्लाइंट को 1 मिनट के लिए अनुमति दें",
+      "allowThisClientForMinutes": "इस क्लाइंट को %lld मिनट के लिए अनुमति दें",
+      "approvalRequest": "स्वीकृति अनुरोध",
+      "deniesAutomaticallyIn": "%@ में अपने-आप अस्वीकार हो जाएगा",
+      "deny": "अस्वीकार करें",
+      "estimatedEffect": "अनुमानित प्रभाव",
+      "letsTheClientRun": "क्लाइंट को यह ऑपरेशन एक बार चलाने देता है।",
+      "letsTheClientRunSimilar": "क्लाइंट को बिना दोबारा पूछे ऐसे ही ऑपरेशन चलाने देता है।",
+      "location": "स्थान",
+      "moreWaiting": "प्रतीक्षा में और अनुरोध: %lld",
+      "operation": "ऑपरेशन",
+      "refusesTheRequest": "अनुरोध अस्वीकार करता है।",
+      "requestedBy": "%@ द्वारा अनुरोधित",
+      "target": "लक्ष्य",
+      "theClientReportedThis": "यह नाम क्लाइंट ने ख़ुद बताया है। इसे सत्यापित नहीं किया जा सकता।",
+      "unverified": "असत्यापित"
+    },
+    "codeField": {
+      "suggestions": "सुझाव"
+    },
+    "codeText": {
+      "code": "कोड",
+      "largeDocument": "बड़ा डॉक्यूमेंट",
+      "showAll": "सभी दिखाएँ (%@)",
+      "thisDocumentIsIts": "यह डॉक्यूमेंट %@ का है। ऐप को तेज़ बनाए रखने के लिए इसे फ़ोल्ड किया गया है।"
+    },
+    "dataGrid": {
+      "hideColumn": "कॉलम छिपाएँ",
+      "missing": "मौजूद नहीं",
+      "pinColumn": "कॉलम पिन करें",
+      "pinnedColumns": "पिन किए गए कॉलम",
+      "results": "परिणाम",
+      "showAllColumns": "सभी कॉलम दिखाएँ",
+      "showContents": "सामग्री दिखाएँ",
+      "unpinColumn": "कॉलम अनपिन करें"
+    },
+    "environmentBadge": {
+      "development": "डेवलपमेंट",
+      "environment": "एनवायरनमेंट: %@",
+      "production": "प्रोडक्शन",
+      "staging": "स्टेजिंग"
+    },
+    "notificationChannel": {
+      "allowOnce": "एक बार अनुमति दें",
+      "deny": "अस्वीकार करें"
+    },
+    "outlineTree": {
+      "documentTree": "डॉक्यूमेंट ट्री",
+      "key": "की",
+      "showMore": "%lld और दिखाएँ",
+      "showingOf": "%2$@ में से %1$@ दिखाए जा रहे हैं",
+      "type": "प्रकार",
+      "value": "मान"
+    },
+    "problem": {
+      "somethingWentWrong": "कुछ ग़लत हो गया",
+      "theOperationCouldntBe": "ऑपरेशन पूरा नहीं हो सका।"
+    },
+    "sshError": {
+      "anUnexpectedSshError": "एक अनपेक्षित SSH त्रुटि हुई।",
+      "anotherAppMayBe": "हो सकता है कि कोई दूसरा ऐप इसका उपयोग कर रहा हो।",
+      "cantFindSshHost": "SSH होस्ट %@ नहीं मिल सका",
+      "cantOpenLocalPort": "SSH टनल के लिए लोकल पोर्ट %@ नहीं खुल सकता",
+      "cantReachSshHost": "SSH होस्ट %@ तक नहीं पहुँचा जा सकता",
+      "cantReadTheSsh": "SSH प्राइवेट की पढ़ी नहीं जा सकती",
+      "checkThatThePort": "जाँचें कि पोर्ट किसी SSH सर्वर का है।",
+      "checkTheHostAnd": "होस्ट और पोर्ट जाँचें, और यह भी कि कहीं कोई फ़ायरवॉल या IP अनुमति सूची आपको ब्लॉक तो नहीं कर रही।",
+      "checkTheHostName": "होस्ट नाम, अपना नेटवर्क, और ज़रूरी VPN जाँचें।",
+      "checkTheKeyFile": "की फ़ाइल और उसका पासफ़्रेज़ जाँचें।",
+      "checkTheSshPort": "SSH पोर्ट जाँचें, और यह भी कि SSH सर्वर चल रहा है।",
+      "checkTheUserName": "यूज़र नाम जाँचें, और यह भी कि की सर्वर की authorized_keys में है।",
+      "checkYourNetworkConnection": "अपना नेटवर्क कनेक्शन, VPN और फ़ायरवॉल जाँचें।",
+      "checkYourNetworkThen": "अपना नेटवर्क जाँचें, फिर दोबारा कनेक्ट करें।",
+      "chooseASignIn": "कोई ऐसी साइन-इन विधि चुनें जिसे सर्वर सपोर्ट करता है।",
+      "chooseAnotherLocalPort": "कोई दूसरा लोकल पोर्ट चुनें, या कोई खाली पोर्ट अपने-आप चुना जाने दें।",
+      "nothingIsAcceptingSsh": "पोर्ट %@ पर कोई भी SSH कनेक्शन स्वीकार नहीं कर रहा।",
+      "onlyTrustTheNew": "नई की पर तभी भरोसा करें जब सर्वर का एडमिनिस्ट्रेटर पुष्टि करे कि उसे बदला गया था।",
+      "sshConnectionCancelled": "SSH कनेक्शन रद्द किया गया",
+      "sshConnectionLost": "SSH कनेक्शन टूट गया",
+      "sshConnectionToRefused": "%@ से SSH कनेक्शन अस्वीकार किया गया",
+      "sshConnectionToTimed": "%@ से SSH कनेक्शन का समय समाप्त हो गया",
+      "sshHandshakeFailed": "SSH हैंडशेक विफल रहा",
+      "sshHostKeyHas": "SSH होस्ट की बदल गई है",
+      "sshHostKeyNot": "SSH होस्ट की विश्वसनीय नहीं है",
+      "sshServerDoesntAccept": "SSH सर्वर यह साइन-इन विधि स्वीकार नहीं करता",
+      "sshSignInAs": "%@ के रूप में SSH साइन इन विफल रहा",
+      "sshTunnelFailed": "SSH टनल विफल रहा",
+      "theConnectionWasStopped": "कनेक्शन रोक दिया गया, क्योंकि सर्वर की की विश्वसनीय नहीं थी।",
+      "theKeyFileCouldnt": "की फ़ाइल नहीं खुल सकी, या पासफ़्रेज़ ग़लत है।",
+      "theNameCouldntBe": "नाम को किसी पते में रिज़ॉल्व नहीं किया जा सका।",
+      "theServerAccepts": "सर्वर स्वीकार करता है: %@।",
+      "theServerDidntRespond": "सर्वर ने समय पर जवाब नहीं दिया।",
+      "theServerIdentifiedItself": "सर्वर ने पहले से अलग की के साथ अपनी पहचान दी। हो सकता है कोई कनेक्शन को बीच में रोक रहा हो।",
+      "theServerIsntAn": "सर्वर SSH सर्वर नहीं है, या उसकी कोई भी एन्क्रिप्शन सेटिंग इस ऐप से मेल नहीं खाती।",
+      "theServerRejectedThe": "सर्वर ने पासवर्ड या की अस्वीकार कर दी।",
+      "theTunnelToThe": "SSH सर्वर तक की टनल ने काम करना बंद कर दिया।",
+      "theTunnelWasClosed": "टनल तैयार होने से पहले ही बंद हो गई।",
+      "thereIsNoNetwork": "होस्ट तक कोई नेटवर्क मार्ग नहीं है।"
+    }
+  }
+}

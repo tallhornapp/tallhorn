@@ -1,0 +1,227 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "NSLocalNetworkUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتصل Tallhorn بخوادم MongoDB التي تضيفها، بما في ذلك الخوادم الموجودة على شبكتك المحلية."
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El Tallhorn es connecta als servidors de MongoDB que afegeixes, inclosos els de la teva xarxa local."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn se připojuje k serverům MongoDB, které přidáte, včetně serverů ve vaší místní síti."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn opretter forbindelse til de MongoDB-servere, du tilføjer, også servere på dit lokale netværk."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn verbindet sich mit den MongoDB-Servern, die Sie hinzufügen, auch mit Servern in Ihrem lokalen Netzwerk."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το Tallhorn συνδέεται με τους διακομιστές MongoDB που προσθέτετε, συμπεριλαμβανομένων διακομιστών στο τοπικό σας δίκτυο."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn connects to the MongoDB servers you add, including servers on your local network."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn se conecta a los servidores de MongoDB que añades, incluidos los de tu red local."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn se conecta a los servidores de MongoDB que agregas, incluidos los de tu red local."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn muodostaa yhteyden lisäämiisi MongoDB-palvelimiin, myös paikallisverkkosi palvelimiin."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn se connecte aux serveurs MongoDB que vous ajoutez, y compris ceux de votre réseau local."
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn se connecte aux serveurs MongoDB que vous ajoutez, y compris ceux de votre réseau local."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn מתחבר לשרתי MongoDB שנוספו בו, כולל שרתים ברשת המקומית."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn आपके द्वारा जोड़े गए MongoDB सर्वर से कनेक्ट होता है, जिनमें आपके लोकल नेटवर्क के सर्वर भी शामिल हैं।"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn se povezuje s MongoDB poslužiteljima koje dodate, uključujući poslužitelje na vašoj lokalnoj mreži."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Tallhorn csatlakozik a hozzáadott MongoDB-kiszolgálókhoz, a helyi hálózaton lévőket is beleértve."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn terhubung ke server MongoDB yang Anda tambahkan, termasuk server di jaringan lokal Anda."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn si connette ai server MongoDB che aggiungi, compresi quelli della tua rete locale."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn は、追加した MongoDB サーバ（ローカルネットワーク上のサーバを含む）に接続します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn은 사용자가 추가한 MongoDB 서버(로컬 네트워크의 서버 포함)에 연결합니다."
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn menyambung ke pelayan MongoDB yang anda tambah, termasuk pelayan pada rangkaian setempat anda."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn kobler til MongoDB-serverne du legger til, også servere på det lokale nettverket ditt."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn maakt verbinding met de MongoDB-servers die je toevoegt, ook met servers op je lokale netwerk."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn łączy się z dodanymi przez Ciebie serwerami MongoDB, także z serwerami w sieci lokalnej."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O Tallhorn se conecta aos servidores MongoDB que você adiciona, incluindo servidores na sua rede local."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O Tallhorn liga-se aos servidores MongoDB que adiciona, incluindo servidores na sua rede local."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn se conectează la serverele MongoDB pe care le adăugați, inclusiv la cele din rețeaua locală."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn подключается к добавленным вами серверам MongoDB, в том числе к серверам в вашей локальной сети."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn sa pripája k serverom MongoDB, ktoré pridáte, vrátane serverov vo vašej lokálnej sieti."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn ansluter till de MongoDB-servrar du lägger till, även servrar i ditt lokala nätverk."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn เชื่อมต่อกับเซิร์ฟเวอร์ MongoDB ที่คุณเพิ่ม รวมถึงเซิร์ฟเวอร์ในเครือข่ายเฉพาะที่ของคุณ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn, eklediğiniz MongoDB sunucularına, yerel ağınızdaki sunucular da dahil olmak üzere bağlanır."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn підключається до доданих вами серверів MongoDB, зокрема до серверів у вашій локальній мережі."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn kết nối với các máy chủ MongoDB mà bạn thêm, bao gồm cả các máy chủ trong mạng cục bộ của bạn."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn 会连接你添加的 MongoDB 服务器，包括本地网络上的服务器。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallhorn 會連線至你加入的 MongoDB 伺服器，包括區域網路上的伺服器。"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

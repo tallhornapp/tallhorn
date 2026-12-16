@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Sta toe voor deze sessie",
+      "allowOnce": "Sta eenmaal toe",
+      "allowThisClientFor": "Sta deze client 1 minuut toe",
+      "allowThisClientForMinutes": "Sta deze client %lld minuten toe",
+      "approvalRequest": "Verzoek om goedkeuring",
+      "deniesAutomaticallyIn": "Wordt automatisch geweigerd over %@",
+      "deny": "Weiger",
+      "estimatedEffect": "Geschat effect",
+      "letsTheClientRun": "Laat de client deze bewerking één keer uitvoeren.",
+      "letsTheClientRunSimilar": "Laat de client vergelijkbare bewerkingen uitvoeren zonder het opnieuw te vragen.",
+      "location": "Locatie",
+      "moreWaiting": "Nog wachtende verzoeken: %lld",
+      "operation": "Bewerking",
+      "refusesTheRequest": "Weigert het verzoek.",
+      "requestedBy": "Aangevraagd door %@",
+      "target": "Doel",
+      "theClientReportedThis": "De client heeft deze naam zelf opgegeven. Deze kan niet worden geverifieerd.",
+      "unverified": "Niet geverifieerd"
+    },
+    "codeField": {
+      "suggestions": "Suggesties"
+    },
+    "codeText": {
+      "code": "Code",
+      "largeDocument": "Groot document",
+      "showAll": "Toon alles (%@)",
+      "thisDocumentIsIts": "Dit document is %@. Het is ingevouwen zodat alles snel blijft reageren."
+    },
+    "dataGrid": {
+      "hideColumn": "Verberg kolom",
+      "missing": "ontbreekt",
+      "pinColumn": "Maak kolom vast",
+      "pinnedColumns": "Vastgemaakte kolommen",
+      "results": "Resultaten",
+      "showAllColumns": "Toon alle kolommen",
+      "showContents": "Toon inhoud",
+      "unpinColumn": "Maak kolom los"
+    },
+    "environmentBadge": {
+      "development": "Ontwikkeling",
+      "environment": "Omgeving: %@",
+      "production": "Productie",
+      "staging": "Staging"
+    },
+    "notificationChannel": {
+      "allowOnce": "Sta eenmaal toe",
+      "deny": "Weiger"
+    },
+    "outlineTree": {
+      "documentTree": "Documentboom",
+      "key": "Sleutel",
+      "showMore": "Toon nog %lld",
+      "showingOf": "%@ van %@ getoond",
+      "type": "Type",
+      "value": "Waarde"
+    },
+    "problem": {
+      "somethingWentWrong": "Er is iets misgegaan",
+      "theOperationCouldntBe": "De bewerking kon niet worden voltooid."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "Er is een onverwachte SSH-fout opgetreden.",
+      "anotherAppMayBe": "Mogelijk gebruikt een andere app deze.",
+      "cantFindSshHost": "Kan SSH-host %@ niet vinden",
+      "cantOpenLocalPort": "Kan lokale poort %@ niet openen voor de SSH-tunnel",
+      "cantReachSshHost": "Kan SSH-host %@ niet bereiken",
+      "cantReadTheSsh": "Kan de persoonlijke SSH-sleutel niet lezen",
+      "checkThatThePort": "Controleer of de poort bij een SSH-server hoort.",
+      "checkTheHostAnd": "Controleer de host en poort, en of een firewall of IP-toegangslijst je blokkeert.",
+      "checkTheHostName": "Controleer de hostnaam, je netwerk en een eventueel benodigde VPN.",
+      "checkTheKeyFile": "Controleer het sleutelbestand en de wachtwoordzin.",
+      "checkTheSshPort": "Controleer de SSH-poort en of de SSH-server actief is.",
+      "checkTheUserName": "Controleer de gebruikersnaam en of de sleutel in authorized_keys van de server staat.",
+      "checkYourNetworkConnection": "Controleer je netwerkverbinding, VPN en firewall.",
+      "checkYourNetworkThen": "Controleer je netwerk en maak opnieuw verbinding.",
+      "chooseASignIn": "Kies een inlogmethode die de server ondersteunt.",
+      "chooseAnotherLocalPort": "Kies een andere lokale poort of laat automatisch een vrije poort kiezen.",
+      "nothingIsAcceptingSsh": "Niets accepteert SSH-verbindingen op poort %@.",
+      "onlyTrustTheNew": "Vertrouw de nieuwe sleutel alleen als de beheerder van de server bevestigt dat deze is vervangen.",
+      "sshConnectionCancelled": "SSH-verbinding geannuleerd",
+      "sshConnectionLost": "SSH-verbinding verbroken",
+      "sshConnectionToRefused": "SSH-verbinding met %@ geweigerd",
+      "sshConnectionToTimed": "Time-out bij SSH-verbinding met %@",
+      "sshHandshakeFailed": "SSH-handshake mislukt",
+      "sshHostKeyHas": "SSH-hostsleutel is gewijzigd",
+      "sshHostKeyNot": "SSH-hostsleutel niet vertrouwd",
+      "sshServerDoesntAccept": "SSH-server accepteert deze inlogmethode niet",
+      "sshSignInAs": "SSH-inloggen als %@ mislukt",
+      "sshTunnelFailed": "SSH-tunnel mislukt",
+      "theConnectionWasStopped": "De verbinding is gestopt omdat de sleutel van de server niet werd vertrouwd.",
+      "theKeyFileCouldnt": "Het sleutelbestand kon niet worden geopend, of de wachtwoordzin is onjuist.",
+      "theNameCouldntBe": "De naam kon niet worden omgezet in een adres.",
+      "theServerAccepts": "De server accepteert: %@.",
+      "theServerDidntRespond": "De server reageerde niet op tijd.",
+      "theServerIdentifiedItself": "De server identificeerde zich met een andere sleutel dan eerder. Iemand kan de verbinding onderscheppen.",
+      "theServerIsntAn": "De server is geen SSH-server of heeft geen versleutelingsinstellingen gemeen met deze app.",
+      "theServerRejectedThe": "De server weigerde het wachtwoord of de sleutel.",
+      "theTunnelToThe": "De tunnel naar de SSH-server werkt niet meer.",
+      "theTunnelWasClosed": "De tunnel is gesloten voordat deze gereed was.",
+      "thereIsNoNetwork": "Er is geen netwerkroute naar de host."
+    }
+  }
+}

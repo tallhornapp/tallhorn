@@ -1,0 +1,5 @@
+// The project's settings file for Release (project.yml, configFiles): the Apple team that signs releases.
+// The team isn't in the source. It comes from Team.local.xcconfig beside this file, which Git ignores and which holds
+// one line: DEVELOPMENT_TEAM = <your team ID>. Without that file a Release build has no team and stops at signing;
+// Debug never needs one.
+#include? "Team.local.xcconfig"

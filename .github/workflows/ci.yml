@@ -1,0 +1,55 @@
+# Checks a pull request and every change to main. It has no secrets and can only read the repository.
+name: Checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: xcode-27
+    timeout-minutes: 90
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Formatting
+        run: make lint
+
+      # OpenSSL, libmongoc, zstd and libssh2 take 10 to 20 minutes to build and change rarely.
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: app/Vendor/*.xcframework
+          key: vendor-xcode-27.2-${{ hashFiles('app/scripts/build-cmongo.sh', 'app/scripts/build-cssh2.sh') }}
+
+      - name: Tools, C libraries and the Xcode project
+        run: make bootstrap
+
+      - name: Texts and their translations
+        run: make strings-check
+
+      - name: The scripts' own tests
+        run: python3 -m unittest discover -s app/scripts -p "test_*.py"
+
+      # Not here: the test targets with snapshots. Their pictures are recorded on the maintainer's Mac, and another
+      # macOS version draws some of them differently.
+      - name: Unit tests
+        run: >
+          app/scripts/test.sh unit
+          -skip-testing:BisonUIViewTests
+          -skip-testing:SuiteUITests
+          -skip-testing:SuiteDesignTests
+          -skip-testing:SuiteEditorTests
+          -skip-testing:SuiteTestSupportTests
+          -skip-testing:MCPAppKitUITests

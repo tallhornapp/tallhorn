@@ -1,0 +1,52 @@
+#!/usr/bin/env bash
+# Keeps secrets out of commits. Turn it on once per clone: git config core.hooksPath .githooks
+#
+# 1. gitleaks scans the staged text.
+# 2. gitleaks skips binary files completely (its path rules don't run on them either), so this script checks those:
+#    only common image, video, audio and font formats may be committed, judged by content and not by extension.
+# 3. Files that hold keys or passwords by definition (.p12, .p8, .env, provisioning profiles…) are refused by name.
+#
+# A file that must be committed anyway: add its exact path as a line in .githooks/allowed-files, in the same commit.
+set -uo pipefail
+cd "$(git rev-parse --show-toplevel)" || exit 1
+allowed=.githooks/allowed-files
+failed=0
+
+refuse() {
+  [[ -f $allowed ]] && grep -qxF -- "$1" "$allowed" && return
+  echo "pre-commit: $1: $2" >&2
+  failed=1
+}
+
+# One record per staged file: added<TAB>deleted<TAB>path<NUL>. Git prints "-" for both counts of a binary file.
+while IFS=$'\t' read -r -d '' added _ path; do
+  name=$(basename -- "$path" | tr '[:upper:]' '[:lower:]')
+  case $name in
+    .env.example | .env.sample | *.env.example) ;;
+    *.p12 | *.pfx | *.p8 | *.key | *.ppk | *.jks | *.keystore | *.keychain | *.keychain-db | *.kdbx | \
+      *.mobileprovision | *.provisionprofile | id_rsa | id_dsa | id_ecdsa | id_ed25519 | .env | .env.* | *.env)
+      refuse "$path" "this kind of file holds keys or passwords"
+      continue
+      ;;
+  esac
+  [[ $added == - ]] || continue
+  type=$(git cat-file blob ":0:$path" | file -b --mime-type -)
+  case $type in
+    # Named formats only: file(1) takes random bytes for weakly marked ones, such as image/x-tga.
+    image/png | image/jpeg | image/gif | image/webp | image/avif | image/heic | image/tiff | image/x-icns) ;;
+    image/vnd.microsoft.icon | video/mp4 | video/quicktime | audio/x-m4a) ;;
+    font/woff | font/woff2 | font/sfnt | font/ttf | font/otf | application/vnd.ms-opentype) ;;
+    *) refuse "$path" "binary file ($type), which gitleaks can't scan" ;;
+  esac
+done < <(git diff --cached --no-renames --diff-filter=d --numstat -z)
+
+if ! command -v gitleaks >/dev/null; then
+  echo "pre-commit: gitleaks isn't installed, so the commit wasn't scanned. Run: brew install gitleaks" >&2
+  exit 1
+fi
+gitleaks git --staged --no-banner --redact --verbose . || failed=1
+
+if ((failed)); then
+  echo "pre-commit: commit stopped. Unstage the file (git restore --staged <path>), or see .githooks/pre-commit for exceptions." >&2
+fi
+exit "$failed"

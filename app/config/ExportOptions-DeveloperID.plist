@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Developer ID export for the download (`make dmg`) with automatic signing: Xcode signs with the team's
+	     Developer ID Application certificate and embeds a Developer ID provisioning profile. scripts/release.sh fills
+	     in teamID from Team.local.xcconfig; notarization happens after, with notarytool. -->
+	<key>method</key>
+	<string>developer-id</string>
+	<key>destination</key>
+	<string>export</string>
+	<key>signingStyle</key>
+	<string>automatic</string>
+	<key>teamID</key>
+	<string></string>
+</dict>
+</plist>

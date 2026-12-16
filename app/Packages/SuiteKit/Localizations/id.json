@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Izinkan untuk Sesi Ini",
+      "allowOnce": "Izinkan Sekali",
+      "allowThisClientFor": "Izinkan Klien Ini selama 1 Menit",
+      "allowThisClientForMinutes": "Izinkan Klien Ini selama %lld Menit",
+      "approvalRequest": "Permintaan Persetujuan",
+      "deniesAutomaticallyIn": "Ditolak otomatis dalam %@",
+      "deny": "Tolak",
+      "estimatedEffect": "Perkiraan Dampak",
+      "letsTheClientRun": "Mengizinkan klien menjalankan operasi ini satu kali.",
+      "letsTheClientRunSimilar": "Mengizinkan klien menjalankan operasi serupa tanpa bertanya lagi.",
+      "location": "Lokasi",
+      "moreWaiting": "%lld permintaan lagi menunggu",
+      "operation": "Operasi",
+      "refusesTheRequest": "Menolak permintaan.",
+      "requestedBy": "Diminta oleh %@",
+      "target": "Target",
+      "theClientReportedThis": "Klien melaporkan nama ini sendiri. Nama ini tidak dapat diverifikasi.",
+      "unverified": "Tidak Terverifikasi"
+    },
+    "codeField": {
+      "suggestions": "Saran"
+    },
+    "codeText": {
+      "code": "Kode",
+      "largeDocument": "Dokumen Besar",
+      "showAll": "Tampilkan Semua (%@)",
+      "thisDocumentIsIts": "Dokumen ini berukuran %@. Dokumen dilipat agar tetap responsif."
+    },
+    "dataGrid": {
+      "hideColumn": "Sembunyikan Kolom",
+      "missing": "tidak ada",
+      "pinColumn": "Sematkan Kolom",
+      "pinnedColumns": "Kolom yang Disematkan",
+      "results": "Hasil",
+      "showAllColumns": "Tampilkan Semua Kolom",
+      "showContents": "Tampilkan Isi",
+      "unpinColumn": "Lepas Sematan Kolom"
+    },
+    "environmentBadge": {
+      "development": "Pengembangan",
+      "environment": "Lingkungan: %@",
+      "production": "Produksi",
+      "staging": "Staging"
+    },
+    "notificationChannel": {
+      "allowOnce": "Izinkan Sekali",
+      "deny": "Tolak"
+    },
+    "outlineTree": {
+      "documentTree": "Pohon Dokumen",
+      "key": "Kunci",
+      "showMore": "Tampilkan %lld Lainnya",
+      "showingOf": "Menampilkan %@ dari %@",
+      "type": "Jenis",
+      "value": "Nilai"
+    },
+    "problem": {
+      "somethingWentWrong": "Terjadi kesalahan",
+      "theOperationCouldntBe": "Operasi tidak dapat diselesaikan."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "Terjadi kesalahan SSH yang tidak terduga.",
+      "anotherAppMayBe": "App lain mungkin sedang menggunakannya.",
+      "cantFindSshHost": "Tidak dapat menemukan host SSH %@",
+      "cantOpenLocalPort": "Tidak dapat membuka port lokal %@ untuk tunnel SSH",
+      "cantReachSshHost": "Tidak dapat menjangkau host SSH %@",
+      "cantReadTheSsh": "Tidak dapat membaca kunci privat SSH",
+      "checkThatThePort": "Pastikan port tersebut milik server SSH.",
+      "checkTheHostAnd": "Periksa host dan port, serta apakah firewall atau daftar IP yang diizinkan memblokir Anda.",
+      "checkTheHostName": "Periksa nama host, jaringan Anda, dan VPN yang Anda perlukan.",
+      "checkTheKeyFile": "Periksa file kunci dan frasa sandinya.",
+      "checkTheSshPort": "Periksa port SSH dan pastikan server SSH sedang berjalan.",
+      "checkTheUserName": "Periksa nama pengguna, dan pastikan kunci ada di authorized_keys server.",
+      "checkYourNetworkConnection": "Periksa koneksi jaringan, VPN, dan firewall Anda.",
+      "checkYourNetworkThen": "Periksa jaringan Anda, lalu hubungkan kembali.",
+      "chooseASignIn": "Pilih metode masuk yang didukung server.",
+      "chooseAnotherLocalPort": "Pilih port lokal lain, atau biarkan port yang tersedia dipilih secara otomatis.",
+      "nothingIsAcceptingSsh": "Tidak ada yang menerima koneksi SSH di port %@.",
+      "onlyTrustTheNew": "Percayai kunci baru hanya jika administrator server mengonfirmasi bahwa kunci tersebut telah diganti.",
+      "sshConnectionCancelled": "Koneksi SSH dibatalkan",
+      "sshConnectionLost": "Koneksi SSH terputus",
+      "sshConnectionToRefused": "Koneksi SSH ke %@ ditolak",
+      "sshConnectionToTimed": "Waktu koneksi SSH ke %@ habis",
+      "sshHandshakeFailed": "Handshake SSH gagal",
+      "sshHostKeyHas": "Kunci host SSH telah berubah",
+      "sshHostKeyNot": "Kunci host SSH tidak dipercaya",
+      "sshServerDoesntAccept": "Server SSH tidak menerima metode masuk ini",
+      "sshSignInAs": "Gagal masuk SSH sebagai %@",
+      "sshTunnelFailed": "Tunnel SSH gagal",
+      "theConnectionWasStopped": "Koneksi dihentikan karena kunci server tidak dipercaya.",
+      "theKeyFileCouldnt": "File kunci tidak dapat dibuka, atau frasa sandinya salah.",
+      "theNameCouldntBe": "Nama tidak dapat diterjemahkan ke alamat.",
+      "theServerAccepts": "Server menerima: %@.",
+      "theServerDidntRespond": "Server tidak merespons tepat waktu.",
+      "theServerIdentifiedItself": "Server mengidentifikasi dirinya dengan kunci yang berbeda dari sebelumnya. Seseorang mungkin sedang menyadap koneksi.",
+      "theServerIsntAn": "Server bukan server SSH, atau tidak memiliki pengaturan enkripsi yang sama dengan app ini.",
+      "theServerRejectedThe": "Server menolak kata sandi atau kunci.",
+      "theTunnelToThe": "Tunnel ke server SSH berhenti berfungsi.",
+      "theTunnelWasClosed": "Tunnel ditutup sebelum siap.",
+      "thereIsNoNetwork": "Tidak ada rute jaringan ke host."
+    }
+  }
+}

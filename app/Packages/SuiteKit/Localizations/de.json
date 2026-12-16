@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Für diese Sitzung erlauben",
+      "allowOnce": "Einmal erlauben",
+      "allowThisClientFor": "Diesem Client 1 Minute lang erlauben",
+      "allowThisClientForMinutes": "Diesem Client %lld Minuten lang erlauben",
+      "approvalRequest": "Freigabeanfrage",
+      "deniesAutomaticallyIn": "Wird in %@ automatisch abgelehnt",
+      "deny": "Ablehnen",
+      "estimatedEffect": "Voraussichtliche Auswirkung",
+      "letsTheClientRun": "Erlaubt dem Client, diesen Vorgang einmal auszuführen.",
+      "letsTheClientRunSimilar": "Erlaubt dem Client, ähnliche Vorgänge ohne erneute Nachfrage auszuführen.",
+      "location": "Ort",
+      "moreWaiting": "^[%lld weitere Anfrage](inflect: true) ausstehend",
+      "operation": "Vorgang",
+      "refusesTheRequest": "Lehnt die Anfrage ab.",
+      "requestedBy": "Angefragt von %@",
+      "target": "Ziel",
+      "theClientReportedThis": "Der Client hat diesen Namen selbst angegeben. Er kann nicht überprüft werden.",
+      "unverified": "Nicht überprüft"
+    },
+    "codeField": {
+      "suggestions": "Vorschläge"
+    },
+    "codeText": {
+      "code": "Code",
+      "largeDocument": "Großes Dokument",
+      "showAll": "Alles anzeigen (%@)",
+      "thisDocumentIsIts": "Dieses Dokument ist %@ groß. Es ist eingeklappt, damit alles flüssig reagiert."
+    },
+    "dataGrid": {
+      "hideColumn": "Spalte ausblenden",
+      "missing": "fehlt",
+      "pinColumn": "Spalte fixieren",
+      "pinnedColumns": "Fixierte Spalten",
+      "results": "Ergebnisse",
+      "showAllColumns": "Alle Spalten einblenden",
+      "showContents": "Inhalt anzeigen",
+      "unpinColumn": "Fixierung aufheben"
+    },
+    "environmentBadge": {
+      "development": "Entwicklung",
+      "environment": "Umgebung: %@",
+      "production": "Produktion",
+      "staging": "Staging"
+    },
+    "notificationChannel": {
+      "allowOnce": "Einmal erlauben",
+      "deny": "Ablehnen"
+    },
+    "outlineTree": {
+      "documentTree": "Dokumentbaum",
+      "key": "Schlüssel",
+      "showMore": "%lld weitere anzeigen",
+      "showingOf": "%@ von %@ angezeigt",
+      "type": "Typ",
+      "value": "Wert"
+    },
+    "problem": {
+      "somethingWentWrong": "Etwas ist schiefgegangen",
+      "theOperationCouldntBe": "Der Vorgang konnte nicht abgeschlossen werden."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "Ein unerwarteter SSH-Fehler ist aufgetreten.",
+      "anotherAppMayBe": "Möglicherweise wird er von einer anderen App verwendet.",
+      "cantFindSshHost": "SSH-Host %@ nicht gefunden",
+      "cantOpenLocalPort": "Lokaler Port %@ für den SSH-Tunnel kann nicht geöffnet werden",
+      "cantReachSshHost": "SSH-Host %@ nicht erreichbar",
+      "cantReadTheSsh": "Privater SSH-Schlüssel kann nicht gelesen werden",
+      "checkThatThePort": "Prüfen Sie, ob der Port zu einem SSH-Server gehört.",
+      "checkTheHostAnd": "Prüfen Sie Host und Port und ob eine Firewall oder eine IP-Zulassungsliste Sie blockiert.",
+      "checkTheHostName": "Prüfen Sie den Hostnamen, Ihr Netzwerk und ein eventuell benötigtes VPN.",
+      "checkTheKeyFile": "Prüfen Sie die Schlüsseldatei und ihre Passphrase.",
+      "checkTheSshPort": "Prüfen Sie den SSH-Port und ob der SSH-Server läuft.",
+      "checkTheUserName": "Prüfen Sie den Benutzernamen und ob der Schlüssel in authorized_keys auf dem Server steht.",
+      "checkYourNetworkConnection": "Prüfen Sie Ihre Netzwerkverbindung, Ihr VPN und Ihre Firewall.",
+      "checkYourNetworkThen": "Prüfen Sie Ihr Netzwerk und verbinden Sie sich dann erneut.",
+      "chooseASignIn": "Wählen Sie eine Anmeldemethode, die der Server unterstützt.",
+      "chooseAnotherLocalPort": "Wählen Sie einen anderen lokalen Port oder lassen Sie automatisch einen freien wählen.",
+      "nothingIsAcceptingSsh": "Auf Port %@ nimmt nichts SSH-Verbindungen an.",
+      "onlyTrustTheNew": "Vertrauen Sie dem neuen Schlüssel nur, wenn der Administrator des Servers bestätigt, dass er ersetzt wurde.",
+      "sshConnectionCancelled": "SSH-Verbindung abgebrochen",
+      "sshConnectionLost": "SSH-Verbindung unterbrochen",
+      "sshConnectionToRefused": "SSH-Verbindung zu %@ abgelehnt",
+      "sshConnectionToTimed": "Zeitüberschreitung bei der SSH-Verbindung zu %@",
+      "sshHandshakeFailed": "SSH-Handshake fehlgeschlagen",
+      "sshHostKeyHas": "SSH-Hostschlüssel hat sich geändert",
+      "sshHostKeyNot": "SSH-Hostschlüssel nicht vertrauenswürdig",
+      "sshServerDoesntAccept": "SSH-Server akzeptiert diese Anmeldemethode nicht",
+      "sshSignInAs": "SSH-Anmeldung als %@ fehlgeschlagen",
+      "sshTunnelFailed": "SSH-Tunnel fehlgeschlagen",
+      "theConnectionWasStopped": "Die Verbindung wurde gestoppt, weil dem Schlüssel des Servers nicht vertraut wurde.",
+      "theKeyFileCouldnt": "Die Schlüsseldatei konnte nicht geöffnet werden oder die Passphrase ist falsch.",
+      "theNameCouldntBe": "Der Name konnte nicht in eine Adresse aufgelöst werden.",
+      "theServerAccepts": "Der Server akzeptiert: %@.",
+      "theServerDidntRespond": "Der Server hat nicht rechtzeitig geantwortet.",
+      "theServerIdentifiedItself": "Der Server hat sich mit einem anderen Schlüssel als zuvor ausgewiesen. Jemand könnte die Verbindung abfangen.",
+      "theServerIsntAn": "Der Server ist kein SSH-Server oder hat keine gemeinsamen Verschlüsselungseinstellungen mit dieser App.",
+      "theServerRejectedThe": "Der Server hat das Passwort oder den Schlüssel abgelehnt.",
+      "theTunnelToThe": "Der Tunnel zum SSH-Server funktioniert nicht mehr.",
+      "theTunnelWasClosed": "Der Tunnel wurde geschlossen, bevor er bereit war.",
+      "thereIsNoNetwork": "Es gibt keine Netzwerkroute zum Host."
+    }
+  }
+}

@@ -1,0 +1,40 @@
+name: Something doesn't work
+description: A crash, a wrong result, or a window that looks broken
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please leave out passwords, connection strings and real data. For a security problem, use **Security ▸ Report a vulnerability** instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it ourselves?
+      placeholder: |
+        1. Open a collection
+        2. …
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tallhorn version
+      description: Tallhorn ▸ About Tallhorn
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: macOS version, and Apple silicon or Intel
+    validations:
+      required: true
+  - type: input
+    id: server
+    attributes:
+      label: MongoDB version, and where it runs
+      placeholder: 8.0, Atlas

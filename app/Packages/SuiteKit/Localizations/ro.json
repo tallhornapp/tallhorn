@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Permite pentru această sesiune",
+      "allowOnce": "Permite o dată",
+      "allowThisClientFor": "Permite acest client timp de 1 minut",
+      "allowThisClientForMinutes": "Permite acest client timp de %lld minute",
+      "approvalRequest": "Cerere de aprobare",
+      "deniesAutomaticallyIn": "Se refuză automat în %@",
+      "deny": "Refuză",
+      "estimatedEffect": "Efect estimat",
+      "letsTheClientRun": "Permite clientului să ruleze această operațiune o singură dată.",
+      "letsTheClientRunSimilar": "Permite clientului să ruleze operațiuni similare fără să mai întrebe.",
+      "location": "Locație",
+      "moreWaiting": "Alte cereri în așteptare: %lld",
+      "operation": "Operațiune",
+      "refusesTheRequest": "Refuză cererea.",
+      "requestedBy": "Solicitat de %@",
+      "target": "Țintă",
+      "theClientReportedThis": "Clientul și-a raportat singur acest nume. Nu poate fi verificat.",
+      "unverified": "Neverificat"
+    },
+    "codeField": {
+      "suggestions": "Sugestii"
+    },
+    "codeText": {
+      "code": "Cod",
+      "largeDocument": "Document mare",
+      "showAll": "Afișează tot (%@)",
+      "thisDocumentIsIts": "Acest document are %@. Este restrâns pentru a menține aplicația receptivă."
+    },
+    "dataGrid": {
+      "hideColumn": "Ascunde coloana",
+      "missing": "lipsă",
+      "pinColumn": "Fixează coloana",
+      "pinnedColumns": "Coloane fixate",
+      "results": "Rezultate",
+      "showAllColumns": "Afișează toate coloanele",
+      "showContents": "Afișează conținutul",
+      "unpinColumn": "Anulează fixarea coloanei"
+    },
+    "environmentBadge": {
+      "development": "Dezvoltare",
+      "environment": "Mediu: %@",
+      "production": "Producție",
+      "staging": "Staging"
+    },
+    "notificationChannel": {
+      "allowOnce": "Permite o dată",
+      "deny": "Refuză"
+    },
+    "outlineTree": {
+      "documentTree": "Arborele documentului",
+      "key": "Cheie",
+      "showMore": "Afișează încă %lld",
+      "showingOf": "Se afișează %@ din %@",
+      "type": "Tip",
+      "value": "Valoare"
+    },
+    "problem": {
+      "somethingWentWrong": "A apărut o problemă",
+      "theOperationCouldntBe": "Operațiunea nu a putut fi finalizată."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "A apărut o eroare SSH neașteptată.",
+      "anotherAppMayBe": "Este posibil ca o altă aplicație să îl folosească.",
+      "cantFindSshHost": "Gazda SSH %@ nu poate fi găsită",
+      "cantOpenLocalPort": "Portul local %@ pentru tunelul SSH nu poate fi deschis",
+      "cantReachSshHost": "Gazda SSH %@ nu poate fi accesată",
+      "cantReadTheSsh": "Cheia privată SSH nu poate fi citită",
+      "checkThatThePort": "Verificați că portul aparține unui server SSH.",
+      "checkTheHostAnd": "Verificați gazda și portul și dacă un firewall sau o listă de IP-uri permise vă blochează.",
+      "checkTheHostName": "Verificați numele gazdei, rețeaua și orice VPN de care aveți nevoie.",
+      "checkTheKeyFile": "Verificați fișierul cheii și fraza de acces a acesteia.",
+      "checkTheSshPort": "Verificați portul SSH și că serverul SSH rulează.",
+      "checkTheUserName": "Verificați numele de utilizator și că cheia se află în authorized_keys de pe server.",
+      "checkYourNetworkConnection": "Verificați conexiunea la rețea, VPN-ul și firewallul.",
+      "checkYourNetworkThen": "Verificați rețeaua, apoi reconectați-vă.",
+      "chooseASignIn": "Alegeți o metodă de autentificare acceptată de server.",
+      "chooseAnotherLocalPort": "Alegeți alt port local sau lăsați să fie ales automat unul liber.",
+      "nothingIsAcceptingSsh": "Nimic nu acceptă conexiuni SSH pe portul %@.",
+      "onlyTrustTheNew": "Acordați încredere cheii noi doar dacă administratorul serverului confirmă că a fost înlocuită.",
+      "sshConnectionCancelled": "Conexiunea SSH a fost anulată",
+      "sshConnectionLost": "Conexiunea SSH s-a pierdut",
+      "sshConnectionToRefused": "Conexiunea SSH la %@ a fost refuzată",
+      "sshConnectionToTimed": "Conexiunea SSH la %@ a expirat",
+      "sshHandshakeFailed": "Negocierea SSH a eșuat",
+      "sshHostKeyHas": "Cheia gazdei SSH s-a schimbat",
+      "sshHostKeyNot": "Cheia gazdei SSH nu este de încredere",
+      "sshServerDoesntAccept": "Serverul SSH nu acceptă această metodă de autentificare",
+      "sshSignInAs": "Autentificarea SSH ca %@ a eșuat",
+      "sshTunnelFailed": "Tunelul SSH a eșuat",
+      "theConnectionWasStopped": "Conexiunea a fost oprită deoarece cheia serverului nu era de încredere.",
+      "theKeyFileCouldnt": "Fișierul cheii nu a putut fi deschis sau fraza de acces este greșită.",
+      "theNameCouldntBe": "Numele nu a putut fi rezolvat la o adresă.",
+      "theServerAccepts": "Serverul acceptă: %@.",
+      "theServerDidntRespond": "Serverul nu a răspuns la timp.",
+      "theServerIdentifiedItself": "Serverul s-a identificat cu o cheie diferită de cea anterioară. Cineva ar putea intercepta conexiunea.",
+      "theServerIsntAn": "Serverul nu este un server SSH sau nu are nicio configurare de criptare în comun cu această aplicație.",
+      "theServerRejectedThe": "Serverul a respins parola sau cheia.",
+      "theTunnelToThe": "Tunelul către serverul SSH nu mai funcționează.",
+      "theTunnelWasClosed": "Tunelul a fost închis înainte să fie gata.",
+      "thereIsNoNetwork": "Nu există nicio rută de rețea către gazdă."
+    }
+  }
+}

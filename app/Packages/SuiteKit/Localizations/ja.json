@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "このセッション中は許可",
+      "allowOnce": "1回だけ許可",
+      "allowThisClientFor": "このクライアントを1分間許可",
+      "allowThisClientForMinutes": "このクライアントを%lld分間許可",
+      "approvalRequest": "承認リクエスト",
+      "deniesAutomaticallyIn": "%@後に自動的に拒否されます",
+      "deny": "拒否",
+      "estimatedEffect": "推定される影響",
+      "letsTheClientRun": "クライアントにこの操作を1回だけ実行させます。",
+      "letsTheClientRunSimilar": "クライアントに、同様の操作を再確認なしで実行させます。",
+      "location": "場所",
+      "moreWaiting": "ほかに待機中のリクエスト: %lld件",
+      "operation": "操作",
+      "refusesTheRequest": "リクエストを拒否します。",
+      "requestedBy": "リクエスト元: %@",
+      "target": "対象",
+      "theClientReportedThis": "この名前はクライアントが自己申告したものです。検証することはできません。",
+      "unverified": "未検証"
+    },
+    "codeField": {
+      "suggestions": "候補"
+    },
+    "codeText": {
+      "code": "コード",
+      "largeDocument": "大きなドキュメント",
+      "showAll": "すべてを表示（%@）",
+      "thisDocumentIsIts": "このドキュメントは %@ あります。応答性を保つため折りたたまれています。"
+    },
+    "dataGrid": {
+      "hideColumn": "列を隠す",
+      "missing": "欠落",
+      "pinColumn": "列を固定",
+      "pinnedColumns": "固定された列",
+      "results": "結果",
+      "showAllColumns": "すべての列を表示",
+      "showContents": "内容を表示",
+      "unpinColumn": "列の固定を解除"
+    },
+    "environmentBadge": {
+      "development": "開発",
+      "environment": "環境: %@",
+      "production": "本番",
+      "staging": "ステージング"
+    },
+    "notificationChannel": {
+      "allowOnce": "1回だけ許可",
+      "deny": "拒否"
+    },
+    "outlineTree": {
+      "documentTree": "ドキュメントツリー",
+      "key": "キー",
+      "showMore": "さらに %lld 件を表示",
+      "showingOf": "%2$@ 件中 %1$@ 件を表示",
+      "type": "タイプ",
+      "value": "値"
+    },
+    "problem": {
+      "somethingWentWrong": "問題が発生しました",
+      "theOperationCouldntBe": "操作を完了できませんでした。"
+    },
+    "sshError": {
+      "anUnexpectedSshError": "予期しないSSHエラーが発生しました。",
+      "anotherAppMayBe": "ほかのアプリが使用している可能性があります。",
+      "cantFindSshHost": "SSHホスト %@ が見つかりません",
+      "cantOpenLocalPort": "SSHトンネル用のローカルポート %@ を開けません",
+      "cantReachSshHost": "SSHホスト %@ に到達できません",
+      "cantReadTheSsh": "SSH秘密鍵を読み込めません",
+      "checkThatThePort": "ポートがSSHサーバのものであることを確認してください。",
+      "checkTheHostAnd": "ホストとポート、およびファイアウォールやIP許可リストでブロックされていないかを確認してください。",
+      "checkTheHostName": "ホスト名、ネットワーク、必要なVPNを確認してください。",
+      "checkTheKeyFile": "鍵ファイルとそのパスフレーズを確認してください。",
+      "checkTheSshPort": "SSHポートと、SSHサーバが実行中であることを確認してください。",
+      "checkTheUserName": "ユーザ名と、鍵がサーバの authorized_keys に登録されていることを確認してください。",
+      "checkYourNetworkConnection": "ネットワーク接続、VPN、ファイアウォールを確認してください。",
+      "checkYourNetworkThen": "ネットワークを確認してから、再接続してください。",
+      "chooseASignIn": "サーバが対応しているサインイン方式を選択してください。",
+      "chooseAnotherLocalPort": "別のローカルポートを選ぶか、空いているポートを自動で選ばせてください。",
+      "nothingIsAcceptingSsh": "ポート %@ でSSH接続を受け付けているものがありません。",
+      "onlyTrustTheNew": "新しい鍵は、サーバの管理者が鍵の交換を確認した場合にのみ信頼してください。",
+      "sshConnectionCancelled": "SSH接続をキャンセルしました",
+      "sshConnectionLost": "SSH接続が切断されました",
+      "sshConnectionToRefused": "%@ へのSSH接続が拒否されました",
+      "sshConnectionToTimed": "%@ へのSSH接続がタイムアウトしました",
+      "sshHandshakeFailed": "SSHハンドシェイクに失敗しました",
+      "sshHostKeyHas": "SSHホスト鍵が変更されています",
+      "sshHostKeyNot": "SSHホスト鍵が信頼されていません",
+      "sshServerDoesntAccept": "SSHサーバはこのサインイン方式を受け付けません",
+      "sshSignInAs": "%@ としてのSSHサインインに失敗しました",
+      "sshTunnelFailed": "SSHトンネルに失敗しました",
+      "theConnectionWasStopped": "サーバの鍵が信頼されていないため、接続を停止しました。",
+      "theKeyFileCouldnt": "鍵ファイルを開けなかったか、パスフレーズが正しくありません。",
+      "theNameCouldntBe": "名前をアドレスに解決できませんでした。",
+      "theServerAccepts": "サーバが受け付ける方式: %@。",
+      "theServerDidntRespond": "サーバが時間内に応答しませんでした。",
+      "theServerIdentifiedItself": "サーバが以前とは異なる鍵で自身を識別しました。第三者が接続を傍受している可能性があります。",
+      "theServerIsntAn": "サーバがSSHサーバではないか、このAppと共通の暗号化設定がありません。",
+      "theServerRejectedThe": "サーバがパスワードまたは鍵を拒否しました。",
+      "theTunnelToThe": "SSHサーバへのトンネルが動作しなくなりました。",
+      "theTunnelWasClosed": "トンネルが準備完了前に閉じられました。",
+      "thereIsNoNetwork": "ホストへのネットワーク経路がありません。"
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "在本次会话中允许",
+      "allowOnce": "允许一次",
+      "allowThisClientFor": "允许此客户端 1 分钟",
+      "allowThisClientForMinutes": "允许此客户端 %lld 分钟",
+      "approvalRequest": "批准请求",
+      "deniesAutomaticallyIn": "将在 %@ 后自动拒绝",
+      "deny": "拒绝",
+      "estimatedEffect": "预计影响",
+      "letsTheClientRun": "允许客户端执行此操作一次。",
+      "letsTheClientRunSimilar": "允许客户端执行类似操作而不再询问。",
+      "location": "位置",
+      "moreWaiting": "还有 %lld 个请求正在等待",
+      "operation": "操作",
+      "refusesTheRequest": "拒绝此请求。",
+      "requestedBy": "请求方：%@",
+      "target": "目标",
+      "theClientReportedThis": "此名称由客户端自行报告，无法验证。",
+      "unverified": "未验证"
+    },
+    "codeField": {
+      "suggestions": "建议"
+    },
+    "codeText": {
+      "code": "代码",
+      "largeDocument": "大型文档",
+      "showAll": "全部显示（%@）",
+      "thisDocumentIsIts": "此文档大小为 %@，已折叠以保持响应流畅。"
+    },
+    "dataGrid": {
+      "hideColumn": "隐藏列",
+      "missing": "缺失",
+      "pinColumn": "固定列",
+      "pinnedColumns": "固定的列",
+      "results": "结果",
+      "showAllColumns": "显示所有列",
+      "showContents": "显示内容",
+      "unpinColumn": "取消固定列"
+    },
+    "environmentBadge": {
+      "development": "开发",
+      "environment": "环境：%@",
+      "production": "生产",
+      "staging": "预发布"
+    },
+    "notificationChannel": {
+      "allowOnce": "允许一次",
+      "deny": "拒绝"
+    },
+    "outlineTree": {
+      "documentTree": "文档树",
+      "key": "键",
+      "showMore": "再显示 %lld 项",
+      "showingOf": "正在显示 %@ / %@",
+      "type": "类型",
+      "value": "值"
+    },
+    "problem": {
+      "somethingWentWrong": "出现问题",
+      "theOperationCouldntBe": "无法完成该操作。"
+    },
+    "sshError": {
+      "anUnexpectedSshError": "发生意外的 SSH 错误。",
+      "anotherAppMayBe": "它可能正被其他 App 使用。",
+      "cantFindSshHost": "找不到 SSH 主机 %@",
+      "cantOpenLocalPort": "无法为 SSH 隧道打开本地端口 %@",
+      "cantReachSshHost": "无法连接到 SSH 主机 %@",
+      "cantReadTheSsh": "无法读取 SSH 私钥",
+      "checkThatThePort": "请检查该端口是否属于 SSH 服务器。",
+      "checkTheHostAnd": "请检查主机和端口，以及是否被防火墙或 IP 允许列表阻止。",
+      "checkTheHostName": "请检查主机名、网络以及所需的 VPN。",
+      "checkTheKeyFile": "请检查密钥文件及其密码短语。",
+      "checkTheSshPort": "请检查 SSH 端口，并确认 SSH 服务器正在运行。",
+      "checkTheUserName": "请检查用户名，并确认密钥已在服务器的 authorized_keys 中。",
+      "checkYourNetworkConnection": "请检查网络连接、VPN 和防火墙。",
+      "checkYourNetworkThen": "请检查网络，然后重新连接。",
+      "chooseASignIn": "请选择服务器支持的登录方式。",
+      "chooseAnotherLocalPort": "请选择其他本地端口，或让系统自动选择一个空闲端口。",
+      "nothingIsAcceptingSsh": "端口 %@ 上没有程序接受 SSH 连接。",
+      "onlyTrustTheNew": "只有在服务器管理员确认密钥已更换后，才应信任新密钥。",
+      "sshConnectionCancelled": "SSH 连接已取消",
+      "sshConnectionLost": "SSH 连接已断开",
+      "sshConnectionToRefused": "到 %@ 的 SSH 连接被拒绝",
+      "sshConnectionToTimed": "到 %@ 的 SSH 连接超时",
+      "sshHandshakeFailed": "SSH 握手失败",
+      "sshHostKeyHas": "SSH 主机密钥已更改",
+      "sshHostKeyNot": "SSH 主机密钥不受信任",
+      "sshServerDoesntAccept": "SSH 服务器不接受此登录方式",
+      "sshSignInAs": "以 %@ 身份进行 SSH 登录失败",
+      "sshTunnelFailed": "SSH 隧道失败",
+      "theConnectionWasStopped": "由于服务器密钥不受信任，连接已停止。",
+      "theKeyFileCouldnt": "无法打开密钥文件，或密码短语错误。",
+      "theNameCouldntBe": "无法将该名称解析为地址。",
+      "theServerAccepts": "服务器接受：%@。",
+      "theServerDidntRespond": "服务器未能及时响应。",
+      "theServerIdentifiedItself": "服务器出示的密钥与之前不同，连接可能正被他人拦截。",
+      "theServerIsntAn": "该服务器不是 SSH 服务器，或与此 App 没有共同的加密设置。",
+      "theServerRejectedThe": "服务器拒绝了密码或密钥。",
+      "theTunnelToThe": "到 SSH 服务器的隧道已停止工作。",
+      "theTunnelWasClosed": "隧道在就绪前已关闭。",
+      "thereIsNoNetwork": "没有到该主机的网络路由。"
+    }
+  }
+}

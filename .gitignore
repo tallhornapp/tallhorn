@@ -1,0 +1,45 @@
+.DS_Store
+# Xcode / SwiftPM
+# The generated project is ignored except its package pins: the tracked Package.resolved keeps every build of the app
+# (test.sh, release.sh and Xcode itself) on reviewed package versions. xcodegen leaves the file alone.
+app/*.xcodeproj/*
+!app/*.xcodeproj/project.xcworkspace/
+app/*.xcodeproj/project.xcworkspace/*
+!app/*.xcodeproj/project.xcworkspace/xcshareddata/
+app/*.xcodeproj/project.xcworkspace/xcshareddata/*
+!app/*.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/
+app/*.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/*
+!app/*.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
+xcuserdata/
+DerivedData/
+build/
+.build/
+.swiftpm/
+app/Packages/*/.build/
+*.xcresult
+# Prebuilt binaries fetched by scripts/bootstrap.sh
+# Every prebuilt C library is built by scripts/build-*.sh (checksum-pinned sources), never committed.
+app/Vendor/*.xcframework
+app/Vendor/*.zip
+app/Vendor/*.zip.sha256
+# Spikes and local QA output
+app/spikes/**/.build/
+qa-reports/
+# Secrets (never commit)
+# The Apple team that signs releases: app/config/Team.local.xcconfig, one line, DEVELOPMENT_TEAM = <team ID>
+app/config/*.local.xcconfig
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile
+.env*
+# Python's bytecode caches
+__pycache__/
+# Skill tooling
+.claude/skills/compose-app-icon/scripts/.venv/
+build/traces/
+.claude/settings.local.json
+# Coverage profiles
+*.profraw
+*.profdata
+

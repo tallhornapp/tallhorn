@@ -1,0 +1,43 @@
+{
+  "threshold": {
+    "overall": 95.0,
+    "perModule": 95.0,
+    "perFile": 80.0
+  },
+  "excludeFiles": [
+    {
+      "pattern": "*/Tests/*",
+      "reason": "Test sources (package test targets) are not production code."
+    },
+    {
+      "pattern": "Apps/*Tests/*",
+      "reason": "UI/E2E test sources are not production code."
+    },
+    {
+      "pattern": "*/Generated/*",
+      "reason": "Generated code (string catalogs, schemas)."
+    },
+    {
+      "pattern": "*+Previews.swift",
+      "reason": "Xcode previews only; never shipped."
+    },
+    {
+      "pattern": "Apps/Bison/Sources/BisonApp.swift",
+      "reason": "@main entry point: scene wiring only; exercised by UI tests, not unit-measurable."
+    },
+    {
+      "pattern": "Apps/BisonMCPHelper/Sources/main.swift",
+      "reason": "Process entry point; the helper logic lives in MCPStdioRelay and is unit tested."
+    }
+  ],
+  "excludeModules": [
+    {
+      "pattern": "*TestSupport*",
+      "reason": "Test fixtures and fakes; exercised by the tests that use them."
+    },
+    {
+      "pattern": "CMongo*",
+      "reason": "Prebuilt C library (libmongoc/libbson/OpenSSL); covered by upstream test suites."
+    }
+  ]
+}

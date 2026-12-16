@@ -1,0 +1,26 @@
+Tallhorn
+Copyright 2026 Aleksandr Shelestov PR JustOneDev, and the Tallhorn contributors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE). The license covers the code. It does not cover the
+Tallhorn name or the Tallhorn icon (see TRADEMARKS.md).
+
+This repository includes work by others:
+
+- app/Packages/MongoKit/Tests/BSONCoreTests/Resources/bson-corpus/
+  BSON test files from the MongoDB C Driver 2.5.5 (https://github.com/mongodb/mongo-c-driver).
+  Copyright 2009-present MongoDB, Inc. Apache License 2.0.
+
+- .claude/skills/swiftui-expert-skill/, .claude/skills/swift-concurrency/, .claude/skills/swift-testing-expert/
+  Antoine van der Lee. MIT License.
+
+- .claude/skills/appkit-accessibility-auditor/, .claude/skills/swiftui-accessibility-auditor/
+  From https://github.com/rgmez/apple-accessibility-skills. MIT License.
+
+- .claude/skills/compose-app-icon/
+  From https://github.com/giginet/apple-icon-composer-skill. Apache License 2.0.
+
+Each of those folders has its own LICENSE file, and .claude/skills/THIRD_PARTY.md lists what was changed in them.
+
+The app also contains OpenSSL, libmongoc, libbson, zstd, libssh2 and GRDB. They are downloaded when it is built and are
+not part of this repository, except for their license texts in app/Vendor/. The app lists them in its Acknowledgements
+window.

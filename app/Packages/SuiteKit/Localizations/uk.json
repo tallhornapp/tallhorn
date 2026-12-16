@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Дозволити на цей сеанс",
+      "allowOnce": "Дозволити один раз",
+      "allowThisClientFor": "Дозволити цьому клієнту на 1 хвилину",
+      "allowThisClientForMinutes": "Дозволити цьому клієнту на %lld хв",
+      "approvalRequest": "Запит на схвалення",
+      "deniesAutomaticallyIn": "Автоматичне відхилення через %@",
+      "deny": "Відхилити",
+      "estimatedEffect": "Очікуваний вплив",
+      "letsTheClientRun": "Дозволяє клієнту виконати цю операцію один раз.",
+      "letsTheClientRunSimilar": "Дозволяє клієнту виконувати подібні операції без повторного запиту.",
+      "location": "Розташування",
+      "moreWaiting": "Ще запитів в очікуванні: %lld",
+      "operation": "Операція",
+      "refusesTheRequest": "Відхиляє запит.",
+      "requestedBy": "Запитувач: %@",
+      "target": "Ціль",
+      "theClientReportedThis": "Клієнт сам повідомив цю назву. Її неможливо перевірити.",
+      "unverified": "Не перевірено"
+    },
+    "codeField": {
+      "suggestions": "Пропозиції"
+    },
+    "codeText": {
+      "code": "Код",
+      "largeDocument": "Великий документ",
+      "showAll": "Показати все (%@)",
+      "thisDocumentIsIts": "Розмір цього документа — %@. Його згорнуто, щоб програма швидко реагувала."
+    },
+    "dataGrid": {
+      "hideColumn": "Сховати стовпець",
+      "missing": "відсутнє",
+      "pinColumn": "Закріпити стовпець",
+      "pinnedColumns": "Закріплені стовпці",
+      "results": "Результати",
+      "showAllColumns": "Показати всі стовпці",
+      "showContents": "Показати вміст",
+      "unpinColumn": "Відкріпити стовпець"
+    },
+    "environmentBadge": {
+      "development": "Розробка",
+      "environment": "Середовище: %@",
+      "production": "Продакшн",
+      "staging": "Стейджинг"
+    },
+    "notificationChannel": {
+      "allowOnce": "Дозволити один раз",
+      "deny": "Відхилити"
+    },
+    "outlineTree": {
+      "documentTree": "Дерево документа",
+      "key": "Ключ",
+      "showMore": "Показати ще %lld",
+      "showingOf": "Показано %@ з %@",
+      "type": "Тип",
+      "value": "Значення"
+    },
+    "problem": {
+      "somethingWentWrong": "Щось пішло не так",
+      "theOperationCouldntBe": "Не вдалося завершити операцію."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "Сталася неочікувана помилка SSH.",
+      "anotherAppMayBe": "Можливо, його використовує інша програма.",
+      "cantFindSshHost": "Не вдається знайти хост SSH %@",
+      "cantOpenLocalPort": "Не вдається відкрити локальний порт %@ для SSH-тунелю",
+      "cantReachSshHost": "Не вдається зв’язатися з хостом SSH %@",
+      "cantReadTheSsh": "Не вдається прочитати приватний ключ SSH",
+      "checkThatThePort": "Переконайтеся, що порт належить SSH-серверу.",
+      "checkTheHostAnd": "Перевірте хост і порт, а також чи не блокує вас брандмауер або список дозволених IP-адрес.",
+      "checkTheHostName": "Перевірте ім’я хоста, мережу та потрібний VPN.",
+      "checkTheKeyFile": "Перевірте файл ключа та його парольну фразу.",
+      "checkTheSshPort": "Перевірте порт SSH і переконайтеся, що SSH-сервер працює.",
+      "checkTheUserName": "Перевірте ім’я користувача й переконайтеся, що ключ є в authorized_keys на сервері.",
+      "checkYourNetworkConnection": "Перевірте підключення до мережі, VPN і брандмауер.",
+      "checkYourNetworkThen": "Перевірте мережу й підключіться знову.",
+      "chooseASignIn": "Виберіть метод входу, який підтримує сервер.",
+      "chooseAnotherLocalPort": "Виберіть інший локальний порт або дозвольте вибрати вільний порт автоматично.",
+      "nothingIsAcceptingSsh": "На порту %@ ніщо не приймає SSH-з’єднання.",
+      "onlyTrustTheNew": "Довіряйте новому ключу, лише якщо адміністратор сервера підтвердить, що його замінено.",
+      "sshConnectionCancelled": "SSH-з’єднання скасовано",
+      "sshConnectionLost": "SSH-з’єднання втрачено",
+      "sshConnectionToRefused": "SSH-з’єднання з %@ відхилено",
+      "sshConnectionToTimed": "Час очікування SSH-з’єднання з %@ вичерпано",
+      "sshHandshakeFailed": "Не вдалося встановити SSH-з’єднання",
+      "sshHostKeyHas": "Ключ хоста SSH змінився",
+      "sshHostKeyNot": "Ключ хоста SSH не є довіреним",
+      "sshServerDoesntAccept": "SSH-сервер не приймає цей метод входу",
+      "sshSignInAs": "Не вдалося ввійти через SSH як %@",
+      "sshTunnelFailed": "Помилка SSH-тунелю",
+      "theConnectionWasStopped": "З’єднання зупинено, оскільки ключ сервера не є довіреним.",
+      "theKeyFileCouldnt": "Не вдалося відкрити файл ключа, або парольна фраза неправильна.",
+      "theNameCouldntBe": "Не вдалося перетворити ім’я на адресу.",
+      "theServerAccepts": "Сервер приймає: %@.",
+      "theServerDidntRespond": "Сервер не відповів вчасно.",
+      "theServerIdentifiedItself": "Сервер ідентифікував себе іншим ключем, ніж раніше. Хтось може перехоплювати з’єднання.",
+      "theServerIsntAn": "Сервер не є SSH-сервером або не має спільних із цим застосунком параметрів шифрування.",
+      "theServerRejectedThe": "Сервер відхилив пароль або ключ.",
+      "theTunnelToThe": "Тунель до SSH-сервера перестав працювати.",
+      "theTunnelWasClosed": "Тунель закрито, перш ніж він був готовий.",
+      "thereIsNoNetwork": "Немає мережевого маршруту до хоста."
+    }
+  }
+}

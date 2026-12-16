@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Разрешить на этот сеанс",
+      "allowOnce": "Разрешить один раз",
+      "allowThisClientFor": "Разрешить этому клиенту на 1 минуту",
+      "allowThisClientForMinutes": "Разрешить этому клиенту на %lld мин",
+      "approvalRequest": "Запрос на разрешение",
+      "deniesAutomaticallyIn": "Автоматический отказ через %@",
+      "deny": "Запретить",
+      "estimatedEffect": "Ожидаемый эффект",
+      "letsTheClientRun": "Позволяет клиенту выполнить эту операцию один раз.",
+      "letsTheClientRunSimilar": "Позволяет клиенту выполнять похожие операции без повторного запроса.",
+      "location": "Расположение",
+      "moreWaiting": "Еще запросов в ожидании: %lld",
+      "operation": "Операция",
+      "refusesTheRequest": "Отклоняет запрос.",
+      "requestedBy": "Запрошено: %@",
+      "target": "Цель",
+      "theClientReportedThis": "Клиент сам сообщил это имя. Проверить его невозможно.",
+      "unverified": "Не проверено"
+    },
+    "codeField": {
+      "suggestions": "Предложения"
+    },
+    "codeText": {
+      "code": "Код",
+      "largeDocument": "Большой документ",
+      "showAll": "Показать все (%@)",
+      "thisDocumentIsIts": "Размер этого документа — %@. Он свернут, чтобы интерфейс оставался отзывчивым."
+    },
+    "dataGrid": {
+      "hideColumn": "Скрыть столбец",
+      "missing": "отсутствует",
+      "pinColumn": "Закрепить столбец",
+      "pinnedColumns": "Закрепленные столбцы",
+      "results": "Результаты",
+      "showAllColumns": "Показать все столбцы",
+      "showContents": "Показать содержимое",
+      "unpinColumn": "Открепить столбец"
+    },
+    "environmentBadge": {
+      "development": "Разработка",
+      "environment": "Среда: %@",
+      "production": "Продакшен",
+      "staging": "Стейджинг"
+    },
+    "notificationChannel": {
+      "allowOnce": "Разрешить один раз",
+      "deny": "Запретить"
+    },
+    "outlineTree": {
+      "documentTree": "Дерево документа",
+      "key": "Ключ",
+      "showMore": "Показать еще %lld",
+      "showingOf": "Показано %@ из %@",
+      "type": "Тип",
+      "value": "Значение"
+    },
+    "problem": {
+      "somethingWentWrong": "Что-то пошло не так",
+      "theOperationCouldntBe": "Не удалось выполнить операцию."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "Произошла непредвиденная ошибка SSH.",
+      "anotherAppMayBe": "Возможно, его использует другое приложение.",
+      "cantFindSshHost": "Не удается найти SSH-хост %@",
+      "cantOpenLocalPort": "Не удается открыть локальный порт %@ для SSH-туннеля",
+      "cantReachSshHost": "Не удается связаться с SSH-хостом %@",
+      "cantReadTheSsh": "Не удается прочитать закрытый ключ SSH",
+      "checkThatThePort": "Убедитесь, что этот порт принадлежит SSH-серверу.",
+      "checkTheHostAnd": "Проверьте хост и порт, а также не блокирует ли вас брандмауэр или список разрешенных IP-адресов.",
+      "checkTheHostName": "Проверьте имя хоста, сеть и нужный вам VPN.",
+      "checkTheKeyFile": "Проверьте файл ключа и его парольную фразу.",
+      "checkTheSshPort": "Проверьте порт SSH и убедитесь, что SSH-сервер запущен.",
+      "checkTheUserName": "Проверьте имя пользователя и наличие ключа в authorized_keys на сервере.",
+      "checkYourNetworkConnection": "Проверьте сетевое подключение, VPN и брандмауэр.",
+      "checkYourNetworkThen": "Проверьте сеть, затем подключитесь снова.",
+      "chooseASignIn": "Выберите способ входа, который поддерживает сервер.",
+      "chooseAnotherLocalPort": "Выберите другой локальный порт или разрешите выбрать свободный порт автоматически.",
+      "nothingIsAcceptingSsh": "На порту %@ никто не принимает SSH-подключения.",
+      "onlyTrustTheNew": "Доверяйте новому ключу, только если администратор сервера подтвердил его замену.",
+      "sshConnectionCancelled": "SSH-подключение отменено",
+      "sshConnectionLost": "SSH-подключение потеряно",
+      "sshConnectionToRefused": "SSH-подключение к %@ отклонено",
+      "sshConnectionToTimed": "Истекло время ожидания SSH-подключения к %@",
+      "sshHandshakeFailed": "Не удалось установить SSH-соединение",
+      "sshHostKeyHas": "Ключ SSH-хоста изменился",
+      "sshHostKeyNot": "Ключ SSH-хоста не является доверенным",
+      "sshServerDoesntAccept": "SSH-сервер не принимает этот способ входа",
+      "sshSignInAs": "Не удалось войти по SSH как %@",
+      "sshTunnelFailed": "Сбой SSH-туннеля",
+      "theConnectionWasStopped": "Подключение прервано, так как ключ сервера не является доверенным.",
+      "theKeyFileCouldnt": "Не удалось открыть файл ключа, или парольная фраза неверна.",
+      "theNameCouldntBe": "Не удалось преобразовать имя в адрес.",
+      "theServerAccepts": "Сервер принимает: %@.",
+      "theServerDidntRespond": "Сервер не ответил вовремя.",
+      "theServerIdentifiedItself": "Сервер предъявил ключ, отличный от прежнего. Возможно, кто-то перехватывает подключение.",
+      "theServerIsntAn": "Сервер не является SSH-сервером или у него нет общих с этим приложением параметров шифрования.",
+      "theServerRejectedThe": "Сервер отклонил пароль или ключ.",
+      "theTunnelToThe": "Туннель к SSH-серверу перестал работать.",
+      "theTunnelWasClosed": "Туннель был закрыт до того, как стал готов.",
+      "thereIsNoNetwork": "Нет сетевого маршрута к хосту."
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "السماح لهذه الجلسة",
+      "allowOnce": "السماح مرة واحدة",
+      "allowThisClientFor": "السماح لهذا العميل لمدة دقيقة واحدة",
+      "allowThisClientForMinutes": "السماح لهذا العميل لمدة %lld دقيقة",
+      "approvalRequest": "طلب موافقة",
+      "deniesAutomaticallyIn": "يُرفض تلقائيًا خلال %@",
+      "deny": "رفض",
+      "estimatedEffect": "التأثير المتوقع",
+      "letsTheClientRun": "يسمح للعميل بتنفيذ هذه العملية مرة واحدة.",
+      "letsTheClientRunSimilar": "يسمح للعميل بتنفيذ عمليات مماثلة دون السؤال مجددًا.",
+      "location": "الموقع",
+      "moreWaiting": "طلبات أخرى في الانتظار: %lld",
+      "operation": "العملية",
+      "refusesTheRequest": "يرفض الطلب.",
+      "requestedBy": "مطلوب بواسطة %@",
+      "target": "الهدف",
+      "theClientReportedThis": "أبلغ العميل عن هذا الاسم بنفسه، ولا يمكن التحقق منه.",
+      "unverified": "غير موثَّق"
+    },
+    "codeField": {
+      "suggestions": "اقتراحات"
+    },
+    "codeText": {
+      "code": "الرمز",
+      "largeDocument": "مستند كبير",
+      "showAll": "إظهار الكل (%@)",
+      "thisDocumentIsIts": "حجم هذا المستند %@. تم طيّه للحفاظ على سرعة الاستجابة."
+    },
+    "dataGrid": {
+      "hideColumn": "إخفاء العمود",
+      "missing": "مفقود",
+      "pinColumn": "تثبيت العمود",
+      "pinnedColumns": "الأعمدة المثبّتة",
+      "results": "النتائج",
+      "showAllColumns": "إظهار كل الأعمدة",
+      "showContents": "إظهار المحتويات",
+      "unpinColumn": "إلغاء تثبيت العمود"
+    },
+    "environmentBadge": {
+      "development": "التطوير",
+      "environment": "البيئة: %@",
+      "production": "الإنتاج",
+      "staging": "التجهيز"
+    },
+    "notificationChannel": {
+      "allowOnce": "السماح مرة واحدة",
+      "deny": "رفض"
+    },
+    "outlineTree": {
+      "documentTree": "شجرة المستند",
+      "key": "المفتاح",
+      "showMore": "إظهار %lld إضافية",
+      "showingOf": "عرض %1$@ من %2$@",
+      "type": "النوع",
+      "value": "القيمة"
+    },
+    "problem": {
+      "somethingWentWrong": "حدث خطأ ما",
+      "theOperationCouldntBe": "تعذّر إكمال العملية."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "حدث خطأ SSH غير متوقع.",
+      "anotherAppMayBe": "قد يكون تطبيق آخر يستخدمه.",
+      "cantFindSshHost": "تعذّر العثور على مضيف SSH ‏%@",
+      "cantOpenLocalPort": "تعذّر فتح المنفذ المحلي %@ لنفق SSH",
+      "cantReachSshHost": "تعذّر الوصول إلى مضيف SSH ‏%@",
+      "cantReadTheSsh": "تعذّرت قراءة مفتاح SSH الخاص",
+      "checkThatThePort": "تحقق من أن المنفذ يخص خادم SSH.",
+      "checkTheHostAnd": "تحقق من المضيف والمنفذ، ومما إذا كان جدار حماية أو قائمة عناوين IP المسموح بها يحظرك.",
+      "checkTheHostName": "تحقق من اسم المضيف والشبكة وأي شبكة VPN تحتاج إليها.",
+      "checkTheKeyFile": "تحقق من ملف المفتاح وعبارة المرور الخاصة به.",
+      "checkTheSshPort": "تحقق من منفذ SSH ومن أن خادم SSH قيد التشغيل.",
+      "checkTheUserName": "تحقق من اسم المستخدم ومن وجود المفتاح في ملف authorized_keys على الخادم.",
+      "checkYourNetworkConnection": "تحقق من اتصال الشبكة وشبكة VPN وجدار الحماية.",
+      "checkYourNetworkThen": "تحقق من الشبكة، ثم أعد الاتصال.",
+      "chooseASignIn": "اختر طريقة تسجيل دخول يدعمها الخادم.",
+      "chooseAnotherLocalPort": "اختر منفذًا محليًا آخر، أو اسمح باختيار منفذ متاح تلقائيًا.",
+      "nothingIsAcceptingSsh": "لا يوجد ما يقبل اتصالات SSH على المنفذ %@.",
+      "onlyTrustTheNew": "لا تثق بالمفتاح الجديد إلا إذا أكّد مسؤول الخادم أنه قد استُبدل.",
+      "sshConnectionCancelled": "تم إلغاء اتصال SSH",
+      "sshConnectionLost": "انقطع اتصال SSH",
+      "sshConnectionToRefused": "تم رفض اتصال SSH بـ %@",
+      "sshConnectionToTimed": "انتهت مهلة اتصال SSH بـ %@",
+      "sshHandshakeFailed": "فشلت مصافحة SSH",
+      "sshHostKeyHas": "تغيّر مفتاح مضيف SSH",
+      "sshHostKeyNot": "مفتاح مضيف SSH غير موثوق",
+      "sshServerDoesntAccept": "لا يقبل خادم SSH طريقة تسجيل الدخول هذه",
+      "sshSignInAs": "فشل تسجيل الدخول إلى SSH باسم %@",
+      "sshTunnelFailed": "فشل نفق SSH",
+      "theConnectionWasStopped": "تم إيقاف الاتصال لأن مفتاح الخادم غير موثوق.",
+      "theKeyFileCouldnt": "تعذّر فتح ملف المفتاح، أو أن عبارة المرور غير صحيحة.",
+      "theNameCouldntBe": "تعذّر تحويل الاسم إلى عنوان.",
+      "theServerAccepts": "يقبل الخادم: %@.",
+      "theServerDidntRespond": "لم يستجب الخادم في الوقت المحدد.",
+      "theServerIdentifiedItself": "عرّف الخادم نفسه بمفتاح مختلف عن السابق. قد يكون هناك من يعترض الاتصال.",
+      "theServerIsntAn": "الخادم ليس خادم SSH، أو لا توجد لديه إعدادات تشفير مشتركة مع هذا التطبيق.",
+      "theServerRejectedThe": "رفض الخادم كلمة السر أو المفتاح.",
+      "theTunnelToThe": "توقف النفق إلى خادم SSH عن العمل.",
+      "theTunnelWasClosed": "أُغلق النفق قبل أن يصبح جاهزًا.",
+      "thereIsNoNetwork": "لا يوجد مسار شبكة إلى المضيف."
+    }
+  }
+}

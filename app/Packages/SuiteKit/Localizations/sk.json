@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Povoliť pre túto reláciu",
+      "allowOnce": "Povoliť raz",
+      "allowThisClientFor": "Povoliť tohto klienta na 1 minútu",
+      "allowThisClientForMinutes": "Povoliť tohto klienta na %lld min",
+      "approvalRequest": "Žiadosť o schválenie",
+      "deniesAutomaticallyIn": "Automaticky sa zamietne o %@",
+      "deny": "Zamietnuť",
+      "estimatedEffect": "Odhadovaný dopad",
+      "letsTheClientRun": "Umožní klientovi spustiť túto operáciu raz.",
+      "letsTheClientRunSimilar": "Umožní klientovi spúšťať podobné operácie bez ďalšieho pýtania.",
+      "location": "Umiestnenie",
+      "moreWaiting": "Ďalšie čakajúce požiadavky: %lld",
+      "operation": "Operácia",
+      "refusesTheRequest": "Odmietne požiadavku.",
+      "requestedBy": "Požaduje: %@",
+      "target": "Cieľ",
+      "theClientReportedThis": "Klient tento názov uviedol sám. Nie je možné ho overiť.",
+      "unverified": "Neoverené"
+    },
+    "codeField": {
+      "suggestions": "Návrhy"
+    },
+    "codeText": {
+      "code": "Kód",
+      "largeDocument": "Veľký dokument",
+      "showAll": "Zobraziť všetko (%@)",
+      "thisDocumentIsIts": "Tento dokument má %@. Je zbalený, aby aplikácia reagovala plynulo."
+    },
+    "dataGrid": {
+      "hideColumn": "Skryť stĺpec",
+      "missing": "chýba",
+      "pinColumn": "Pripnúť stĺpec",
+      "pinnedColumns": "Pripnuté stĺpce",
+      "results": "Výsledky",
+      "showAllColumns": "Zobraziť všetky stĺpce",
+      "showContents": "Zobraziť obsah",
+      "unpinColumn": "Odopnúť stĺpec"
+    },
+    "environmentBadge": {
+      "development": "Vývoj",
+      "environment": "Prostredie: %@",
+      "production": "Produkcia",
+      "staging": "Staging"
+    },
+    "notificationChannel": {
+      "allowOnce": "Povoliť raz",
+      "deny": "Zamietnuť"
+    },
+    "outlineTree": {
+      "documentTree": "Strom dokumentu",
+      "key": "Kľúč",
+      "showMore": "Zobraziť ďalšie (%lld)",
+      "showingOf": "Zobrazené: %@ z %@",
+      "type": "Typ",
+      "value": "Hodnota"
+    },
+    "problem": {
+      "somethingWentWrong": "Niečo sa pokazilo",
+      "theOperationCouldntBe": "Operáciu nebolo možné dokončiť."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "Vyskytla sa neočakávaná chyba SSH.",
+      "anotherAppMayBe": "Možno ho používa iná aplikácia.",
+      "cantFindSshHost": "Hostiteľ SSH %@ sa nenašiel",
+      "cantOpenLocalPort": "Pre tunel SSH nie je možné otvoriť lokálny port %@",
+      "cantReachSshHost": "Hostiteľ SSH %@ nie je dostupný",
+      "cantReadTheSsh": "Súkromný kľúč SSH nie je možné prečítať",
+      "checkThatThePort": "Skontrolujte, či port patrí serveru SSH.",
+      "checkTheHostAnd": "Skontrolujte hostiteľa a port a či vás neblokuje firewall alebo zoznam povolených IP adries.",
+      "checkTheHostName": "Skontrolujte názov hostiteľa, sieť a prípadnú potrebnú VPN.",
+      "checkTheKeyFile": "Skontrolujte súbor kľúča a jeho prístupovú frázu.",
+      "checkTheSshPort": "Skontrolujte port SSH a či server SSH beží.",
+      "checkTheUserName": "Skontrolujte meno používateľa a či je kľúč v súbore authorized_keys na serveri.",
+      "checkYourNetworkConnection": "Skontrolujte sieťové pripojenie, VPN a firewall.",
+      "checkYourNetworkThen": "Skontrolujte sieť a potom sa znova pripojte.",
+      "chooseASignIn": "Vyberte spôsob prihlásenia, ktorý server podporuje.",
+      "chooseAnotherLocalPort": "Vyberte iný lokálny port alebo nechajte voľný port vybrať automaticky.",
+      "nothingIsAcceptingSsh": "Na porte %@ neprijíma pripojenia SSH nič.",
+      "onlyTrustTheNew": "Novému kľúču dôverujte iba vtedy, ak správca servera potvrdí, že bol vymenený.",
+      "sshConnectionCancelled": "Pripojenie SSH bolo zrušené",
+      "sshConnectionLost": "Pripojenie SSH sa prerušilo",
+      "sshConnectionToRefused": "Pripojenie SSH k %@ bolo odmietnuté",
+      "sshConnectionToTimed": "Časový limit pripojenia SSH k %@ vypršal",
+      "sshHandshakeFailed": "Nadviazanie spojenia SSH zlyhalo",
+      "sshHostKeyHas": "Kľúč hostiteľa SSH sa zmenil",
+      "sshHostKeyNot": "Kľúč hostiteľa SSH nie je dôveryhodný",
+      "sshServerDoesntAccept": "Server SSH neakceptuje tento spôsob prihlásenia",
+      "sshSignInAs": "Prihlásenie SSH ako %@ zlyhalo",
+      "sshTunnelFailed": "Tunel SSH zlyhal",
+      "theConnectionWasStopped": "Pripojenie bolo zastavené, pretože kľúč servera nebol dôveryhodný.",
+      "theKeyFileCouldnt": "Súbor kľúča sa nepodarilo otvoriť alebo je prístupová fráza nesprávna.",
+      "theNameCouldntBe": "Názov sa nepodarilo preložiť na adresu.",
+      "theServerAccepts": "Server akceptuje: %@.",
+      "theServerDidntRespond": "Server neodpovedal včas.",
+      "theServerIdentifiedItself": "Server sa identifikoval iným kľúčom ako predtým. Niekto môže pripojenie odpočúvať.",
+      "theServerIsntAn": "Server nie je server SSH alebo nemá s touto aplikáciou žiadne spoločné nastavenia šifrovania.",
+      "theServerRejectedThe": "Server odmietol heslo alebo kľúč.",
+      "theTunnelToThe": "Tunel k serveru SSH prestal fungovať.",
+      "theTunnelWasClosed": "Tunel bol zatvorený skôr, než bol pripravený.",
+      "thereIsNoNetwork": "K hostiteľovi neexistuje žiadna sieťová trasa."
+    }
+  }
+}

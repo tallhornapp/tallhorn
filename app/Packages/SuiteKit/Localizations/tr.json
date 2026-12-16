@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Bu Oturum İçin İzin Ver",
+      "allowOnce": "Bir Kez İzin Ver",
+      "allowThisClientFor": "Bu İstemciye 1 Dakika İzin Ver",
+      "allowThisClientForMinutes": "Bu İstemciye %lld Dakika İzin Ver",
+      "approvalRequest": "Onay İsteği",
+      "deniesAutomaticallyIn": "%@ içinde otomatik olarak reddedilir",
+      "deny": "Reddet",
+      "estimatedEffect": "Tahmini Etki",
+      "letsTheClientRun": "İstemcinin bu işlemi bir kez çalıştırmasına izin verir.",
+      "letsTheClientRunSimilar": "İstemcinin benzer işlemleri yeniden sormadan çalıştırmasına izin verir.",
+      "location": "Konum",
+      "moreWaiting": "%lld istek daha bekliyor",
+      "operation": "İşlem",
+      "refusesTheRequest": "İsteği reddeder.",
+      "requestedBy": "İsteyen: %@",
+      "target": "Hedef",
+      "theClientReportedThis": "Bu adı istemcinin kendisi bildirdi. Doğrulanamaz.",
+      "unverified": "Doğrulanmamış"
+    },
+    "codeField": {
+      "suggestions": "Öneriler"
+    },
+    "codeText": {
+      "code": "Kod",
+      "largeDocument": "Büyük Belge",
+      "showAll": "Tümünü Göster (%@)",
+      "thisDocumentIsIts": "Bu belge %@. Yanıt verebilirliği korumak için daraltıldı."
+    },
+    "dataGrid": {
+      "hideColumn": "Sütunu Gizle",
+      "missing": "yok",
+      "pinColumn": "Sütunu Sabitle",
+      "pinnedColumns": "Sabitlenmiş Sütunlar",
+      "results": "Sonuçlar",
+      "showAllColumns": "Tüm Sütunları Göster",
+      "showContents": "İçeriği Göster",
+      "unpinColumn": "Sütunun Sabitlemesini Kaldır"
+    },
+    "environmentBadge": {
+      "development": "Geliştirme",
+      "environment": "Ortam: %@",
+      "production": "Üretim",
+      "staging": "Hazırlık"
+    },
+    "notificationChannel": {
+      "allowOnce": "Bir Kez İzin Ver",
+      "deny": "Reddet"
+    },
+    "outlineTree": {
+      "documentTree": "Belge Ağacı",
+      "key": "Anahtar",
+      "showMore": "%lld Tane Daha Göster",
+      "showingOf": "%@ / %@ gösteriliyor",
+      "type": "Tür",
+      "value": "Değer"
+    },
+    "problem": {
+      "somethingWentWrong": "Bir sorun oluştu",
+      "theOperationCouldntBe": "İşlem tamamlanamadı."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "Beklenmeyen bir SSH hatası oluştu.",
+      "anotherAppMayBe": "Başka bir uygulama onu kullanıyor olabilir.",
+      "cantFindSshHost": "SSH ana bilgisayarı %@ bulunamıyor",
+      "cantOpenLocalPort": "SSH tüneli için yerel port %@ açılamıyor",
+      "cantReachSshHost": "SSH ana bilgisayarı %@ adresine ulaşılamıyor",
+      "cantReadTheSsh": "SSH özel anahtarı okunamıyor",
+      "checkThatThePort": "Portun bir SSH sunucusuna ait olduğunu denetleyin.",
+      "checkTheHostAnd": "Ana bilgisayarı ve portu, ayrıca bir güvenlik duvarının veya IP izin listesinin sizi engelleyip engellemediğini denetleyin.",
+      "checkTheHostName": "Ana bilgisayar adını, ağınızı ve gereken VPN'i denetleyin.",
+      "checkTheKeyFile": "Anahtar dosyasını ve parolasını denetleyin.",
+      "checkTheSshPort": "SSH portunu ve SSH sunucusunun çalıştığını denetleyin.",
+      "checkTheUserName": "Kullanıcı adını ve anahtarın sunucunun authorized_keys dosyasında olduğunu denetleyin.",
+      "checkYourNetworkConnection": "Ağ bağlantınızı, VPN'inizi ve güvenlik duvarınızı denetleyin.",
+      "checkYourNetworkThen": "Ağınızı denetleyin, sonra yeniden bağlanın.",
+      "chooseASignIn": "Sunucunun desteklediği bir giriş yöntemi seçin.",
+      "chooseAnotherLocalPort": "Başka bir yerel port seçin veya boş bir portun otomatik olarak seçilmesine izin verin.",
+      "nothingIsAcceptingSsh": "%@ portunda SSH bağlantılarını kabul eden bir şey yok.",
+      "onlyTrustTheNew": "Yeni anahtara yalnızca sunucunun yöneticisi anahtarın değiştirildiğini onaylarsa güvenin.",
+      "sshConnectionCancelled": "SSH bağlantısı iptal edildi",
+      "sshConnectionLost": "SSH bağlantısı koptu",
+      "sshConnectionToRefused": "%@ ile SSH bağlantısı reddedildi",
+      "sshConnectionToTimed": "%@ ile SSH bağlantısı zaman aşımına uğradı",
+      "sshHandshakeFailed": "SSH el sıkışması başarısız oldu",
+      "sshHostKeyHas": "SSH ana bilgisayar anahtarı değişti",
+      "sshHostKeyNot": "SSH ana bilgisayar anahtarına güvenilmiyor",
+      "sshServerDoesntAccept": "SSH sunucusu bu giriş yöntemini kabul etmiyor",
+      "sshSignInAs": "%@ olarak SSH girişi başarısız oldu",
+      "sshTunnelFailed": "SSH tüneli başarısız oldu",
+      "theConnectionWasStopped": "Sunucunun anahtarına güvenilmediği için bağlantı durduruldu.",
+      "theKeyFileCouldnt": "Anahtar dosyası açılamadı veya parolası yanlış.",
+      "theNameCouldntBe": "Ad bir adrese çözümlenemedi.",
+      "theServerAccepts": "Sunucunun kabul ettikleri: %@.",
+      "theServerDidntRespond": "Sunucu zamanında yanıt vermedi.",
+      "theServerIdentifiedItself": "Sunucu kendini öncekinden farklı bir anahtarla tanıttı. Biri bağlantıya müdahale ediyor olabilir.",
+      "theServerIsntAn": "Sunucu bir SSH sunucusu değil veya bu uygulamayla ortak şifreleme ayarı yok.",
+      "theServerRejectedThe": "Sunucu parolayı veya anahtarı reddetti.",
+      "theTunnelToThe": "SSH sunucusuna giden tünel çalışmayı durdurdu.",
+      "theTunnelWasClosed": "Tünel hazır olmadan kapatıldı.",
+      "thereIsNoNetwork": "Ana bilgisayara giden bir ağ yolu yok."
+    }
+  }
+}

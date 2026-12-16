@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Permetre durant aquesta sessió",
+      "allowOnce": "Permetre una vegada",
+      "allowThisClientFor": "Permetre aquest client durant 1 minut",
+      "allowThisClientForMinutes": "Permetre aquest client durant %lld minuts",
+      "approvalRequest": "Sol·licitud d'aprovació",
+      "deniesAutomaticallyIn": "Es denegarà automàticament d'aquí a %@",
+      "deny": "Denegar",
+      "estimatedEffect": "Efecte estimat",
+      "letsTheClientRun": "Permet que el client executi aquesta operació una vegada.",
+      "letsTheClientRunSimilar": "Permet que el client executi operacions similars sense tornar a preguntar.",
+      "location": "Ubicació",
+      "moreWaiting": "Altres sol·licituds en espera: %lld",
+      "operation": "Operació",
+      "refusesTheRequest": "Rebutja la sol·licitud.",
+      "requestedBy": "Sol·licitat per %@",
+      "target": "Destinació",
+      "theClientReportedThis": "El client ha indicat aquest nom ell mateix. No es pot verificar.",
+      "unverified": "Sense verificar"
+    },
+    "codeField": {
+      "suggestions": "Suggeriments"
+    },
+    "codeText": {
+      "code": "Codi",
+      "largeDocument": "Document gran",
+      "showAll": "Mostrar-ho tot (%@)",
+      "thisDocumentIsIts": "Aquest document ocupa %@. S'ha plegat perquè tot respongui amb fluïdesa."
+    },
+    "dataGrid": {
+      "hideColumn": "Amagar la columna",
+      "missing": "absent",
+      "pinColumn": "Fixar la columna",
+      "pinnedColumns": "Columnes fixades",
+      "results": "Resultats",
+      "showAllColumns": "Mostrar totes les columnes",
+      "showContents": "Mostrar el contingut",
+      "unpinColumn": "Deixar de fixar la columna"
+    },
+    "environmentBadge": {
+      "development": "Desenvolupament",
+      "environment": "Entorn: %@",
+      "production": "Producció",
+      "staging": "Preproducció"
+    },
+    "notificationChannel": {
+      "allowOnce": "Permetre una vegada",
+      "deny": "Denegar"
+    },
+    "outlineTree": {
+      "documentTree": "Arbre del document",
+      "key": "Clau",
+      "showMore": "Mostrar-ne %lld més",
+      "showingOf": "Es mostren %@ de %@",
+      "type": "Tipus",
+      "value": "Valor"
+    },
+    "problem": {
+      "somethingWentWrong": "Alguna cosa ha anat malament",
+      "theOperationCouldntBe": "No s'ha pogut completar l'operació."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "S'ha produït un error SSH inesperat.",
+      "anotherAppMayBe": "És possible que una altra app l'estigui utilitzant.",
+      "cantFindSshHost": "No es troba l'amfitrió SSH %@",
+      "cantOpenLocalPort": "No es pot obrir el port local %@ per al túnel SSH",
+      "cantReachSshHost": "No es pot accedir a l'amfitrió SSH %@",
+      "cantReadTheSsh": "No es pot llegir la clau privada SSH",
+      "checkThatThePort": "Comprova que el port correspongui a un servidor SSH.",
+      "checkTheHostAnd": "Comprova l'amfitrió i el port, i si un tallafoc o una llista d'IP permeses et bloqueja.",
+      "checkTheHostName": "Comprova el nom d'amfitrió, la xarxa i qualsevol VPN que necessitis.",
+      "checkTheKeyFile": "Comprova el fitxer de clau i la seva frase de contrasenya.",
+      "checkTheSshPort": "Comprova el port SSH i que el servidor SSH estigui en funcionament.",
+      "checkTheUserName": "Comprova el nom d'usuari i que la clau sigui al fitxer authorized_keys del servidor.",
+      "checkYourNetworkConnection": "Comprova la connexió de xarxa, la VPN i el tallafoc.",
+      "checkYourNetworkThen": "Comprova la xarxa i torna't a connectar.",
+      "chooseASignIn": "Tria un mètode d'inici de sessió que admeti el servidor.",
+      "chooseAnotherLocalPort": "Tria un altre port local o deixa que se'n triï un de lliure automàticament.",
+      "nothingIsAcceptingSsh": "No hi ha res que accepti connexions SSH al port %@.",
+      "onlyTrustTheNew": "Confia en la clau nova només si l'administrador del servidor confirma que s'ha substituït.",
+      "sshConnectionCancelled": "S'ha cancel·lat la connexió SSH",
+      "sshConnectionLost": "S'ha perdut la connexió SSH",
+      "sshConnectionToRefused": "S'ha rebutjat la connexió SSH a %@",
+      "sshConnectionToTimed": "S'ha esgotat el temps de la connexió SSH a %@",
+      "sshHandshakeFailed": "Ha fallat la negociació SSH",
+      "sshHostKeyHas": "La clau de l'amfitrió SSH ha canviat",
+      "sshHostKeyNot": "La clau de l'amfitrió SSH no és de confiança",
+      "sshServerDoesntAccept": "El servidor SSH no accepta aquest mètode d'inici de sessió",
+      "sshSignInAs": "Ha fallat l'inici de sessió SSH com a %@",
+      "sshTunnelFailed": "Ha fallat el túnel SSH",
+      "theConnectionWasStopped": "S'ha aturat la connexió perquè la clau del servidor no era de confiança.",
+      "theKeyFileCouldnt": "No s'ha pogut obrir el fitxer de clau, o la frase de contrasenya és incorrecta.",
+      "theNameCouldntBe": "No s'ha pogut resoldre el nom en una adreça.",
+      "theServerAccepts": "El servidor accepta: %@.",
+      "theServerDidntRespond": "El servidor no ha respost a temps.",
+      "theServerIdentifiedItself": "El servidor s'ha identificat amb una clau diferent de l'anterior. Algú podria estar interceptant la connexió.",
+      "theServerIsntAn": "El servidor no és un servidor SSH o no té cap configuració de xifratge en comú amb aquesta app.",
+      "theServerRejectedThe": "El servidor ha rebutjat la contrasenya o la clau.",
+      "theTunnelToThe": "El túnel al servidor SSH ha deixat de funcionar.",
+      "theTunnelWasClosed": "El túnel s'ha tancat abans d'estar a punt.",
+      "thereIsNoNetwork": "No hi ha cap ruta de xarxa fins a l'amfitrió."
+    }
+  }
+}

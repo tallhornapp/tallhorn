@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "อนุญาตสำหรับเซสชันนี้",
+      "allowOnce": "อนุญาตครั้งเดียว",
+      "allowThisClientFor": "อนุญาตไคลเอนต์นี้เป็นเวลา 1 นาที",
+      "allowThisClientForMinutes": "อนุญาตไคลเอนต์นี้เป็นเวลา %lld นาที",
+      "approvalRequest": "คำขออนุมัติ",
+      "deniesAutomaticallyIn": "จะปฏิเสธโดยอัตโนมัติใน %@",
+      "deny": "ปฏิเสธ",
+      "estimatedEffect": "ผลกระทบโดยประมาณ",
+      "letsTheClientRun": "ให้ไคลเอนต์เรียกใช้การดำเนินการนี้หนึ่งครั้ง",
+      "letsTheClientRunSimilar": "ให้ไคลเอนต์เรียกใช้การดำเนินการที่คล้ายกันได้โดยไม่ต้องถามอีก",
+      "location": "ตำแหน่ง",
+      "moreWaiting": "มีคำขออีก %lld รายการที่รออยู่",
+      "operation": "การดำเนินการ",
+      "refusesTheRequest": "ปฏิเสธคำขอ",
+      "requestedBy": "ขอโดย %@",
+      "target": "เป้าหมาย",
+      "theClientReportedThis": "ไคลเอนต์ระบุชื่อนี้เอง จึงไม่สามารถยืนยันได้",
+      "unverified": "ไม่ได้ยืนยัน"
+    },
+    "codeField": {
+      "suggestions": "คำแนะนำ"
+    },
+    "codeText": {
+      "code": "โค้ด",
+      "largeDocument": "เอกสารขนาดใหญ่",
+      "showAll": "แสดงทั้งหมด (%@)",
+      "thisDocumentIsIts": "เอกสารนี้มีขนาด %@ จึงถูกยุบไว้เพื่อให้ตอบสนองได้รวดเร็ว"
+    },
+    "dataGrid": {
+      "hideColumn": "ซ่อนคอลัมน์",
+      "missing": "ไม่มี",
+      "pinColumn": "ปักหมุดคอลัมน์",
+      "pinnedColumns": "คอลัมน์ที่ปักหมุด",
+      "results": "ผลลัพธ์",
+      "showAllColumns": "แสดงคอลัมน์ทั้งหมด",
+      "showContents": "แสดงเนื้อหา",
+      "unpinColumn": "เลิกปักหมุดคอลัมน์"
+    },
+    "environmentBadge": {
+      "development": "การพัฒนา",
+      "environment": "สภาพแวดล้อม: %@",
+      "production": "โปรดักชัน",
+      "staging": "สเตจจิง"
+    },
+    "notificationChannel": {
+      "allowOnce": "อนุญาตครั้งเดียว",
+      "deny": "ปฏิเสธ"
+    },
+    "outlineTree": {
+      "documentTree": "ทรีเอกสาร",
+      "key": "คีย์",
+      "showMore": "แสดงเพิ่มอีก %lld รายการ",
+      "showingOf": "กำลังแสดง %@ จาก %@",
+      "type": "ชนิด",
+      "value": "ค่า"
+    },
+    "problem": {
+      "somethingWentWrong": "เกิดข้อผิดพลาดบางอย่าง",
+      "theOperationCouldntBe": "ไม่สามารถดำเนินการให้เสร็จสมบูรณ์ได้"
+    },
+    "sshError": {
+      "anUnexpectedSshError": "เกิดข้อผิดพลาด SSH ที่ไม่คาดคิด",
+      "anotherAppMayBe": "แอปอื่นอาจกำลังใช้พอร์ตนี้อยู่",
+      "cantFindSshHost": "ไม่พบโฮสต์ SSH %@",
+      "cantOpenLocalPort": "ไม่สามารถเปิดพอร์ตภายในเครื่อง %@ สำหรับอุโมงค์ SSH ได้",
+      "cantReachSshHost": "ไม่สามารถติดต่อโฮสต์ SSH %@ ได้",
+      "cantReadTheSsh": "ไม่สามารถอ่านคีย์ส่วนตัว SSH ได้",
+      "checkThatThePort": "ตรวจสอบว่าพอร์ตนี้เป็นของเซิร์ฟเวอร์ SSH",
+      "checkTheHostAnd": "ตรวจสอบโฮสต์และพอร์ต รวมถึงไฟร์วอลล์หรือรายการ IP ที่อนุญาตว่าบล็อกคุณอยู่หรือไม่",
+      "checkTheHostName": "ตรวจสอบชื่อโฮสต์ เครือข่ายของคุณ และ VPN ที่จำเป็น",
+      "checkTheKeyFile": "ตรวจสอบไฟล์คีย์และวลีรหัสผ่านของคีย์",
+      "checkTheSshPort": "ตรวจสอบพอร์ต SSH และตรวจสอบว่าเซิร์ฟเวอร์ SSH กำลังทำงานอยู่",
+      "checkTheUserName": "ตรวจสอบชื่อผู้ใช้ และตรวจสอบว่าคีย์อยู่ใน authorized_keys ของเซิร์ฟเวอร์",
+      "checkYourNetworkConnection": "ตรวจสอบการเชื่อมต่อเครือข่าย VPN และไฟร์วอลล์ของคุณ",
+      "checkYourNetworkThen": "ตรวจสอบเครือข่ายของคุณ แล้วเชื่อมต่ออีกครั้ง",
+      "chooseASignIn": "เลือกวิธีลงชื่อเข้าที่เซิร์ฟเวอร์รองรับ",
+      "chooseAnotherLocalPort": "เลือกพอร์ตภายในเครื่องอื่น หรือให้ระบบเลือกพอร์ตที่ว่างให้โดยอัตโนมัติ",
+      "nothingIsAcceptingSsh": "ไม่มีบริการใดรับการเชื่อมต่อ SSH ที่พอร์ต %@",
+      "onlyTrustTheNew": "เชื่อถือคีย์ใหม่เฉพาะเมื่อผู้ดูแลเซิร์ฟเวอร์ยืนยันว่ามีการเปลี่ยนคีย์แล้วเท่านั้น",
+      "sshConnectionCancelled": "ยกเลิกการเชื่อมต่อ SSH แล้ว",
+      "sshConnectionLost": "การเชื่อมต่อ SSH ขาดหาย",
+      "sshConnectionToRefused": "การเชื่อมต่อ SSH ไปยัง %@ ถูกปฏิเสธ",
+      "sshConnectionToTimed": "การเชื่อมต่อ SSH ไปยัง %@ หมดเวลา",
+      "sshHandshakeFailed": "การแฮนด์เชค SSH ล้มเหลว",
+      "sshHostKeyHas": "คีย์โฮสต์ SSH มีการเปลี่ยนแปลง",
+      "sshHostKeyNot": "คีย์โฮสต์ SSH ไม่ได้รับความเชื่อถือ",
+      "sshServerDoesntAccept": "เซิร์ฟเวอร์ SSH ไม่รองรับวิธีลงชื่อเข้านี้",
+      "sshSignInAs": "การลงชื่อเข้า SSH ในชื่อ %@ ล้มเหลว",
+      "sshTunnelFailed": "อุโมงค์ SSH ล้มเหลว",
+      "theConnectionWasStopped": "การเชื่อมต่อถูกหยุดเนื่องจากคีย์ของเซิร์ฟเวอร์ไม่ได้รับความเชื่อถือ",
+      "theKeyFileCouldnt": "ไม่สามารถเปิดไฟล์คีย์ได้ หรือวลีรหัสผ่านไม่ถูกต้อง",
+      "theNameCouldntBe": "ไม่สามารถแปลงชื่อเป็นที่อยู่ได้",
+      "theServerAccepts": "เซิร์ฟเวอร์รองรับ: %@",
+      "theServerDidntRespond": "เซิร์ฟเวอร์ไม่ตอบสนองภายในเวลาที่กำหนด",
+      "theServerIdentifiedItself": "เซิร์ฟเวอร์ระบุตัวตนด้วยคีย์ที่ต่างจากครั้งก่อน อาจมีผู้อื่นกำลังดักรับการเชื่อมต่อนี้",
+      "theServerIsntAn": "เซิร์ฟเวอร์นี้ไม่ใช่เซิร์ฟเวอร์ SSH หรือไม่มีการตั้งค่าการเข้ารหัสที่ตรงกับแอปนี้",
+      "theServerRejectedThe": "เซิร์ฟเวอร์ปฏิเสธรหัสผ่านหรือคีย์",
+      "theTunnelToThe": "อุโมงค์ไปยังเซิร์ฟเวอร์ SSH หยุดทำงาน",
+      "theTunnelWasClosed": "อุโมงค์ถูกปิดก่อนที่จะพร้อมใช้งาน",
+      "thereIsNoNetwork": "ไม่มีเส้นทางเครือข่ายไปยังโฮสต์"
+    }
+  }
+}

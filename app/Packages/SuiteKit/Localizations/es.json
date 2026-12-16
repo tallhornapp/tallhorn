@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Permitir durante esta sesión",
+      "allowOnce": "Permitir una vez",
+      "allowThisClientFor": "Permitir a este cliente durante 1 minuto",
+      "allowThisClientForMinutes": "Permitir a este cliente durante %lld minutos",
+      "approvalRequest": "Solicitud de aprobación",
+      "deniesAutomaticallyIn": "Se denegará automáticamente en %@",
+      "deny": "Denegar",
+      "estimatedEffect": "Efecto estimado",
+      "letsTheClientRun": "Permite al cliente ejecutar esta operación una vez.",
+      "letsTheClientRunSimilar": "Permite al cliente ejecutar operaciones similares sin volver a preguntar.",
+      "location": "Ubicación",
+      "moreWaiting": "^[%lld solicitud más](inflect: true) en espera",
+      "operation": "Operación",
+      "refusesTheRequest": "Rechaza la solicitud.",
+      "requestedBy": "Solicitado por %@",
+      "target": "Destino",
+      "theClientReportedThis": "El propio cliente ha indicado este nombre. No se puede verificar.",
+      "unverified": "Sin verificar"
+    },
+    "codeField": {
+      "suggestions": "Sugerencias"
+    },
+    "codeText": {
+      "code": "Código",
+      "largeDocument": "Documento grande",
+      "showAll": "Mostrar todo (%@)",
+      "thisDocumentIsIts": "Este documento ocupa %@. Se ha contraído para que todo siga respondiendo con fluidez."
+    },
+    "dataGrid": {
+      "hideColumn": "Ocultar columna",
+      "missing": "ausente",
+      "pinColumn": "Fijar columna",
+      "pinnedColumns": "Columnas fijadas",
+      "results": "Resultados",
+      "showAllColumns": "Mostrar todas las columnas",
+      "showContents": "Mostrar contenido",
+      "unpinColumn": "Dejar de fijar columna"
+    },
+    "environmentBadge": {
+      "development": "Desarrollo",
+      "environment": "Entorno: %@",
+      "production": "Producción",
+      "staging": "Preproducción"
+    },
+    "notificationChannel": {
+      "allowOnce": "Permitir una vez",
+      "deny": "Denegar"
+    },
+    "outlineTree": {
+      "documentTree": "Árbol del documento",
+      "key": "Clave",
+      "showMore": "Mostrar %lld más",
+      "showingOf": "Mostrando %@ de %@",
+      "type": "Tipo",
+      "value": "Valor"
+    },
+    "problem": {
+      "somethingWentWrong": "Se ha producido un error",
+      "theOperationCouldntBe": "No se ha podido completar la operación."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "Se ha producido un error SSH inesperado.",
+      "anotherAppMayBe": "Puede que otra app lo esté usando.",
+      "cantFindSshHost": "No se encuentra el host SSH %@",
+      "cantOpenLocalPort": "No se puede abrir el puerto local %@ para el túnel SSH",
+      "cantReachSshHost": "No se puede acceder al host SSH %@",
+      "cantReadTheSsh": "No se puede leer la clave privada SSH",
+      "checkThatThePort": "Comprueba que el puerto pertenece a un servidor SSH.",
+      "checkTheHostAnd": "Comprueba el host y el puerto, y si un cortafuegos o una lista de IP permitidas te bloquea.",
+      "checkTheHostName": "Comprueba el nombre del host, tu red y cualquier VPN que necesites.",
+      "checkTheKeyFile": "Comprueba el archivo de clave y su frase de contraseña.",
+      "checkTheSshPort": "Comprueba el puerto SSH y que el servidor SSH esté en funcionamiento.",
+      "checkTheUserName": "Comprueba el nombre de usuario y que la clave esté en el archivo authorized_keys del servidor.",
+      "checkYourNetworkConnection": "Comprueba tu conexión de red, la VPN y el cortafuegos.",
+      "checkYourNetworkThen": "Comprueba tu red y vuelve a conectarte.",
+      "chooseASignIn": "Elige un método de inicio de sesión que admita el servidor.",
+      "chooseAnotherLocalPort": "Elige otro puerto local o deja que se elija uno libre automáticamente.",
+      "nothingIsAcceptingSsh": "Nada acepta conexiones SSH en el puerto %@.",
+      "onlyTrustTheNew": "Confía en la nueva clave solo si el administrador del servidor confirma que se ha sustituido.",
+      "sshConnectionCancelled": "Conexión SSH cancelada",
+      "sshConnectionLost": "Conexión SSH perdida",
+      "sshConnectionToRefused": "Conexión SSH con %@ rechazada",
+      "sshConnectionToTimed": "Tiempo de espera agotado en la conexión SSH con %@",
+      "sshHandshakeFailed": "Error en la negociación SSH",
+      "sshHostKeyHas": "La clave del host SSH ha cambiado",
+      "sshHostKeyNot": "Clave del host SSH no fiable",
+      "sshServerDoesntAccept": "El servidor SSH no acepta este método de inicio de sesión",
+      "sshSignInAs": "Error al iniciar sesión SSH como %@",
+      "sshTunnelFailed": "Error en el túnel SSH",
+      "theConnectionWasStopped": "Se ha detenido la conexión porque la clave del servidor no es de confianza.",
+      "theKeyFileCouldnt": "No se ha podido abrir el archivo de clave o la frase de contraseña es incorrecta.",
+      "theNameCouldntBe": "No se ha podido resolver el nombre a una dirección.",
+      "theServerAccepts": "El servidor acepta: %@.",
+      "theServerDidntRespond": "El servidor no ha respondido a tiempo.",
+      "theServerIdentifiedItself": "El servidor se ha identificado con una clave distinta a la anterior. Alguien podría estar interceptando la conexión.",
+      "theServerIsntAn": "El servidor no es un servidor SSH o no tiene ninguna configuración de cifrado en común con esta app.",
+      "theServerRejectedThe": "El servidor ha rechazado la contraseña o la clave.",
+      "theTunnelToThe": "El túnel al servidor SSH ha dejado de funcionar.",
+      "theTunnelWasClosed": "El túnel se ha cerrado antes de estar listo.",
+      "thereIsNoNetwork": "No hay ninguna ruta de red hasta el host."
+    }
+  }
+}

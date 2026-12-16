@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Tillåt under den här sessionen",
+      "allowOnce": "Tillåt en gång",
+      "allowThisClientFor": "Tillåt klienten i 1 minut",
+      "allowThisClientForMinutes": "Tillåt klienten i %lld minuter",
+      "approvalRequest": "Begäran om godkännande",
+      "deniesAutomaticallyIn": "Nekas automatiskt om %@",
+      "deny": "Neka",
+      "estimatedEffect": "Uppskattad effekt",
+      "letsTheClientRun": "Låter klienten utföra den här åtgärden en gång.",
+      "letsTheClientRunSimilar": "Låter klienten utföra liknande åtgärder utan att fråga igen.",
+      "location": "Plats",
+      "moreWaiting": "Fler förfrågningar väntar: %lld",
+      "operation": "Åtgärd",
+      "refusesTheRequest": "Avvisar begäran.",
+      "requestedBy": "Begärd av %@",
+      "target": "Mål",
+      "theClientReportedThis": "Klienten har själv uppgett det här namnet. Det går inte att verifiera.",
+      "unverified": "Overifierad"
+    },
+    "codeField": {
+      "suggestions": "Förslag"
+    },
+    "codeText": {
+      "code": "Kod",
+      "largeDocument": "Stort dokument",
+      "showAll": "Visa allt (%@)",
+      "thisDocumentIsIts": "Det här dokumentet är %@. Det är ihopfällt för att allt ska reagera snabbt."
+    },
+    "dataGrid": {
+      "hideColumn": "Göm kolumn",
+      "missing": "saknas",
+      "pinColumn": "Nåla fast kolumn",
+      "pinnedColumns": "Fastnålade kolumner",
+      "results": "Resultat",
+      "showAllColumns": "Visa alla kolumner",
+      "showContents": "Visa innehåll",
+      "unpinColumn": "Lossa kolumn"
+    },
+    "environmentBadge": {
+      "development": "Utveckling",
+      "environment": "Miljö: %@",
+      "production": "Produktion",
+      "staging": "Staging"
+    },
+    "notificationChannel": {
+      "allowOnce": "Tillåt en gång",
+      "deny": "Neka"
+    },
+    "outlineTree": {
+      "documentTree": "Dokumentträd",
+      "key": "Nyckel",
+      "showMore": "Visa %lld till",
+      "showingOf": "Visar %@ av %@",
+      "type": "Typ",
+      "value": "Värde"
+    },
+    "problem": {
+      "somethingWentWrong": "Något gick fel",
+      "theOperationCouldntBe": "Åtgärden kunde inte slutföras."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "Ett oväntat SSH-fel inträffade.",
+      "anotherAppMayBe": "En annan app kanske använder den.",
+      "cantFindSshHost": "Kan inte hitta SSH-värden %@",
+      "cantOpenLocalPort": "Kan inte öppna den lokala porten %@ för SSH-tunneln",
+      "cantReachSshHost": "Kan inte nå SSH-värden %@",
+      "cantReadTheSsh": "Kan inte läsa den privata SSH-nyckeln",
+      "checkThatThePort": "Kontrollera att porten tillhör en SSH-server.",
+      "checkTheHostAnd": "Kontrollera värd och port, och om en brandvägg eller en lista över tillåtna IP-adresser blockerar dig.",
+      "checkTheHostName": "Kontrollera värdnamnet, ditt nätverk och eventuell VPN som krävs.",
+      "checkTheKeyFile": "Kontrollera nyckelfilen och dess lösenfras.",
+      "checkTheSshPort": "Kontrollera SSH-porten och att SSH-servern är igång.",
+      "checkTheUserName": "Kontrollera användarnamnet och att nyckeln finns i serverns authorized_keys.",
+      "checkYourNetworkConnection": "Kontrollera din nätverksanslutning, VPN och brandvägg.",
+      "checkYourNetworkThen": "Kontrollera ditt nätverk och anslut sedan igen.",
+      "chooseASignIn": "Välj en inloggningsmetod som servern stöder.",
+      "chooseAnotherLocalPort": "Välj en annan lokal port, eller låt en ledig port väljas automatiskt.",
+      "nothingIsAcceptingSsh": "Inget tar emot SSH-anslutningar på port %@.",
+      "onlyTrustTheNew": "Lita bara på den nya nyckeln om serverns administratör bekräftar att den har bytts ut.",
+      "sshConnectionCancelled": "SSH-anslutningen avbröts",
+      "sshConnectionLost": "SSH-anslutningen bröts",
+      "sshConnectionToRefused": "SSH-anslutningen till %@ nekades",
+      "sshConnectionToTimed": "Tidsgränsen för SSH-anslutningen till %@ överskreds",
+      "sshHandshakeFailed": "SSH-handskakningen misslyckades",
+      "sshHostKeyHas": "SSH-värdnyckeln har ändrats",
+      "sshHostKeyNot": "SSH-värdnyckeln är inte betrodd",
+      "sshServerDoesntAccept": "SSH-servern accepterar inte den här inloggningsmetoden",
+      "sshSignInAs": "SSH-inloggningen som %@ misslyckades",
+      "sshTunnelFailed": "SSH-tunneln misslyckades",
+      "theConnectionWasStopped": "Anslutningen stoppades eftersom serverns nyckel inte var betrodd.",
+      "theKeyFileCouldnt": "Nyckelfilen kunde inte öppnas, eller så är lösenfrasen fel.",
+      "theNameCouldntBe": "Namnet kunde inte översättas till en adress.",
+      "theServerAccepts": "Servern accepterar: %@.",
+      "theServerDidntRespond": "Servern svarade inte i tid.",
+      "theServerIdentifiedItself": "Servern identifierade sig med en annan nyckel än tidigare. Någon kan avlyssna anslutningen.",
+      "theServerIsntAn": "Servern är inte en SSH-server, eller så har den inga krypteringsinställningar gemensamma med den här appen.",
+      "theServerRejectedThe": "Servern avvisade lösenordet eller nyckeln.",
+      "theTunnelToThe": "Tunneln till SSH-servern slutade fungera.",
+      "theTunnelWasClosed": "Tunneln stängdes innan den var klar.",
+      "thereIsNoNetwork": "Det finns ingen nätverksväg till värden."
+    }
+  }
+}

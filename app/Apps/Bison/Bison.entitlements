@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- The sandbox of a Release build. The download adds one key (Bison-Direct.entitlements). Keep in sync with
+	     EntitlementsTests. -->
+	<key>com.apple.security.app-sandbox</key>
+	<true/>
+	<!-- MongoDB, DNS SRV lookups and SSH tunnels. -->
+	<key>com.apple.security.network.client</key>
+	<true/>
+	<!-- The loopback MCP server for AI agents (MCP-13) and local SSH tunnel ports. -->
+	<key>com.apple.security.network.server</key>
+	<true/>
+	<!-- Export, import, TLS CA/client files, SSH keys and "Add to File…" for MCP client configs. -->
+	<key>com.apple.security.files.user-selected.read-write</key>
+	<true/>
+	<!-- Remembering those files (CA and key paths in saved connections) across launches. -->
+	<key>com.apple.security.files.bookmarks.app-scope</key>
+	<true/>
+</dict>
+</plist>

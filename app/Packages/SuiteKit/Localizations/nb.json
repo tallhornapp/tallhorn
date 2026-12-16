@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Tillat for denne økten",
+      "allowOnce": "Tillat én gang",
+      "allowThisClientFor": "Tillat denne klienten i 1 minutt",
+      "allowThisClientForMinutes": "Tillat denne klienten i %lld minutter",
+      "approvalRequest": "Forespørsel om godkjenning",
+      "deniesAutomaticallyIn": "Avvises automatisk om %@",
+      "deny": "Avvis",
+      "estimatedEffect": "Anslått virkning",
+      "letsTheClientRun": "Lar klienten kjøre denne handlingen én gang.",
+      "letsTheClientRunSimilar": "Lar klienten kjøre lignende handlinger uten å spørre igjen.",
+      "location": "Plassering",
+      "moreWaiting": "Flere forespørsler venter: %lld",
+      "operation": "Handling",
+      "refusesTheRequest": "Avviser forespørselen.",
+      "requestedBy": "Forespurt av %@",
+      "target": "Mål",
+      "theClientReportedThis": "Klienten oppga dette navnet selv. Det kan ikke bekreftes.",
+      "unverified": "Ikke bekreftet"
+    },
+    "codeField": {
+      "suggestions": "Forslag"
+    },
+    "codeText": {
+      "code": "Kode",
+      "largeDocument": "Stort dokument",
+      "showAll": "Vis alt (%@)",
+      "thisDocumentIsIts": "Dette dokumentet er på %@. Det er foldet sammen for at appen skal reagere raskt."
+    },
+    "dataGrid": {
+      "hideColumn": "Skjul kolonne",
+      "missing": "mangler",
+      "pinColumn": "Fest kolonne",
+      "pinnedColumns": "Festede kolonner",
+      "results": "Resultater",
+      "showAllColumns": "Vis alle kolonner",
+      "showContents": "Vis innhold",
+      "unpinColumn": "Løsne kolonne"
+    },
+    "environmentBadge": {
+      "development": "Utvikling",
+      "environment": "Miljø: %@",
+      "production": "Produksjon",
+      "staging": "Staging"
+    },
+    "notificationChannel": {
+      "allowOnce": "Tillat én gang",
+      "deny": "Avvis"
+    },
+    "outlineTree": {
+      "documentTree": "Dokumenttre",
+      "key": "Nøkkel",
+      "showMore": "Vis %lld til",
+      "showingOf": "Viser %@ av %@",
+      "type": "Type",
+      "value": "Verdi"
+    },
+    "problem": {
+      "somethingWentWrong": "Noe gikk galt",
+      "theOperationCouldntBe": "Handlingen kunne ikke fullføres."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "Det oppstod en uventet SSH-feil.",
+      "anotherAppMayBe": "En annen app kan være i ferd med å bruke den.",
+      "cantFindSshHost": "Finner ikke SSH-verten %@",
+      "cantOpenLocalPort": "Kan ikke åpne lokal port %@ for SSH-tunnelen",
+      "cantReachSshHost": "Får ikke kontakt med SSH-verten %@",
+      "cantReadTheSsh": "Kan ikke lese den private SSH-nøkkelen",
+      "checkThatThePort": "Kontroller at porten tilhører en SSH-server.",
+      "checkTheHostAnd": "Kontroller verten og porten, og om en brannmur eller en liste over tillatte IP-adresser blokkerer deg.",
+      "checkTheHostName": "Kontroller vertsnavnet, nettverket og eventuell VPN du trenger.",
+      "checkTheKeyFile": "Kontroller nøkkelfilen og passordfrasen.",
+      "checkTheSshPort": "Kontroller SSH-porten og at SSH-serveren kjører.",
+      "checkTheUserName": "Kontroller brukernavnet, og at nøkkelen ligger i authorized_keys på serveren.",
+      "checkYourNetworkConnection": "Kontroller nettverkstilkoblingen, VPN-en og brannmuren.",
+      "checkYourNetworkThen": "Kontroller nettverket, og koble til på nytt.",
+      "chooseASignIn": "Velg en påloggingsmetode som serveren støtter.",
+      "chooseAnotherLocalPort": "Velg en annen lokal port, eller la en ledig port bli valgt automatisk.",
+      "nothingIsAcceptingSsh": "Ingenting tar imot SSH-tilkoblinger på port %@.",
+      "onlyTrustTheNew": "Stol bare på den nye nøkkelen hvis administratoren av serveren bekrefter at den er byttet ut.",
+      "sshConnectionCancelled": "SSH-tilkoblingen ble avbrutt",
+      "sshConnectionLost": "SSH-tilkoblingen ble brutt",
+      "sshConnectionToRefused": "SSH-tilkoblingen til %@ ble avvist",
+      "sshConnectionToTimed": "Tidsavbrudd for SSH-tilkoblingen til %@",
+      "sshHandshakeFailed": "SSH-håndtrykket mislyktes",
+      "sshHostKeyHas": "SSH-vertsnøkkelen er endret",
+      "sshHostKeyNot": "SSH-vertsnøkkelen er ikke klarert",
+      "sshServerDoesntAccept": "SSH-serveren godtar ikke denne påloggingsmetoden",
+      "sshSignInAs": "SSH-pålogging som %@ mislyktes",
+      "sshTunnelFailed": "SSH-tunnelen mislyktes",
+      "theConnectionWasStopped": "Tilkoblingen ble stoppet fordi nøkkelen til serveren ikke var klarert.",
+      "theKeyFileCouldnt": "Nøkkelfilen kunne ikke åpnes, eller passordfrasen er feil.",
+      "theNameCouldntBe": "Navnet kunne ikke slås opp til en adresse.",
+      "theServerAccepts": "Serveren godtar: %@.",
+      "theServerDidntRespond": "Serveren svarte ikke i tide.",
+      "theServerIdentifiedItself": "Serveren identifiserte seg med en annen nøkkel enn før. Noen kan avskjære tilkoblingen.",
+      "theServerIsntAn": "Serveren er ikke en SSH-server, eller den har ingen krypteringsinnstillinger til felles med denne appen.",
+      "theServerRejectedThe": "Serveren avviste passordet eller nøkkelen.",
+      "theTunnelToThe": "Tunnelen til SSH-serveren sluttet å fungere.",
+      "theTunnelWasClosed": "Tunnelen ble lukket før den var klar.",
+      "thereIsNoNetwork": "Det finnes ingen nettverksrute til verten."
+    }
+  }
+}

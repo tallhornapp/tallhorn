@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "在此工作階段中允許",
+      "allowOnce": "允許一次",
+      "allowThisClientFor": "允許此用戶端 1 分鐘",
+      "allowThisClientForMinutes": "允許此用戶端 %lld 分鐘",
+      "approvalRequest": "核准請求",
+      "deniesAutomaticallyIn": "將在 %@ 後自動拒絕",
+      "deny": "拒絕",
+      "estimatedEffect": "預估影響",
+      "letsTheClientRun": "讓用戶端執行此操作一次。",
+      "letsTheClientRunSimilar": "讓用戶端執行類似操作，不再詢問。",
+      "location": "位置",
+      "moreWaiting": "還有 %lld 個請求正在等待",
+      "operation": "操作",
+      "refusesTheRequest": "拒絕此請求。",
+      "requestedBy": "請求者：%@",
+      "target": "目標",
+      "theClientReportedThis": "此名稱由用戶端自行回報，無法驗證。",
+      "unverified": "未驗證"
+    },
+    "codeField": {
+      "suggestions": "建議"
+    },
+    "codeText": {
+      "code": "程式碼",
+      "largeDocument": "大型文件",
+      "showAll": "全部顯示（%@）",
+      "thisDocumentIsIts": "此文件大小為 %@。已將其摺疊以維持流暢的回應速度。"
+    },
+    "dataGrid": {
+      "hideColumn": "隱藏欄",
+      "missing": "缺少",
+      "pinColumn": "釘選欄",
+      "pinnedColumns": "已釘選的欄",
+      "results": "結果",
+      "showAllColumns": "顯示所有欄",
+      "showContents": "顯示內容",
+      "unpinColumn": "取消釘選欄"
+    },
+    "environmentBadge": {
+      "development": "開發環境",
+      "environment": "環境：%@",
+      "production": "正式環境",
+      "staging": "預備環境"
+    },
+    "notificationChannel": {
+      "allowOnce": "允許一次",
+      "deny": "拒絕"
+    },
+    "outlineTree": {
+      "documentTree": "文件樹狀結構",
+      "key": "鍵",
+      "showMore": "再顯示 %lld 項",
+      "showingOf": "正在顯示 %@／%@",
+      "type": "類型",
+      "value": "值"
+    },
+    "problem": {
+      "somethingWentWrong": "發生問題",
+      "theOperationCouldntBe": "無法完成此操作。"
+    },
+    "sshError": {
+      "anUnexpectedSshError": "發生非預期的 SSH 錯誤。",
+      "anotherAppMayBe": "可能有其他 App 正在使用它。",
+      "cantFindSshHost": "找不到 SSH 主機 %@",
+      "cantOpenLocalPort": "無法為 SSH 通道打開本機埠 %@",
+      "cantReachSshHost": "無法連上 SSH 主機 %@",
+      "cantReadTheSsh": "無法讀取 SSH 私密金鑰",
+      "checkThatThePort": "請確認此埠屬於 SSH 伺服器。",
+      "checkTheHostAnd": "請檢查主機和埠，以及是否有防火牆或 IP 允許清單封鎖了您。",
+      "checkTheHostName": "請檢查主機名稱、您的網路，以及所需的 VPN。",
+      "checkTheKeyFile": "請檢查金鑰檔案及其密語。",
+      "checkTheSshPort": "請檢查 SSH 埠，並確認 SSH 伺服器正在執行。",
+      "checkTheUserName": "請檢查使用者名稱，並確認金鑰位於伺服器的 authorized_keys 中。",
+      "checkYourNetworkConnection": "請檢查您的網路連線、VPN 和防火牆。",
+      "checkYourNetworkThen": "請檢查您的網路，然後重新連線。",
+      "chooseASignIn": "請選擇伺服器支援的登入方式。",
+      "chooseAnotherLocalPort": "請選擇其他本機埠，或讓系統自動挑選一個可用的埠。",
+      "nothingIsAcceptingSsh": "埠 %@ 上沒有任何服務接受 SSH 連線。",
+      "onlyTrustTheNew": "只有在伺服器管理者確認金鑰已更換時，才信任新的金鑰。",
+      "sshConnectionCancelled": "已取消 SSH 連線",
+      "sshConnectionLost": "SSH 連線中斷",
+      "sshConnectionToRefused": "與 %@ 的 SSH 連線遭到拒絕",
+      "sshConnectionToTimed": "與 %@ 的 SSH 連線逾時",
+      "sshHandshakeFailed": "SSH 交握失敗",
+      "sshHostKeyHas": "SSH 主機金鑰已變更",
+      "sshHostKeyNot": "SSH 主機金鑰不受信任",
+      "sshServerDoesntAccept": "SSH 伺服器不接受此登入方式",
+      "sshSignInAs": "以 %@ 登入 SSH 失敗",
+      "sshTunnelFailed": "SSH 通道失敗",
+      "theConnectionWasStopped": "由於伺服器的金鑰不受信任，連線已停止。",
+      "theKeyFileCouldnt": "無法打開金鑰檔案，或密語錯誤。",
+      "theNameCouldntBe": "無法將名稱解析為位址。",
+      "theServerAccepts": "伺服器接受：%@。",
+      "theServerDidntRespond": "伺服器未及時回應。",
+      "theServerIdentifiedItself": "伺服器使用了與先前不同的金鑰來識別自己。可能有人正在攔截此連線。",
+      "theServerIsntAn": "此伺服器不是 SSH 伺服器，或沒有與此 App 共通的加密設定。",
+      "theServerRejectedThe": "伺服器拒絕了密碼或金鑰。",
+      "theTunnelToThe": "通往 SSH 伺服器的通道已停止運作。",
+      "theTunnelWasClosed": "通道在就緒前就已關閉。",
+      "thereIsNoNetwork": "沒有通往此主機的網路路由。"
+    }
+  }
+}

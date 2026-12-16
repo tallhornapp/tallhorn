@@ -1,0 +1,59 @@
+# Builds the download for a version tag, signs it, has Apple notarize it, and leaves a draft release. It never publishes.
+# Its secrets are in the environment "release", which waits for the maintainer's approval on every run. Pull requests and
+# forks never reach them. How to set it up: docs/release/ci.md
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+
+jobs:
+  draft:
+    runs-on: xcode-27
+    environment: release
+    timeout-minutes: 180
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check the tag, the commit and the release notes
+        run: app/scripts/github-draft.sh check
+
+      # Other people's code, so it runs before any secret is on this Mac, and all of it is pinned: --ci takes nothing
+      # from Homebrew. No cache either: what people download is built from the checksum-pinned sources every time.
+      - name: Tools, C libraries and the Xcode project
+        run: app/scripts/bootstrap.sh --ci
+
+      - name: Put the signing certificate in place
+        run: app/scripts/ci-signing.sh import
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          DEVELOPER_ID_P12_BASE64: ${{ secrets.DEVELOPER_ID_P12_BASE64 }}
+          DEVELOPER_ID_P12_PASSWORD: ${{ secrets.DEVELOPER_ID_P12_PASSWORD }}
+          DEVELOPER_ID_PROFILE_BASE64: ${{ secrets.DEVELOPER_ID_PROFILE_BASE64 }}
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+
+      - name: Build, sign and notarize
+        run: make dmg
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+
+      - name: Make the draft release
+        run: app/scripts/github-draft.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Remove the certificate and the keys
+        if: always()
+        run: app/scripts/ci-signing.sh remove

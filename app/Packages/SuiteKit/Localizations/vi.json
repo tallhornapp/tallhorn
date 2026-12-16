@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Cho phép trong phiên này",
+      "allowOnce": "Cho phép một lần",
+      "allowThisClientFor": "Cho phép ứng dụng khách này trong 1 phút",
+      "allowThisClientForMinutes": "Cho phép ứng dụng khách này trong %lld phút",
+      "approvalRequest": "Yêu cầu phê duyệt",
+      "deniesAutomaticallyIn": "Tự động từ chối sau %@",
+      "deny": "Từ chối",
+      "estimatedEffect": "Ảnh hưởng ước tính",
+      "letsTheClientRun": "Cho phép ứng dụng khách chạy thao tác này một lần.",
+      "letsTheClientRunSimilar": "Cho phép ứng dụng khách chạy các thao tác tương tự mà không hỏi lại.",
+      "location": "Vị trí",
+      "moreWaiting": "Còn %lld yêu cầu khác đang chờ",
+      "operation": "Thao tác",
+      "refusesTheRequest": "Từ chối yêu cầu.",
+      "requestedBy": "Được yêu cầu bởi %@",
+      "target": "Đối tượng",
+      "theClientReportedThis": "Ứng dụng khách tự báo cáo tên này. Không thể xác minh tên này.",
+      "unverified": "Chưa xác minh"
+    },
+    "codeField": {
+      "suggestions": "Gợi ý"
+    },
+    "codeText": {
+      "code": "Mã",
+      "largeDocument": "Document lớn",
+      "showAll": "Hiển thị tất cả (%@)",
+      "thisDocumentIsIts": "Document này có kích thước %@. Nội dung được thu gọn để ứng dụng luôn phản hồi nhanh."
+    },
+    "dataGrid": {
+      "hideColumn": "Ẩn cột",
+      "missing": "thiếu",
+      "pinColumn": "Ghim cột",
+      "pinnedColumns": "Cột đã ghim",
+      "results": "Kết quả",
+      "showAllColumns": "Hiển thị tất cả cột",
+      "showContents": "Hiển thị nội dung",
+      "unpinColumn": "Bỏ ghim cột"
+    },
+    "environmentBadge": {
+      "development": "Development",
+      "environment": "Môi trường: %@",
+      "production": "Production",
+      "staging": "Staging"
+    },
+    "notificationChannel": {
+      "allowOnce": "Cho phép một lần",
+      "deny": "Từ chối"
+    },
+    "outlineTree": {
+      "documentTree": "Cây document",
+      "key": "Khóa",
+      "showMore": "Hiển thị thêm %lld",
+      "showingOf": "Đang hiển thị %@ trên %@",
+      "type": "Kiểu",
+      "value": "Giá trị"
+    },
+    "problem": {
+      "somethingWentWrong": "Đã xảy ra lỗi",
+      "theOperationCouldntBe": "Không thể hoàn tất thao tác."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "Đã xảy ra lỗi SSH không mong đợi.",
+      "anotherAppMayBe": "Có thể một ứng dụng khác đang dùng cổng này.",
+      "cantFindSshHost": "Không tìm thấy máy chủ SSH %@",
+      "cantOpenLocalPort": "Không thể mở cổng cục bộ %@ cho đường hầm SSH",
+      "cantReachSshHost": "Không thể kết nối tới máy chủ SSH %@",
+      "cantReadTheSsh": "Không thể đọc khóa riêng SSH",
+      "checkThatThePort": "Hãy kiểm tra cổng có thuộc về một máy chủ SSH không.",
+      "checkTheHostAnd": "Hãy kiểm tra máy chủ và cổng, và liệu tường lửa hoặc danh sách IP được phép có đang chặn bạn không.",
+      "checkTheHostName": "Hãy kiểm tra tên máy chủ, mạng của bạn và VPN cần thiết (nếu có).",
+      "checkTheKeyFile": "Hãy kiểm tra tệp khóa và cụm mật khẩu của nó.",
+      "checkTheSshPort": "Hãy kiểm tra cổng SSH và máy chủ SSH có đang chạy không.",
+      "checkTheUserName": "Hãy kiểm tra tên người dùng, và khóa có nằm trong authorized_keys của máy chủ không.",
+      "checkYourNetworkConnection": "Hãy kiểm tra kết nối mạng, VPN và tường lửa.",
+      "checkYourNetworkThen": "Hãy kiểm tra mạng, sau đó kết nối lại.",
+      "chooseASignIn": "Hãy chọn phương thức đăng nhập mà máy chủ hỗ trợ.",
+      "chooseAnotherLocalPort": "Hãy chọn cổng cục bộ khác, hoặc để hệ thống tự động chọn một cổng còn trống.",
+      "nothingIsAcceptingSsh": "Không có dịch vụ nào nhận kết nối SSH trên cổng %@.",
+      "onlyTrustTheNew": "Chỉ tin cậy khóa mới nếu quản trị viên máy chủ xác nhận khóa đã được thay.",
+      "sshConnectionCancelled": "Đã hủy kết nối SSH",
+      "sshConnectionLost": "Mất kết nối SSH",
+      "sshConnectionToRefused": "Kết nối SSH tới %@ bị từ chối",
+      "sshConnectionToTimed": "Kết nối SSH tới %@ hết thời gian chờ",
+      "sshHandshakeFailed": "Bắt tay SSH không thành công",
+      "sshHostKeyHas": "Khóa máy chủ SSH đã thay đổi",
+      "sshHostKeyNot": "Khóa máy chủ SSH không được tin cậy",
+      "sshServerDoesntAccept": "Máy chủ SSH không chấp nhận phương thức đăng nhập này",
+      "sshSignInAs": "Đăng nhập SSH dưới tên %@ không thành công",
+      "sshTunnelFailed": "Đường hầm SSH bị lỗi",
+      "theConnectionWasStopped": "Kết nối đã bị dừng vì khóa của máy chủ không được tin cậy.",
+      "theKeyFileCouldnt": "Không thể mở tệp khóa, hoặc cụm mật khẩu không đúng.",
+      "theNameCouldntBe": "Không thể phân giải tên thành địa chỉ.",
+      "theServerAccepts": "Máy chủ chấp nhận: %@.",
+      "theServerDidntRespond": "Máy chủ không phản hồi kịp thời.",
+      "theServerIdentifiedItself": "Máy chủ tự nhận dạng bằng một khóa khác với trước đây. Có thể ai đó đang chặn bắt kết nối.",
+      "theServerIsntAn": "Máy chủ không phải là máy chủ SSH, hoặc không có thiết lập mã hóa nào chung với ứng dụng này.",
+      "theServerRejectedThe": "Máy chủ đã từ chối mật khẩu hoặc khóa.",
+      "theTunnelToThe": "Đường hầm tới máy chủ SSH đã ngừng hoạt động.",
+      "theTunnelWasClosed": "Đường hầm đã bị đóng trước khi sẵn sàng.",
+      "thereIsNoNetwork": "Không có tuyến mạng tới máy chủ."
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Autoriser pour cette session",
+      "allowOnce": "Autoriser une fois",
+      "allowThisClientFor": "Autoriser ce client pendant 1 minute",
+      "allowThisClientForMinutes": "Autoriser ce client pendant %lld minutes",
+      "approvalRequest": "Demande d’approbation",
+      "deniesAutomaticallyIn": "Refus automatique dans %@",
+      "deny": "Refuser",
+      "estimatedEffect": "Effet estimé",
+      "letsTheClientRun": "Permet au client d’exécuter cette opération une seule fois.",
+      "letsTheClientRunSimilar": "Permet au client d’exécuter des opérations semblables sans redemander.",
+      "location": "Emplacement",
+      "moreWaiting": "^[%lld autre demande](inflect: true) en attente",
+      "operation": "Opération",
+      "refusesTheRequest": "Refuse la demande.",
+      "requestedBy": "Demandé par %@",
+      "target": "Cible",
+      "theClientReportedThis": "Le client a lui-même indiqué ce nom. Il ne peut pas être vérifié.",
+      "unverified": "Non vérifié"
+    },
+    "codeField": {
+      "suggestions": "Suggestions"
+    },
+    "codeText": {
+      "code": "Code",
+      "largeDocument": "Document volumineux",
+      "showAll": "Tout afficher (%@)",
+      "thisDocumentIsIts": "Ce document fait %@. Il est replié pour que tout reste réactif."
+    },
+    "dataGrid": {
+      "hideColumn": "Masquer la colonne",
+      "missing": "absent",
+      "pinColumn": "Épingler la colonne",
+      "pinnedColumns": "Colonnes épinglées",
+      "results": "Résultats",
+      "showAllColumns": "Afficher toutes les colonnes",
+      "showContents": "Afficher le contenu",
+      "unpinColumn": "Détacher la colonne"
+    },
+    "environmentBadge": {
+      "development": "Développement",
+      "environment": "Environnement : %@",
+      "production": "Production",
+      "staging": "Préproduction"
+    },
+    "notificationChannel": {
+      "allowOnce": "Autoriser une fois",
+      "deny": "Refuser"
+    },
+    "outlineTree": {
+      "documentTree": "Arborescence du document",
+      "key": "Clé",
+      "showMore": "Afficher %lld de plus",
+      "showingOf": "%@ sur %@ affichés",
+      "type": "Type",
+      "value": "Valeur"
+    },
+    "problem": {
+      "somethingWentWrong": "Une erreur s’est produite",
+      "theOperationCouldntBe": "L’opération n’a pas pu être effectuée."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "Une erreur SSH inattendue s’est produite.",
+      "anotherAppMayBe": "Une autre app l’utilise peut-être.",
+      "cantFindSshHost": "Impossible de trouver l’hôte SSH %@",
+      "cantOpenLocalPort": "Impossible d’ouvrir le port local %@ pour le tunnel SSH",
+      "cantReachSshHost": "Impossible de joindre l’hôte SSH %@",
+      "cantReadTheSsh": "Impossible de lire la clé privée SSH",
+      "checkThatThePort": "Vérifiez que le port appartient à un serveur SSH.",
+      "checkTheHostAnd": "Vérifiez l’hôte et le port, et si un coupe-feu ou une liste d’adresses IP autorisées vous bloque.",
+      "checkTheHostName": "Vérifiez le nom d’hôte, votre réseau et tout RPV nécessaire.",
+      "checkTheKeyFile": "Vérifiez le fichier de clé et sa phrase de passe.",
+      "checkTheSshPort": "Vérifiez le port SSH et que le serveur SSH est en marche.",
+      "checkTheUserName": "Vérifiez le nom d’utilisateur, et que la clé figure dans le fichier authorized_keys du serveur.",
+      "checkYourNetworkConnection": "Vérifiez votre connexion réseau, votre RPV et votre coupe-feu.",
+      "checkYourNetworkThen": "Vérifiez votre réseau, puis reconnectez-vous.",
+      "chooseASignIn": "Choisissez une méthode de connexion que le serveur prend en charge.",
+      "chooseAnotherLocalPort": "Choisissez un autre port local ou laissez choisir automatiquement un port libre.",
+      "nothingIsAcceptingSsh": "Aucun service n’accepte de connexions SSH sur le port %@.",
+      "onlyTrustTheNew": "Ne faites confiance à la nouvelle clé que si l’administrateur du serveur confirme qu’elle a été remplacée.",
+      "sshConnectionCancelled": "Connexion SSH annulée",
+      "sshConnectionLost": "Connexion SSH perdue",
+      "sshConnectionToRefused": "Connexion SSH à %@ refusée",
+      "sshConnectionToTimed": "Délai expiré pour la connexion SSH à %@",
+      "sshHandshakeFailed": "Échec de l’établissement de la liaison SSH",
+      "sshHostKeyHas": "La clé d’hôte SSH a changé",
+      "sshHostKeyNot": "Clé d’hôte SSH non approuvée",
+      "sshServerDoesntAccept": "Le serveur SSH n’accepte pas cette méthode de connexion",
+      "sshSignInAs": "Échec de la connexion SSH en tant que %@",
+      "sshTunnelFailed": "Échec du tunnel SSH",
+      "theConnectionWasStopped": "La connexion a été arrêtée, car la clé du serveur n’était pas approuvée.",
+      "theKeyFileCouldnt": "Impossible d’ouvrir le fichier de clé, ou la phrase de passe est erronée.",
+      "theNameCouldntBe": "Le nom n’a pas pu être résolu en adresse.",
+      "theServerAccepts": "Le serveur accepte : %@.",
+      "theServerDidntRespond": "Le serveur n’a pas répondu à temps.",
+      "theServerIdentifiedItself": "Le serveur s’est identifié avec une clé différente de la précédente. Quelqu’un pourrait intercepter la connexion.",
+      "theServerIsntAn": "Le serveur n’est pas un serveur SSH, ou il n’a aucun réglage de chiffrement en commun avec cette app.",
+      "theServerRejectedThe": "Le serveur a refusé le mot de passe ou la clé.",
+      "theTunnelToThe": "Le tunnel vers le serveur SSH a cessé de fonctionner.",
+      "theTunnelWasClosed": "Le tunnel a été fermé avant d’être prêt.",
+      "thereIsNoNetwork": "Il n’existe aucune route réseau vers l’hôte."
+    }
+  }
+}

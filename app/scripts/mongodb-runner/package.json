@@ -1,0 +1,9 @@
+{
+  "name": "bison-mongodb-runner",
+  "private": true,
+  "description": "The pinned mongodb-runner that starts test and QA servers. Run it through scripts/mongodb-runner.sh, which installs exactly package-lock.json with npm ci.",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@mongodb-js/mongodb-runner": "8.0.1"
+  }
+}

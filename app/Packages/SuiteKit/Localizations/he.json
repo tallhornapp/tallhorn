@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "התרה לסשן זה",
+      "allowOnce": "התרה פעם אחת",
+      "allowThisClientFor": "התרה ללקוח זה לדקה אחת",
+      "allowThisClientForMinutes": "התרה ללקוח זה ל־%lld דקות",
+      "approvalRequest": "בקשת אישור",
+      "deniesAutomaticallyIn": "תידחה אוטומטית בעוד %@",
+      "deny": "דחייה",
+      "estimatedEffect": "השפעה משוערת",
+      "letsTheClientRun": "הלקוח יוכל להריץ פעולה זו פעם אחת.",
+      "letsTheClientRunSimilar": "הלקוח יוכל להריץ פעולות דומות בלי לבקש שוב.",
+      "location": "מיקום",
+      "moreWaiting": "בקשות נוספות בהמתנה: %lld",
+      "operation": "פעולה",
+      "refusesTheRequest": "הבקשה תידחה.",
+      "requestedBy": "התבקש על ידי %@",
+      "target": "יעד",
+      "theClientReportedThis": "הלקוח דיווח על שם זה בעצמו. לא ניתן לאמת אותו.",
+      "unverified": "לא מאומת"
+    },
+    "codeField": {
+      "suggestions": "הצעות"
+    },
+    "codeText": {
+      "code": "קוד",
+      "largeDocument": "מסמך גדול",
+      "showAll": "הצגת הכול (%@)",
+      "thisDocumentIsIts": "גודל מסמך זה הוא %@. הוא מקופל כדי לשמור על תגובתיות."
+    },
+    "dataGrid": {
+      "hideColumn": "הסתרת עמודה",
+      "missing": "חסר",
+      "pinColumn": "הצמדת עמודה",
+      "pinnedColumns": "עמודות מוצמדות",
+      "results": "תוצאות",
+      "showAllColumns": "הצגת כל העמודות",
+      "showContents": "הצגת התוכן",
+      "unpinColumn": "ביטול הצמדת עמודה"
+    },
+    "environmentBadge": {
+      "development": "פיתוח",
+      "environment": "סביבה: %@",
+      "production": "ייצור",
+      "staging": "טרום־ייצור"
+    },
+    "notificationChannel": {
+      "allowOnce": "התרה פעם אחת",
+      "deny": "דחייה"
+    },
+    "outlineTree": {
+      "documentTree": "עץ המסמך",
+      "key": "מפתח",
+      "showMore": "הצגת %lld נוספים",
+      "showingOf": "מוצגים %@ מתוך %@",
+      "type": "סוג",
+      "value": "ערך"
+    },
+    "problem": {
+      "somethingWentWrong": "משהו השתבש",
+      "theOperationCouldntBe": "לא ניתן היה להשלים את הפעולה."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "אירעה שגיאת SSH בלתי צפויה.",
+      "anotherAppMayBe": "ייתכן שיישום אחר משתמש בה.",
+      "cantFindSshHost": "לא ניתן למצוא את מארח ה־SSH %@",
+      "cantOpenLocalPort": "לא ניתן לפתוח את היציאה המקומית %@ עבור מנהרת ה־SSH",
+      "cantReachSshHost": "אין גישה למארח ה־SSH %@",
+      "cantReadTheSsh": "לא ניתן לקרוא את המפתח הפרטי של SSH",
+      "checkThatThePort": "יש לוודא שהיציאה שייכת לשרת SSH.",
+      "checkTheHostAnd": "יש לבדוק את המארח והיציאה, ואם חומת אש או רשימת IP מורשים חוסמות אותך.",
+      "checkTheHostName": "יש לבדוק את שם המארח, את הרשת ואת ה־VPN הנדרש, אם יש.",
+      "checkTheKeyFile": "יש לבדוק את קובץ המפתח ואת משפט הסיסמה שלו.",
+      "checkTheSshPort": "יש לבדוק את יציאת ה־SSH ולוודא ששרת ה־SSH פועל.",
+      "checkTheUserName": "יש לבדוק את שם המשתמש ולוודא שהמפתח נמצא ב־authorized_keys של השרת.",
+      "checkYourNetworkConnection": "יש לבדוק את חיבור הרשת, את ה־VPN ואת חומת האש.",
+      "checkYourNetworkThen": "יש לבדוק את הרשת ולהתחבר מחדש.",
+      "chooseASignIn": "יש לבחור שיטת התחברות שהשרת תומך בה.",
+      "chooseAnotherLocalPort": "יש לבחור יציאה מקומית אחרת, או לאפשר בחירה אוטומטית של יציאה פנויה.",
+      "nothingIsAcceptingSsh": "אף שירות אינו מקבל חיבורי SSH ביציאה %@.",
+      "onlyTrustTheNew": "יש לתת אמון במפתח החדש רק אם מנהל השרת מאשר שהוא הוחלף.",
+      "sshConnectionCancelled": "חיבור ה־SSH בוטל",
+      "sshConnectionLost": "חיבור ה־SSH אבד",
+      "sshConnectionToRefused": "חיבור ה־SSH אל %@ נדחה",
+      "sshConnectionToTimed": "תם הזמן הקצוב לחיבור ה־SSH אל %@",
+      "sshHandshakeFailed": "לחיצת היד של SSH נכשלה",
+      "sshHostKeyHas": "מפתח המארח של SSH השתנה",
+      "sshHostKeyNot": "אין אמון במפתח המארח של SSH",
+      "sshServerDoesntAccept": "שרת ה־SSH אינו מקבל שיטת התחברות זו",
+      "sshSignInAs": "ההתחברות ל־SSH בתור %@ נכשלה",
+      "sshTunnelFailed": "מנהרת ה־SSH נכשלה",
+      "theConnectionWasStopped": "החיבור הופסק כי לא ניתן אמון במפתח של השרת.",
+      "theKeyFileCouldnt": "לא ניתן היה לפתוח את קובץ המפתח, או שמשפט הסיסמה שגוי.",
+      "theNameCouldntBe": "לא ניתן היה לתרגם את השם לכתובת.",
+      "theServerAccepts": "השרת מקבל: %@.",
+      "theServerDidntRespond": "השרת לא הגיב בזמן.",
+      "theServerIdentifiedItself": "השרת הזדהה עם מפתח שונה מבעבר. ייתכן שמישהו מיירט את החיבור.",
+      "theServerIsntAn": "השרת אינו שרת SSH, או שאין לו הגדרות הצפנה משותפות עם היישום הזה.",
+      "theServerRejectedThe": "השרת דחה את הסיסמה או את המפתח.",
+      "theTunnelToThe": "המנהרה לשרת ה־SSH הפסיקה לפעול.",
+      "theTunnelWasClosed": "המנהרה נסגרה לפני שהייתה מוכנה.",
+      "thereIsNoNetwork": "אין נתיב רשת אל המארח."
+    }
+  }
+}

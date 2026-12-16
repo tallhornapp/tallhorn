@@ -1,0 +1,2 @@
+libmongoc/libbson 2.5.5  https://github.com/mongodb/mongo-c-driver/releases/download/2.5.5/mongo-c-driver-2.5.5.tar.gz
+zstd              1.5.7  https://github.com/facebook/zstd/releases/download/v1.5.7/zstd-1.5.7.tar.gz

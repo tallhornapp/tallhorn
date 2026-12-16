@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Permitir nesta sessão",
+      "allowOnce": "Permitir uma vez",
+      "allowThisClientFor": "Permitir este cliente durante 1 minuto",
+      "allowThisClientForMinutes": "Permitir este cliente durante %lld minutos",
+      "approvalRequest": "Pedido de aprovação",
+      "deniesAutomaticallyIn": "Recusa automaticamente dentro de %@",
+      "deny": "Recusar",
+      "estimatedEffect": "Efeito estimado",
+      "letsTheClientRun": "Permite que o cliente execute esta operação uma vez.",
+      "letsTheClientRunSimilar": "Permite que o cliente execute operações semelhantes sem voltar a perguntar.",
+      "location": "Localização",
+      "moreWaiting": "Mais ^[%lld pedido](inflect: true) em espera",
+      "operation": "Operação",
+      "refusesTheRequest": "Recusa o pedido.",
+      "requestedBy": "Pedido por %@",
+      "target": "Destino",
+      "theClientReportedThis": "Foi o próprio cliente que indicou este nome. Não é possível verificá-lo.",
+      "unverified": "Não verificado"
+    },
+    "codeField": {
+      "suggestions": "Sugestões"
+    },
+    "codeText": {
+      "code": "Código",
+      "largeDocument": "Documento grande",
+      "showAll": "Mostrar tudo (%@)",
+      "thisDocumentIsIts": "Este documento tem %@. Está recolhido para manter a aplicação fluida."
+    },
+    "dataGrid": {
+      "hideColumn": "Ocultar coluna",
+      "missing": "em falta",
+      "pinColumn": "Afixar coluna",
+      "pinnedColumns": "Colunas afixadas",
+      "results": "Resultados",
+      "showAllColumns": "Mostrar todas as colunas",
+      "showContents": "Mostrar conteúdo",
+      "unpinColumn": "Desafixar coluna"
+    },
+    "environmentBadge": {
+      "development": "Desenvolvimento",
+      "environment": "Ambiente: %@",
+      "production": "Produção",
+      "staging": "Pré-produção"
+    },
+    "notificationChannel": {
+      "allowOnce": "Permitir uma vez",
+      "deny": "Recusar"
+    },
+    "outlineTree": {
+      "documentTree": "Árvore do documento",
+      "key": "Chave",
+      "showMore": "Mostrar mais %lld",
+      "showingOf": "A mostrar %@ de %@",
+      "type": "Tipo",
+      "value": "Valor"
+    },
+    "problem": {
+      "somethingWentWrong": "Ocorreu um erro",
+      "theOperationCouldntBe": "Não foi possível concluir a operação."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "Ocorreu um erro SSH inesperado.",
+      "anotherAppMayBe": "Outra aplicação pode estar a utilizá-la.",
+      "cantFindSshHost": "Não é possível encontrar o anfitrião SSH %@",
+      "cantOpenLocalPort": "Não é possível abrir a porta local %@ para o túnel SSH",
+      "cantReachSshHost": "Não é possível contactar o anfitrião SSH %@",
+      "cantReadTheSsh": "Não é possível ler a chave privada SSH",
+      "checkThatThePort": "Verifique se a porta pertence a um servidor SSH.",
+      "checkTheHostAnd": "Verifique o anfitrião e a porta, e se uma firewall ou lista de IP permitidos o bloqueia.",
+      "checkTheHostName": "Verifique o nome do anfitrião, a rede e qualquer VPN de que precise.",
+      "checkTheKeyFile": "Verifique o ficheiro da chave e a respetiva frase-passe.",
+      "checkTheSshPort": "Verifique a porta SSH e se o servidor SSH está em execução.",
+      "checkTheUserName": "Verifique o nome de utilizador e se a chave está no ficheiro authorized_keys do servidor.",
+      "checkYourNetworkConnection": "Verifique a ligação de rede, a VPN e a firewall.",
+      "checkYourNetworkThen": "Verifique a rede e volte a ligar.",
+      "chooseASignIn": "Escolha um método de início de sessão suportado pelo servidor.",
+      "chooseAnotherLocalPort": "Escolha outra porta local ou deixe que seja escolhida automaticamente uma porta livre.",
+      "nothingIsAcceptingSsh": "Nada está a aceitar ligações SSH na porta %@.",
+      "onlyTrustTheNew": "Confie na nova chave apenas se o administrador do servidor confirmar que foi substituída.",
+      "sshConnectionCancelled": "Ligação SSH cancelada",
+      "sshConnectionLost": "Ligação SSH perdida",
+      "sshConnectionToRefused": "Ligação SSH a %@ recusada",
+      "sshConnectionToTimed": "A ligação SSH a %@ excedeu o tempo limite",
+      "sshHandshakeFailed": "Falha no handshake SSH",
+      "sshHostKeyHas": "A chave do anfitrião SSH foi alterada",
+      "sshHostKeyNot": "Chave do anfitrião SSH não fidedigna",
+      "sshServerDoesntAccept": "O servidor SSH não aceita este método de início de sessão",
+      "sshSignInAs": "Falha ao iniciar sessão SSH como %@",
+      "sshTunnelFailed": "Falha no túnel SSH",
+      "theConnectionWasStopped": "A ligação foi interrompida porque a chave do servidor não é fidedigna.",
+      "theKeyFileCouldnt": "Não foi possível abrir o ficheiro da chave, ou a frase-passe está errada.",
+      "theNameCouldntBe": "Não foi possível converter o nome num endereço.",
+      "theServerAccepts": "O servidor aceita: %@.",
+      "theServerDidntRespond": "O servidor não respondeu a tempo.",
+      "theServerIdentifiedItself": "O servidor identificou-se com uma chave diferente da anterior. Alguém pode estar a intercetar a ligação.",
+      "theServerIsntAn": "O servidor não é um servidor SSH, ou não tem nenhuma definição de encriptação em comum com esta app.",
+      "theServerRejectedThe": "O servidor rejeitou a palavra-passe ou a chave.",
+      "theTunnelToThe": "O túnel para o servidor SSH deixou de funcionar.",
+      "theTunnelWasClosed": "O túnel foi fechado antes de estar pronto.",
+      "thereIsNoNetwork": "Não existe nenhuma rota de rede para o anfitrião."
+    }
+  }
+}

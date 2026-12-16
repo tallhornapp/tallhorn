@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- The Developer ID build people download (`make dmg`, scripts/release.sh dmg): the sandbox of
+	     Bison.entitlements plus a keychain access group. Keep in sync with EntitlementsTests. -->
+	<key>com.apple.security.app-sandbox</key>
+	<true/>
+	<key>com.apple.security.network.client</key>
+	<true/>
+	<key>com.apple.security.network.server</key>
+	<true/>
+	<key>com.apple.security.files.user-selected.read-write</key>
+	<true/>
+	<key>com.apple.security.files.bookmarks.app-scope</key>
+	<true/>
+	<!-- Passwords live in the data protection keychain, which needs an app identifier from a provisioning profile.
+	     This group makes Xcode embed a Developer ID profile, which brings one. Without the profile, macOS refuses to
+	     launch an app that claims the group, so builds from source use Bison.entitlements. -->
+	<key>keychain-access-groups</key>
+	<array>
+		<string>$(AppIdentifierPrefix)app.usebison</string>
+	</array>
+</dict>
+</plist>

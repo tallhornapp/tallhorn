@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Allow for This Session",
+      "allowOnce": "Allow Once",
+      "allowThisClientFor": "Allow This Client for 1 Minute",
+      "allowThisClientForMinutes": "Allow This Client for %lld Minutes",
+      "approvalRequest": "Approval Request",
+      "deniesAutomaticallyIn": "Denies automatically in %@",
+      "deny": "Deny",
+      "estimatedEffect": "Estimated Effect",
+      "letsTheClientRun": "Lets the client run this operation once.",
+      "letsTheClientRunSimilar": "Lets the client run similar operations without asking again.",
+      "location": "Location",
+      "moreWaiting": "^[%lld more request](inflect: true) waiting",
+      "operation": "Operation",
+      "refusesTheRequest": "Refuses the request.",
+      "requestedBy": "Requested by %@",
+      "target": "Target",
+      "theClientReportedThis": "The client reported this name itself. It can’t be verified.",
+      "unverified": "Unverified"
+    },
+    "codeField": {
+      "suggestions": "Suggestions"
+    },
+    "codeText": {
+      "code": "Code",
+      "largeDocument": "Large Document",
+      "showAll": "Show All (%@)",
+      "thisDocumentIsIts": "This document is %@. It's folded to keep things responsive."
+    },
+    "dataGrid": {
+      "hideColumn": "Hide Column",
+      "missing": "missing",
+      "pinColumn": "Pin Column",
+      "pinnedColumns": "Pinned Columns",
+      "results": "Results",
+      "showAllColumns": "Show All Columns",
+      "showContents": "Show Contents",
+      "unpinColumn": "Unpin Column"
+    },
+    "environmentBadge": {
+      "development": "Development",
+      "environment": "Environment: %@",
+      "production": "Production",
+      "staging": "Staging"
+    },
+    "notificationChannel": {
+      "allowOnce": "Allow Once",
+      "deny": "Deny"
+    },
+    "outlineTree": {
+      "documentTree": "Document Tree",
+      "key": "Key",
+      "showMore": "Show %lld More",
+      "showingOf": "Showing %@ of %@",
+      "type": "Type",
+      "value": "Value"
+    },
+    "problem": {
+      "somethingWentWrong": "Something went wrong",
+      "theOperationCouldntBe": "The operation couldn't be completed."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "An unexpected SSH error occurred.",
+      "anotherAppMayBe": "Another app may be using it.",
+      "cantFindSshHost": "Can't find SSH host %@",
+      "cantOpenLocalPort": "Can't open local port %@ for the SSH tunnel",
+      "cantReachSshHost": "Can't reach SSH host %@",
+      "cantReadTheSsh": "Can't read the SSH private key",
+      "checkThatThePort": "Check that the port belongs to an SSH server.",
+      "checkTheHostAnd": "Check the host and port, and whether a firewall or IP allow list blocks you.",
+      "checkTheHostName": "Check the host name, your network, and any VPN you need.",
+      "checkTheKeyFile": "Check the key file and its passphrase.",
+      "checkTheSshPort": "Check the SSH port and that the SSH server is running.",
+      "checkTheUserName": "Check the user name, and that the key is in the server's authorized_keys.",
+      "checkYourNetworkConnection": "Check your network connection, VPN, and firewall.",
+      "checkYourNetworkThen": "Check your network, then reconnect.",
+      "chooseASignIn": "Choose a sign-in method the server supports.",
+      "chooseAnotherLocalPort": "Choose another local port, or let a free one be picked automatically.",
+      "nothingIsAcceptingSsh": "Nothing is accepting SSH connections on port %@.",
+      "onlyTrustTheNew": "Only trust the new key if the server's administrator confirms it was replaced.",
+      "sshConnectionCancelled": "SSH connection cancelled",
+      "sshConnectionLost": "SSH connection lost",
+      "sshConnectionToRefused": "SSH connection to %@ refused",
+      "sshConnectionToTimed": "SSH connection to %@ timed out",
+      "sshHandshakeFailed": "SSH handshake failed",
+      "sshHostKeyHas": "SSH host key has changed",
+      "sshHostKeyNot": "SSH host key not trusted",
+      "sshServerDoesntAccept": "SSH server doesn't accept this sign-in method",
+      "sshSignInAs": "SSH sign-in as %@ failed",
+      "sshTunnelFailed": "SSH tunnel failed",
+      "theConnectionWasStopped": "The connection was stopped because the server's key wasn't trusted.",
+      "theKeyFileCouldnt": "The key file couldn't be opened, or the passphrase is wrong.",
+      "theNameCouldntBe": "The name couldn't be resolved to an address.",
+      "theServerAccepts": "The server accepts: %@.",
+      "theServerDidntRespond": "The server didn't respond in time.",
+      "theServerIdentifiedItself": "The server identified itself with a different key than before. Someone could be intercepting the connection.",
+      "theServerIsntAn": "The server isn't an SSH server, or it has no encryption settings in common with this app.",
+      "theServerRejectedThe": "The server rejected the password or key.",
+      "theTunnelToThe": "The tunnel to the SSH server stopped working.",
+      "theTunnelWasClosed": "The tunnel was closed before it was ready.",
+      "thereIsNoNetwork": "There is no network route to the host."
+    }
+  }
+}

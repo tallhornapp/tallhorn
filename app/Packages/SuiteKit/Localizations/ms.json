@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Benarkan untuk Sesi Ini",
+      "allowOnce": "Benarkan Sekali",
+      "allowThisClientFor": "Benarkan Klien Ini selama 1 Minit",
+      "allowThisClientForMinutes": "Benarkan Klien Ini selama %lld Minit",
+      "approvalRequest": "Permintaan Kelulusan",
+      "deniesAutomaticallyIn": "Ditolak secara automatik dalam %@",
+      "deny": "Tolak",
+      "estimatedEffect": "Kesan Anggaran",
+      "letsTheClientRun": "Membenarkan klien menjalankan operasi ini sekali.",
+      "letsTheClientRunSimilar": "Membenarkan klien menjalankan operasi serupa tanpa bertanya lagi.",
+      "location": "Lokasi",
+      "moreWaiting": "%lld lagi permintaan sedang menunggu",
+      "operation": "Operasi",
+      "refusesTheRequest": "Menolak permintaan ini.",
+      "requestedBy": "Diminta oleh %@",
+      "target": "Sasaran",
+      "theClientReportedThis": "Klien melaporkan nama ini sendiri. Ia tidak dapat disahkan.",
+      "unverified": "Tidak Disahkan"
+    },
+    "codeField": {
+      "suggestions": "Cadangan"
+    },
+    "codeText": {
+      "code": "Kod",
+      "largeDocument": "Dokumen Besar",
+      "showAll": "Tunjukkan Semua (%@)",
+      "thisDocumentIsIts": "Dokumen ini bersaiz %@. Ia dilipat supaya aplikasi kekal responsif."
+    },
+    "dataGrid": {
+      "hideColumn": "Sembunyikan Lajur",
+      "missing": "tiada",
+      "pinColumn": "Pin Lajur",
+      "pinnedColumns": "Lajur Dipin",
+      "results": "Hasil",
+      "showAllColumns": "Tunjukkan Semua Lajur",
+      "showContents": "Tunjukkan Kandungan",
+      "unpinColumn": "Nyahpin Lajur"
+    },
+    "environmentBadge": {
+      "development": "Pembangunan",
+      "environment": "Persekitaran: %@",
+      "production": "Pengeluaran",
+      "staging": "Pementasan"
+    },
+    "notificationChannel": {
+      "allowOnce": "Benarkan Sekali",
+      "deny": "Tolak"
+    },
+    "outlineTree": {
+      "documentTree": "Pepohon Dokumen",
+      "key": "Kunci",
+      "showMore": "Tunjukkan %lld Lagi",
+      "showingOf": "Menunjukkan %@ daripada %@",
+      "type": "Jenis",
+      "value": "Nilai"
+    },
+    "problem": {
+      "somethingWentWrong": "Berlaku masalah",
+      "theOperationCouldntBe": "Operasi tidak dapat diselesaikan."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "Ralat SSH yang tidak dijangka telah berlaku.",
+      "anotherAppMayBe": "App lain mungkin sedang menggunakannya.",
+      "cantFindSshHost": "Tidak dapat menemui hos SSH %@",
+      "cantOpenLocalPort": "Tidak dapat membuka port setempat %@ untuk terowong SSH",
+      "cantReachSshHost": "Tidak dapat mencapai hos SSH %@",
+      "cantReadTheSsh": "Tidak dapat membaca kunci peribadi SSH",
+      "checkThatThePort": "Pastikan port itu milik pelayan SSH.",
+      "checkTheHostAnd": "Semak hos dan port, dan sama ada tembok api atau senarai IP yang dibenarkan menyekat anda.",
+      "checkTheHostName": "Semak nama hos, rangkaian anda dan sebarang VPN yang anda perlukan.",
+      "checkTheKeyFile": "Semak fail kunci dan frasa laluannya.",
+      "checkTheSshPort": "Semak port SSH dan pastikan pelayan SSH sedang berjalan.",
+      "checkTheUserName": "Semak nama pengguna, dan pastikan kunci berada dalam authorized_keys pelayan.",
+      "checkYourNetworkConnection": "Semak sambungan rangkaian, VPN dan tembok api anda.",
+      "checkYourNetworkThen": "Semak rangkaian anda, kemudian sambung semula.",
+      "chooseASignIn": "Pilih kaedah daftar masuk yang disokong oleh pelayan.",
+      "chooseAnotherLocalPort": "Pilih port setempat lain, atau biarkan port yang tersedia dipilih secara automatik.",
+      "nothingIsAcceptingSsh": "Tiada apa-apa yang menerima sambungan SSH pada port %@.",
+      "onlyTrustTheNew": "Percayai kunci baharu hanya jika pentadbir pelayan mengesahkan ia telah diganti.",
+      "sshConnectionCancelled": "Sambungan SSH dibatalkan",
+      "sshConnectionLost": "Sambungan SSH terputus",
+      "sshConnectionToRefused": "Sambungan SSH ke %@ ditolak",
+      "sshConnectionToTimed": "Sambungan SSH ke %@ tamat masa",
+      "sshHandshakeFailed": "Jabat tangan SSH gagal",
+      "sshHostKeyHas": "Kunci hos SSH telah berubah",
+      "sshHostKeyNot": "Kunci hos SSH tidak dipercayai",
+      "sshServerDoesntAccept": "Pelayan SSH tidak menerima kaedah daftar masuk ini",
+      "sshSignInAs": "Daftar masuk SSH sebagai %@ gagal",
+      "sshTunnelFailed": "Terowong SSH gagal",
+      "theConnectionWasStopped": "Sambungan dihentikan kerana kunci pelayan tidak dipercayai.",
+      "theKeyFileCouldnt": "Fail kunci tidak dapat dibuka, atau frasa laluan salah.",
+      "theNameCouldntBe": "Nama tidak dapat dileraikan kepada alamat.",
+      "theServerAccepts": "Pelayan menerima: %@.",
+      "theServerDidntRespond": "Pelayan tidak membalas dalam masa.",
+      "theServerIdentifiedItself": "Pelayan mengenal pasti dirinya dengan kunci yang berbeza daripada sebelum ini. Seseorang mungkin sedang memintas sambungan.",
+      "theServerIsntAn": "Pelayan ini bukan pelayan SSH, atau ia tiada seting penyulitan yang sama dengan app ini.",
+      "theServerRejectedThe": "Pelayan menolak kata laluan atau kunci.",
+      "theTunnelToThe": "Terowong ke pelayan SSH berhenti berfungsi.",
+      "theTunnelWasClosed": "Terowong ditutup sebelum ia sedia.",
+      "thereIsNoNetwork": "Tiada laluan rangkaian ke hos."
+    }
+  }
+}

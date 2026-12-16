@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "이 세션 동안 허용",
+      "allowOnce": "한 번 허용",
+      "allowThisClientFor": "이 클라이언트를 1분 동안 허용",
+      "allowThisClientForMinutes": "이 클라이언트를 %lld분 동안 허용",
+      "approvalRequest": "승인 요청",
+      "deniesAutomaticallyIn": "%@ 후 자동으로 거부됨",
+      "deny": "거부",
+      "estimatedEffect": "예상 영향",
+      "letsTheClientRun": "클라이언트가 이 작업을 한 번 실행하도록 허용합니다.",
+      "letsTheClientRunSimilar": "클라이언트가 다시 묻지 않고 유사한 작업을 실행하도록 허용합니다.",
+      "location": "위치",
+      "moreWaiting": "대기 중인 다른 요청: %lld개",
+      "operation": "작업",
+      "refusesTheRequest": "요청을 거부합니다.",
+      "requestedBy": "요청자: %@",
+      "target": "대상",
+      "theClientReportedThis": "이 이름은 클라이언트가 직접 보고한 것으로, 확인할 수 없습니다.",
+      "unverified": "확인되지 않음"
+    },
+    "codeField": {
+      "suggestions": "제안"
+    },
+    "codeText": {
+      "code": "코드",
+      "largeDocument": "큰 문서",
+      "showAll": "모두 보기(%@)",
+      "thisDocumentIsIts": "이 문서의 크기는 %@입니다. 응답성을 유지하기 위해 접혀 있습니다."
+    },
+    "dataGrid": {
+      "hideColumn": "열 가리기",
+      "missing": "없음",
+      "pinColumn": "열 고정",
+      "pinnedColumns": "고정된 열",
+      "results": "결과",
+      "showAllColumns": "모든 열 보기",
+      "showContents": "내용 보기",
+      "unpinColumn": "열 고정 해제"
+    },
+    "environmentBadge": {
+      "development": "개발",
+      "environment": "환경: %@",
+      "production": "프로덕션",
+      "staging": "스테이징"
+    },
+    "notificationChannel": {
+      "allowOnce": "한 번 허용",
+      "deny": "거부"
+    },
+    "outlineTree": {
+      "documentTree": "문서 트리",
+      "key": "키",
+      "showMore": "%lld개 더 보기",
+      "showingOf": "%2$@개 중 %1$@개 표시",
+      "type": "유형",
+      "value": "값"
+    },
+    "problem": {
+      "somethingWentWrong": "문제가 발생함",
+      "theOperationCouldntBe": "작업을 완료할 수 없습니다."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "예상치 못한 SSH 오류가 발생했습니다.",
+      "anotherAppMayBe": "다른 앱에서 사용 중일 수 있습니다.",
+      "cantFindSshHost": "SSH 호스트 %@을(를) 찾을 수 없음",
+      "cantOpenLocalPort": "SSH 터널용 로컬 포트 %@을(를) 열 수 없음",
+      "cantReachSshHost": "SSH 호스트 %@에 연결할 수 없음",
+      "cantReadTheSsh": "SSH 개인 키를 읽을 수 없음",
+      "checkThatThePort": "해당 포트가 SSH 서버의 포트인지 확인하십시오.",
+      "checkTheHostAnd": "호스트와 포트를 확인하고, 방화벽이나 IP 허용 목록에 의해 차단되었는지 확인하십시오.",
+      "checkTheHostName": "호스트 이름, 네트워크 및 필요한 VPN을 확인하십시오.",
+      "checkTheKeyFile": "키 파일과 암호 문구를 확인하십시오.",
+      "checkTheSshPort": "SSH 포트를 확인하고 SSH 서버가 실행 중인지 확인하십시오.",
+      "checkTheUserName": "사용자 이름을 확인하고, 키가 서버의 authorized_keys에 있는지 확인하십시오.",
+      "checkYourNetworkConnection": "네트워크 연결, VPN 및 방화벽을 확인하십시오.",
+      "checkYourNetworkThen": "네트워크를 확인한 다음 다시 연결하십시오.",
+      "chooseASignIn": "서버에서 지원하는 로그인 방식을 선택하십시오.",
+      "chooseAnotherLocalPort": "다른 로컬 포트를 선택하거나 사용 가능한 포트가 자동으로 선택되도록 하십시오.",
+      "nothingIsAcceptingSsh": "포트 %@에서 SSH 연결을 받는 서비스가 없습니다.",
+      "onlyTrustTheNew": "서버 관리자가 키가 교체되었다고 확인한 경우에만 새 키를 신뢰하십시오.",
+      "sshConnectionCancelled": "SSH 연결이 취소됨",
+      "sshConnectionLost": "SSH 연결이 끊어짐",
+      "sshConnectionToRefused": "%@에 대한 SSH 연결이 거부됨",
+      "sshConnectionToTimed": "%@에 대한 SSH 연결 시간 초과",
+      "sshHandshakeFailed": "SSH 핸드셰이크 실패",
+      "sshHostKeyHas": "SSH 호스트 키가 변경됨",
+      "sshHostKeyNot": "SSH 호스트 키를 신뢰할 수 없음",
+      "sshServerDoesntAccept": "SSH 서버가 이 로그인 방식을 허용하지 않음",
+      "sshSignInAs": "%@(으)로 SSH 로그인 실패",
+      "sshTunnelFailed": "SSH 터널 실패",
+      "theConnectionWasStopped": "서버의 키를 신뢰할 수 없어 연결이 중지되었습니다.",
+      "theKeyFileCouldnt": "키 파일을 열 수 없거나 암호 문구가 잘못되었습니다.",
+      "theNameCouldntBe": "이름을 주소로 확인할 수 없습니다.",
+      "theServerAccepts": "서버에서 허용하는 방식: %@.",
+      "theServerDidntRespond": "서버가 제시간에 응답하지 않았습니다.",
+      "theServerIdentifiedItself": "서버가 이전과 다른 키로 자신을 식별했습니다. 누군가 연결을 가로채고 있을 수 있습니다.",
+      "theServerIsntAn": "서버가 SSH 서버가 아니거나, 이 앱과 공통된 암호화 설정이 없습니다.",
+      "theServerRejectedThe": "서버가 암호 또는 키를 거부했습니다.",
+      "theTunnelToThe": "SSH 서버로의 터널이 작동을 멈췄습니다.",
+      "theTunnelWasClosed": "터널이 준비되기 전에 닫혔습니다.",
+      "thereIsNoNetwork": "호스트로 가는 네트워크 경로가 없습니다."
+    }
+  }
+}

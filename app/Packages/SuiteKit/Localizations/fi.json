@@ -1,0 +1,106 @@
+{
+  "suite": {
+    "approvalPanel": {
+      "allowForThisSession": "Salli tämän istunnon ajan",
+      "allowOnce": "Salli kerran",
+      "allowThisClientFor": "Salli tälle asiakkaalle 1 minuutiksi",
+      "allowThisClientForMinutes": "Salli tälle asiakkaalle %lld minuutiksi",
+      "approvalRequest": "Hyväksyntäpyyntö",
+      "deniesAutomaticallyIn": "Kielletään automaattisesti: %@",
+      "deny": "Kiellä",
+      "estimatedEffect": "Arvioitu vaikutus",
+      "letsTheClientRun": "Antaa asiakkaan suorittaa tämän toiminnon kerran.",
+      "letsTheClientRunSimilar": "Antaa asiakkaan suorittaa vastaavia toimintoja kysymättä uudelleen.",
+      "location": "Sijainti",
+      "moreWaiting": "Muita odottavia pyyntöjä: %lld",
+      "operation": "Toiminto",
+      "refusesTheRequest": "Hylkää pyynnön.",
+      "requestedBy": "Pyytäjä: %@",
+      "target": "Kohde",
+      "theClientReportedThis": "Asiakas ilmoitti tämän nimen itse. Sitä ei voi varmentaa.",
+      "unverified": "Varmentamaton"
+    },
+    "codeField": {
+      "suggestions": "Ehdotukset"
+    },
+    "codeText": {
+      "code": "Koodi",
+      "largeDocument": "Suuri dokumentti",
+      "showAll": "Näytä kaikki (%@)",
+      "thisDocumentIsIts": "Tämän dokumentin koko on %@. Se on laskostettu, jotta sovellus pysyy nopeana."
+    },
+    "dataGrid": {
+      "hideColumn": "Kätke sarake",
+      "missing": "puuttuu",
+      "pinColumn": "Kiinnitä sarake",
+      "pinnedColumns": "Kiinnitetyt sarakkeet",
+      "results": "Tulokset",
+      "showAllColumns": "Näytä kaikki sarakkeet",
+      "showContents": "Näytä sisältö",
+      "unpinColumn": "Irrota sarake"
+    },
+    "environmentBadge": {
+      "development": "Kehitys",
+      "environment": "Ympäristö: %@",
+      "production": "Tuotanto",
+      "staging": "Esituotanto"
+    },
+    "notificationChannel": {
+      "allowOnce": "Salli kerran",
+      "deny": "Kiellä"
+    },
+    "outlineTree": {
+      "documentTree": "Dokumenttipuu",
+      "key": "Avain",
+      "showMore": "Näytä %lld lisää",
+      "showingOf": "Näytetään %@ / %@",
+      "type": "Tyyppi",
+      "value": "Arvo"
+    },
+    "problem": {
+      "somethingWentWrong": "Jokin meni pieleen",
+      "theOperationCouldntBe": "Toimintoa ei voitu suorittaa loppuun."
+    },
+    "sshError": {
+      "anUnexpectedSshError": "Tapahtui odottamaton SSH-virhe.",
+      "anotherAppMayBe": "Toinen appi saattaa käyttää sitä.",
+      "cantFindSshHost": "SSH-isäntää %@ ei löydy",
+      "cantOpenLocalPort": "Paikallista porttia %@ ei voi avata SSH-tunnelille",
+      "cantReachSshHost": "SSH-isäntää %@ ei tavoiteta",
+      "cantReadTheSsh": "SSH-yksityisavainta ei voi lukea",
+      "checkThatThePort": "Tarkista, että portti kuuluu SSH-palvelimelle.",
+      "checkTheHostAnd": "Tarkista isäntä ja portti sekä se, estääkö palomuuri tai IP-sallittujen luettelo yhteytesi.",
+      "checkTheHostName": "Tarkista isäntänimi, verkkosi ja mahdollisesti tarvittava VPN.",
+      "checkTheKeyFile": "Tarkista avaintiedosto ja sen tunnuslause.",
+      "checkTheSshPort": "Tarkista SSH-portti ja että SSH-palvelin on käynnissä.",
+      "checkTheUserName": "Tarkista käyttäjänimi ja että avain on palvelimen authorized_keys-tiedostossa.",
+      "checkYourNetworkConnection": "Tarkista verkkoyhteys, VPN ja palomuuri.",
+      "checkYourNetworkThen": "Tarkista verkko ja yhdistä uudelleen.",
+      "chooseASignIn": "Valitse kirjautumistapa, jota palvelin tukee.",
+      "chooseAnotherLocalPort": "Valitse toinen paikallinen portti tai anna järjestelmän valita vapaa portti automaattisesti.",
+      "nothingIsAcceptingSsh": "Portissa %@ ei mikään vastaanota SSH-yhteyksiä.",
+      "onlyTrustTheNew": "Luota uuteen avaimeen vain, jos palvelimen ylläpitäjä vahvistaa, että se on vaihdettu.",
+      "sshConnectionCancelled": "SSH-yhteys kumottiin",
+      "sshConnectionLost": "SSH-yhteys katkesi",
+      "sshConnectionToRefused": "SSH-yhteys kohteeseen %@ torjuttiin",
+      "sshConnectionToTimed": "SSH-yhteys kohteeseen %@ aikakatkaistiin",
+      "sshHandshakeFailed": "SSH-kättely epäonnistui",
+      "sshHostKeyHas": "SSH-isäntäavain on muuttunut",
+      "sshHostKeyNot": "SSH-isäntäavaimeen ei luoteta",
+      "sshServerDoesntAccept": "SSH-palvelin ei hyväksy tätä kirjautumistapaa",
+      "sshSignInAs": "SSH-kirjautuminen käyttäjänä %@ epäonnistui",
+      "sshTunnelFailed": "SSH-tunneli epäonnistui",
+      "theConnectionWasStopped": "Yhteys katkaistiin, koska palvelimen avaimeen ei luotettu.",
+      "theKeyFileCouldnt": "Avaintiedostoa ei voitu avata, tai tunnuslause on väärä.",
+      "theNameCouldntBe": "Nimeä ei voitu muuntaa osoitteeksi.",
+      "theServerAccepts": "Palvelin hyväksyy: %@.",
+      "theServerDidntRespond": "Palvelin ei vastannut ajoissa.",
+      "theServerIdentifiedItself": "Palvelin tunnisti itsensä eri avaimella kuin aiemmin. Joku voi siepata yhteyttä.",
+      "theServerIsntAn": "Palvelin ei ole SSH-palvelin, tai sillä ei ole yhteisiä salausasetuksia tämän sovelluksen kanssa.",
+      "theServerRejectedThe": "Palvelin hylkäsi salasanan tai avaimen.",
+      "theTunnelToThe": "Tunneli SSH-palvelimeen lakkasi toimimasta.",
+      "theTunnelWasClosed": "Tunneli suljettiin ennen kuin se oli valmis.",
+      "thereIsNoNetwork": "Isäntään ei ole verkkoreittiä."
+    }
+  }
+}
